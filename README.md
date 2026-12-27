@@ -67,7 +67,7 @@ python -m adatac.evaluate mtlcc --data downloads/data_IJGI18.zip --output runs/m
 | French extension | 3,686 image sequences with annual crop labels, ten areas, 2019–2024 | [France v1.0](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/france-v1.0) |
 | AdaTAC | 22 checkpoints used in the paper, 13 additional fold checkpoints and class weights | [Weights v1.0](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) |
 
-[Data splits and observation masks](data/splits) · [Class names, input bands and normalization](configs) · [Third-party baseline sources](docs/baselines.md)
+[Scene links](data/scenes.csv) · [French crop codes](data/rpg_classes.csv) · [Data splits and observation masks](data/splits) · [Class names, input bands and normalization](configs) · [Third-party baseline sources](docs/baselines.md)
 
 ## Citation and terms
 

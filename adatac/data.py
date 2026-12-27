@@ -93,17 +93,20 @@ class France(Dataset):
     """Annual French sequences in the downloaded ZIP parts or extracted NPZ tree.
 
     By default a site/year must be complete. Pass partial=True to inspect a
-    single archive. Paired evaluation requires all six years for each site.
+    single archive. Paired evaluation uses the archived intersection of valid pixels across all six years.
     """
 
     def __init__(self, path, year=2019, site=None, paired=False, partial=False):
         self.root = Path(path)
         self.year = int(year)
         self.paired = paired
+        if paired:
+            with np.load(DATA / "splits" / "france_support.npz", allow_pickle=False) as lookup:
+                self.support = dict(zip(lookup["ids"].tolist(), lookup["valid"]))
         self.calendar = read_json(DATA / "calendar.json")[str(year)]
         self.mean, self.std = stats([2, 3, 4])
         if paired and partial:
-            raise ValueError("The matched evaluation needs all years for the selected sites")
+            raise ValueError("The matched evaluation needs complete sites for the requested year")
         with (DATA / "patches.csv").open(encoding="utf-8", newline="") as f:
             rows = [r for r in csv.DictReader(f)
                     if not site or r["site"].casefold() == site.casefold()]
@@ -155,10 +158,10 @@ class France(Dataset):
         x[:, :, int(row["height"]):, :] = 0
         x[:, :, :, int(row["width"]):] = 0
         if self.paired:
-            for other in range(2019, 2025):
-                if other != self.year:
-                    with self.patch(self.index[other, key]) as record:
-                        y[record["labels"] == 19] = 19
+            valid = self.support[key]
+            if (y[:120, :120][valid] == 19).any():
+                raise ValueError(f"Unexpected label mask at {key}")
+            y[:120, :120][~valid] = 19
         ref = date.fromisoformat(cal["reference_date"])
         days = torch.tensor([(date.fromisoformat(d) - ref).days for d in dates])
         return x, days, torch.as_tensor(y), key

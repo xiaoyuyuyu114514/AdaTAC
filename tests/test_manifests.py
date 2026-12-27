@@ -71,6 +71,26 @@ class Manifests(unittest.TestCase):
         for row in rows:
             self.assertEqual(int(row["common"]), int(row["patch"] in common))
 
+    def test_external_metadata(self):
+        root = ROOT / "data"
+        with (root / "patches.csv").open(encoding="utf-8") as f:
+            ids = {r["patch"] for r in csv.DictReader(f) if r["common"] == "1"}
+        with np.load(root / "splits" / "france_support.npz", allow_pickle=False) as z:
+            self.assertEqual(set(z["ids"].tolist()), ids)
+            self.assertEqual(z["valid"].shape, (606, 120, 120))
+            self.assertEqual(z["valid"].dtype, np.bool_)
+            self.assertEqual(int(z["valid"].sum()), 6267131)
+        with (root / "scenes.csv").open(encoding="utf-8") as f:
+            scenes = list(csv.DictReader(f))
+        self.assertEqual(len(scenes), 3000)
+        self.assertEqual(len(set(row["item_id"] for row in scenes)), 2814)
+        calendars = read_json(root / "calendar.json")
+        for item in scenes:
+            record = calendars[item["crop_year"]][item["site"]]
+            self.assertEqual(record["scenes"][item["date"]], item["item_id"])
+            self.assertEqual(len(record["calibration"][item["date"]]), 10)
+            self.assertTrue(item["stac_item"].endswith("/" + item["item_id"]))
+
     def test_reference_scores(self):
         res = ROOT / "results"
         raw = read_json(res / "test_confusions.json")

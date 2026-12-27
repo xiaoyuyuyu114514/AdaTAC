@@ -44,7 +44,17 @@ python -m adatac.fetch france
 
 The French extension covers Angers, Arras, Beauce, Châlons, Fleurance, Loudéac, Marmande, Pauillac, Uzerche and Valence. Each observation sequence and its annual label raster refer to one 128 × 128 patch. Year-by-year map scores use the same 606 locations and the intersection of valid pixels across all six years. Crop labels are specific to each year. A common location can change crop.
 
-The input dates span the previous September to October of the labelled year. Each site and year has 50 selected scenes. Patch sequences retain 46–50 dates after spatial coverage checks. No additional patch-level cloud fraction threshold is applied to the retained dates.
+### Imagery and reference labels
+
+- [Study extents and selection settings](sites.csv) list the WGS84 bounding box, source layer and catalogue counts for each site and crop year.
+- [Scene inventory](scenes.csv) links every selected site-date record to its original [Earth Search Sentinel-2 L2A item](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a). The 3,000 selections refer to 2,814 distinct items because seasons can overlap.
+- [RPG code mapping](rpg_classes.csv) provides the processed class ID for each crop code. The annual [French RPG data](https://www.data.gouv.fr/datasets/rpg) are indexed in the [IGN WFS catalogue](https://data.geopf.fr/wfs/ows?service=WFS&version=2.0.0&request=GetCapabilities). The layers are `RPG.2019:parcelles_graphiques` through `RPG.2024:parcelles_graphiques`.
+
+**Acquisition calendar.** The search period runs from September of the preceding year through October of the labelled year. The download stage selected 50 scenes for each site and crop year. Where documented, it screened the catalogue using the scene-wide cloud percentage. A limit of 101 denotes no exclusion on this criterion. Two early site-year records have no stored limit and are left blank. Reported cloud percentages refer to an entire Sentinel-2 scene, not an individual 128 × 128 patch.
+
+**Patch preparation.** A date is retained when valid imagery covers at least 99% of the patch footprint. At this step no further local cloud threshold or cloud mask was applied. Published sequences have 46–50 observations paired with annual labels.
+
+**Classes.** The mapping uses the overlap between annual crop codes and PASTIS classes. A code receives the predominant crop class only when it has at least 100 matching pixels, at least 98% agreement among crop pixels, and at least 60% agreement when pixels labelled void are included. Unsupported codes are assigned 19. Labels are rasterized on the image grid. Overlapping parcels, parcels with less than half their area inside the patch, and pixels outside the valid extent are excluded. Areas outside registered parcels are background. Annual labels can change even at matched locations.
 
 ## NPZ fields
 
@@ -58,6 +68,8 @@ The input dates span the previous September to October of the labelled year. Eac
 | `crs` | Projected coordinate system |
 
 The calendar supplies per-date and per-band multiplicative and additive corrections. Apply these to the stored values in floating point before standardizing. The model's time origin is September 1 of the preceding year.
+
+The [common pixel mask](splits/france_support.npz) contains the patch stems in `ids` and Boolean arrays of shape 606 × 120 × 120 in `valid`. Each pixel is true only if its reference label was available in every crop year. This allows one-year evaluations on the common footprint without downloading the other five years.
 
 ## Observation protocols
 

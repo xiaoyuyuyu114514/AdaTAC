@@ -44,7 +44,7 @@ python -m adatac.evaluate france --data downloads/france --year 2024 --paired --
 python -m adatac.evaluate mtlcc --data downloads/data_IJGI18.zip --year 2017 --side 48 --paired --ensemble transfer
 ```
 
-France `--paired` needs all six years for the selected sites. Repeat for 2019 through 2024 and take the arithmetic mean of the six pooled mIoUs. Germany `--paired` uses common labelled pixels at matching positions in 2016 and 2017 for the selected size. Run each year and size separately. Crop labels can change by year. Pairing does not require a stable label.
+For France, `--paired` applies the [six-year mask](../data/splits/france_support.npz) to the requested year. Only that year needs to be downloaded. Repeat for 2019 through 2024 and take the arithmetic mean of the six pooled mIoUs. Germany `--paired` uses common labelled pixels at matching positions in 2016 and 2017 for the selected size. Run each year and size separately. Crop labels can change by year. Pairing does not require a stable label.
 
 ## Scoring
 
