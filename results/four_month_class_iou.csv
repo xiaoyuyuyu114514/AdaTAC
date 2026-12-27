@@ -1,0 +1,2269 @@
+dataset,model,start_month,end_month,category,iou_pct
+PASTIS,U-TAE,1,4,Background,72.760259325
+PASTIS,U-TAE,1,4,Meadow,65.833314668
+PASTIS,U-TAE,1,4,Winter wheat,83.718667478
+PASTIS,U-TAE,1,4,Maize,86.843860137
+PASTIS,U-TAE,1,4,Winter barley,77.069260291
+PASTIS,U-TAE,1,4,Rapeseed,88.611969053
+PASTIS,U-TAE,1,4,Spring barley,28.642539776
+PASTIS,U-TAE,1,4,Sunflower,73.216064996
+PASTIS,U-TAE,1,4,Grapevine,51.240381590
+PASTIS,U-TAE,1,4,Beet,74.384605305
+PASTIS,U-TAE,1,4,Winter triticale,48.873109915
+PASTIS,U-TAE,1,4,Durum wheat,61.831401093
+PASTIS,U-TAE,1,4,"Fruit, vegetables and flowers",41.567684304
+PASTIS,U-TAE,1,4,Potato,52.228256185
+PASTIS,U-TAE,1,4,Fodder legumes,39.579769990
+PASTIS,U-TAE,1,4,Soybean,84.551307102
+PASTIS,U-TAE,1,4,Orchard,24.985250737
+PASTIS,U-TAE,1,4,Mixed cereal,37.876828358
+PASTIS,U-TAE,1,4,Sorghum,37.348968465
+PASTIS,Exchanger + U-Net,1,4,Background,71.139523137
+PASTIS,Exchanger + U-Net,1,4,Meadow,65.641695009
+PASTIS,Exchanger + U-Net,1,4,Winter wheat,80.621453940
+PASTIS,Exchanger + U-Net,1,4,Maize,88.297848909
+PASTIS,Exchanger + U-Net,1,4,Winter barley,80.852659874
+PASTIS,Exchanger + U-Net,1,4,Rapeseed,90.402045085
+PASTIS,Exchanger + U-Net,1,4,Spring barley,38.289605294
+PASTIS,Exchanger + U-Net,1,4,Sunflower,81.595663354
+PASTIS,Exchanger + U-Net,1,4,Grapevine,57.222136338
+PASTIS,Exchanger + U-Net,1,4,Beet,90.177074984
+PASTIS,Exchanger + U-Net,1,4,Winter triticale,34.924842376
+PASTIS,Exchanger + U-Net,1,4,Durum wheat,65.948151358
+PASTIS,Exchanger + U-Net,1,4,"Fruit, vegetables and flowers",44.126921375
+PASTIS,Exchanger + U-Net,1,4,Potato,62.687775843
+PASTIS,Exchanger + U-Net,1,4,Fodder legumes,48.514753162
+PASTIS,Exchanger + U-Net,1,4,Soybean,85.643389940
+PASTIS,Exchanger + U-Net,1,4,Orchard,36.904975685
+PASTIS,Exchanger + U-Net,1,4,Mixed cereal,34.612144021
+PASTIS,Exchanger + U-Net,1,4,Sorghum,51.532399299
+PASTIS,Exchanger + Mask2Former,1,4,Background,72.562416610
+PASTIS,Exchanger + Mask2Former,1,4,Meadow,66.124990615
+PASTIS,Exchanger + Mask2Former,1,4,Winter wheat,82.304880309
+PASTIS,Exchanger + Mask2Former,1,4,Maize,87.957210485
+PASTIS,Exchanger + Mask2Former,1,4,Winter barley,73.919704085
+PASTIS,Exchanger + Mask2Former,1,4,Rapeseed,89.095502330
+PASTIS,Exchanger + Mask2Former,1,4,Spring barley,35.616148806
+PASTIS,Exchanger + Mask2Former,1,4,Sunflower,80.397228514
+PASTIS,Exchanger + Mask2Former,1,4,Grapevine,55.248576242
+PASTIS,Exchanger + Mask2Former,1,4,Beet,88.446449588
+PASTIS,Exchanger + Mask2Former,1,4,Winter triticale,48.598960496
+PASTIS,Exchanger + Mask2Former,1,4,Durum wheat,51.096119756
+PASTIS,Exchanger + Mask2Former,1,4,"Fruit, vegetables and flowers",43.145664751
+PASTIS,Exchanger + Mask2Former,1,4,Potato,58.376198054
+PASTIS,Exchanger + Mask2Former,1,4,Fodder legumes,47.276559354
+PASTIS,Exchanger + Mask2Former,1,4,Soybean,87.221386008
+PASTIS,Exchanger + Mask2Former,1,4,Orchard,29.131615754
+PASTIS,Exchanger + Mask2Former,1,4,Mixed cereal,36.433920136
+PASTIS,Exchanger + Mask2Former,1,4,Sorghum,43.755823550
+PASTIS,TSViT,1,4,Background,71.424372854
+PASTIS,TSViT,1,4,Meadow,61.697072133
+PASTIS,TSViT,1,4,Winter wheat,82.436564444
+PASTIS,TSViT,1,4,Maize,87.852830283
+PASTIS,TSViT,1,4,Winter barley,72.058534834
+PASTIS,TSViT,1,4,Rapeseed,89.826418737
+PASTIS,TSViT,1,4,Spring barley,30.196948838
+PASTIS,TSViT,1,4,Sunflower,78.022037304
+PASTIS,TSViT,1,4,Grapevine,50.581216475
+PASTIS,TSViT,1,4,Beet,86.933401790
+PASTIS,TSViT,1,4,Winter triticale,48.147769485
+PASTIS,TSViT,1,4,Durum wheat,17.129020948
+PASTIS,TSViT,1,4,"Fruit, vegetables and flowers",44.562559684
+PASTIS,TSViT,1,4,Potato,61.904249210
+PASTIS,TSViT,1,4,Fodder legumes,34.062384451
+PASTIS,TSViT,1,4,Soybean,84.703067262
+PASTIS,TSViT,1,4,Orchard,13.974473720
+PASTIS,TSViT,1,4,Mixed cereal,33.505553686
+PASTIS,TSViT,1,4,Sorghum,37.538842127
+PASTIS,VistaFormer,1,4,Background,61.464020511
+PASTIS,VistaFormer,1,4,Meadow,57.420155774
+PASTIS,VistaFormer,1,4,Winter wheat,7.888255951
+PASTIS,VistaFormer,1,4,Maize,25.106295134
+PASTIS,VistaFormer,1,4,Winter barley,3.693211062
+PASTIS,VistaFormer,1,4,Rapeseed,18.007908763
+PASTIS,VistaFormer,1,4,Spring barley,0.006063325
+PASTIS,VistaFormer,1,4,Sunflower,6.878637553
+PASTIS,VistaFormer,1,4,Grapevine,21.605622785
+PASTIS,VistaFormer,1,4,Beet,2.721577488
+PASTIS,VistaFormer,1,4,Winter triticale,5.131532742
+PASTIS,VistaFormer,1,4,Durum wheat,0.000000000
+PASTIS,VistaFormer,1,4,"Fruit, vegetables and flowers",14.803812353
+PASTIS,VistaFormer,1,4,Potato,1.129736720
+PASTIS,VistaFormer,1,4,Fodder legumes,21.747941854
+PASTIS,VistaFormer,1,4,Soybean,2.848729713
+PASTIS,VistaFormer,1,4,Orchard,4.238234969
+PASTIS,VistaFormer,1,4,Mixed cereal,7.763362574
+PASTIS,VistaFormer,1,4,Sorghum,0.369685767
+PASTIS,AdaTAC,1,4,Background,72.284533210
+PASTIS,AdaTAC,1,4,Meadow,62.892042563
+PASTIS,AdaTAC,1,4,Winter wheat,80.954084998
+PASTIS,AdaTAC,1,4,Maize,86.506813817
+PASTIS,AdaTAC,1,4,Winter barley,74.452600227
+PASTIS,AdaTAC,1,4,Rapeseed,85.007643341
+PASTIS,AdaTAC,1,4,Spring barley,19.401914366
+PASTIS,AdaTAC,1,4,Sunflower,77.719413438
+PASTIS,AdaTAC,1,4,Grapevine,51.634698987
+PASTIS,AdaTAC,1,4,Beet,84.729838287
+PASTIS,AdaTAC,1,4,Winter triticale,32.469318663
+PASTIS,AdaTAC,1,4,Durum wheat,60.470547380
+PASTIS,AdaTAC,1,4,"Fruit, vegetables and flowers",49.171074000
+PASTIS,AdaTAC,1,4,Potato,53.337286126
+PASTIS,AdaTAC,1,4,Fodder legumes,37.636298377
+PASTIS,AdaTAC,1,4,Soybean,84.810126582
+PASTIS,AdaTAC,1,4,Orchard,41.485160130
+PASTIS,AdaTAC,1,4,Mixed cereal,23.317089412
+PASTIS,AdaTAC,1,4,Sorghum,32.666459017
+PASTIS,AdaTAC ensemble,1,4,Background,74.241007357
+PASTIS,AdaTAC ensemble,1,4,Meadow,67.348213422
+PASTIS,AdaTAC ensemble,1,4,Winter wheat,82.772424473
+PASTIS,AdaTAC ensemble,1,4,Maize,87.491524445
+PASTIS,AdaTAC ensemble,1,4,Winter barley,80.431883177
+PASTIS,AdaTAC ensemble,1,4,Rapeseed,90.593593442
+PASTIS,AdaTAC ensemble,1,4,Spring barley,25.135362513
+PASTIS,AdaTAC ensemble,1,4,Sunflower,82.995074435
+PASTIS,AdaTAC ensemble,1,4,Grapevine,51.113009635
+PASTIS,AdaTAC ensemble,1,4,Beet,88.514311677
+PASTIS,AdaTAC ensemble,1,4,Winter triticale,31.641077077
+PASTIS,AdaTAC ensemble,1,4,Durum wheat,63.643056858
+PASTIS,AdaTAC ensemble,1,4,"Fruit, vegetables and flowers",51.969983036
+PASTIS,AdaTAC ensemble,1,4,Potato,59.858156028
+PASTIS,AdaTAC ensemble,1,4,Fodder legumes,44.795803513
+PASTIS,AdaTAC ensemble,1,4,Soybean,87.008631998
+PASTIS,AdaTAC ensemble,1,4,Orchard,45.107398568
+PASTIS,AdaTAC ensemble,1,4,Mixed cereal,33.782066097
+PASTIS,AdaTAC ensemble,1,4,Sorghum,39.719093113
+PASTIS,U-TAE,2,5,Background,71.814907409
+PASTIS,U-TAE,2,5,Meadow,64.490821859
+PASTIS,U-TAE,2,5,Winter wheat,78.072055559
+PASTIS,U-TAE,2,5,Maize,84.322257146
+PASTIS,U-TAE,2,5,Winter barley,66.217556447
+PASTIS,U-TAE,2,5,Rapeseed,86.020881233
+PASTIS,U-TAE,2,5,Spring barley,23.968125939
+PASTIS,U-TAE,2,5,Sunflower,70.304950284
+PASTIS,U-TAE,2,5,Grapevine,46.355407163
+PASTIS,U-TAE,2,5,Beet,35.854203766
+PASTIS,U-TAE,2,5,Winter triticale,38.095351269
+PASTIS,U-TAE,2,5,Durum wheat,38.446643498
+PASTIS,U-TAE,2,5,"Fruit, vegetables and flowers",40.095133128
+PASTIS,U-TAE,2,5,Potato,42.782354961
+PASTIS,U-TAE,2,5,Fodder legumes,35.631544997
+PASTIS,U-TAE,2,5,Soybean,82.637182637
+PASTIS,U-TAE,2,5,Orchard,26.349220732
+PASTIS,U-TAE,2,5,Mixed cereal,32.190894254
+PASTIS,U-TAE,2,5,Sorghum,35.693996305
+PASTIS,Exchanger + U-Net,2,5,Background,72.029589871
+PASTIS,Exchanger + U-Net,2,5,Meadow,65.718490142
+PASTIS,Exchanger + U-Net,2,5,Winter wheat,79.426431555
+PASTIS,Exchanger + U-Net,2,5,Maize,88.175681247
+PASTIS,Exchanger + U-Net,2,5,Winter barley,72.446641372
+PASTIS,Exchanger + U-Net,2,5,Rapeseed,89.112229056
+PASTIS,Exchanger + U-Net,2,5,Spring barley,25.213883055
+PASTIS,Exchanger + U-Net,2,5,Sunflower,80.966062877
+PASTIS,Exchanger + U-Net,2,5,Grapevine,56.435816141
+PASTIS,Exchanger + U-Net,2,5,Beet,88.187203573
+PASTIS,Exchanger + U-Net,2,5,Winter triticale,35.950834289
+PASTIS,Exchanger + U-Net,2,5,Durum wheat,46.291721312
+PASTIS,Exchanger + U-Net,2,5,"Fruit, vegetables and flowers",43.495752368
+PASTIS,Exchanger + U-Net,2,5,Potato,58.419804905
+PASTIS,Exchanger + U-Net,2,5,Fodder legumes,47.094179262
+PASTIS,Exchanger + U-Net,2,5,Soybean,85.566384279
+PASTIS,Exchanger + U-Net,2,5,Orchard,39.789340288
+PASTIS,Exchanger + U-Net,2,5,Mixed cereal,31.584862230
+PASTIS,Exchanger + U-Net,2,5,Sorghum,50.192110656
+PASTIS,Exchanger + Mask2Former,2,5,Background,73.031967657
+PASTIS,Exchanger + Mask2Former,2,5,Meadow,65.872093799
+PASTIS,Exchanger + Mask2Former,2,5,Winter wheat,80.806362358
+PASTIS,Exchanger + Mask2Former,2,5,Maize,87.853224855
+PASTIS,Exchanger + Mask2Former,2,5,Winter barley,71.399929100
+PASTIS,Exchanger + Mask2Former,2,5,Rapeseed,87.233299882
+PASTIS,Exchanger + Mask2Former,2,5,Spring barley,21.278142239
+PASTIS,Exchanger + Mask2Former,2,5,Sunflower,76.763782707
+PASTIS,Exchanger + Mask2Former,2,5,Grapevine,51.257926196
+PASTIS,Exchanger + Mask2Former,2,5,Beet,87.016449337
+PASTIS,Exchanger + Mask2Former,2,5,Winter triticale,48.970230807
+PASTIS,Exchanger + Mask2Former,2,5,Durum wheat,25.226685016
+PASTIS,Exchanger + Mask2Former,2,5,"Fruit, vegetables and flowers",36.954282856
+PASTIS,Exchanger + Mask2Former,2,5,Potato,61.625299043
+PASTIS,Exchanger + Mask2Former,2,5,Fodder legumes,44.504025153
+PASTIS,Exchanger + Mask2Former,2,5,Soybean,85.132399222
+PASTIS,Exchanger + Mask2Former,2,5,Orchard,16.969748470
+PASTIS,Exchanger + Mask2Former,2,5,Mixed cereal,35.544990804
+PASTIS,Exchanger + Mask2Former,2,5,Sorghum,43.950338600
+PASTIS,TSViT,2,5,Background,70.827464660
+PASTIS,TSViT,2,5,Meadow,62.082284988
+PASTIS,TSViT,2,5,Winter wheat,80.272808231
+PASTIS,TSViT,2,5,Maize,87.851945191
+PASTIS,TSViT,2,5,Winter barley,64.707948028
+PASTIS,TSViT,2,5,Rapeseed,86.475058914
+PASTIS,TSViT,2,5,Spring barley,24.140650674
+PASTIS,TSViT,2,5,Sunflower,76.132753720
+PASTIS,TSViT,2,5,Grapevine,46.494726822
+PASTIS,TSViT,2,5,Beet,81.792268932
+PASTIS,TSViT,2,5,Winter triticale,39.954368768
+PASTIS,TSViT,2,5,Durum wheat,2.424908589
+PASTIS,TSViT,2,5,"Fruit, vegetables and flowers",43.260809862
+PASTIS,TSViT,2,5,Potato,54.420388743
+PASTIS,TSViT,2,5,Fodder legumes,32.293684079
+PASTIS,TSViT,2,5,Soybean,84.786750993
+PASTIS,TSViT,2,5,Orchard,16.690005766
+PASTIS,TSViT,2,5,Mixed cereal,21.586004821
+PASTIS,TSViT,2,5,Sorghum,37.487976215
+PASTIS,VistaFormer,2,5,Background,60.749661280
+PASTIS,VistaFormer,2,5,Meadow,53.790703765
+PASTIS,VistaFormer,2,5,Winter wheat,6.353932008
+PASTIS,VistaFormer,2,5,Maize,18.506913050
+PASTIS,VistaFormer,2,5,Winter barley,4.817693665
+PASTIS,VistaFormer,2,5,Rapeseed,9.252715391
+PASTIS,VistaFormer,2,5,Spring barley,0.141305416
+PASTIS,VistaFormer,2,5,Sunflower,7.727942462
+PASTIS,VistaFormer,2,5,Grapevine,23.121857948
+PASTIS,VistaFormer,2,5,Beet,2.996920370
+PASTIS,VistaFormer,2,5,Winter triticale,2.621157254
+PASTIS,VistaFormer,2,5,Durum wheat,0.000000000
+PASTIS,VistaFormer,2,5,"Fruit, vegetables and flowers",15.123311136
+PASTIS,VistaFormer,2,5,Potato,1.681532388
+PASTIS,VistaFormer,2,5,Fodder legumes,21.044880935
+PASTIS,VistaFormer,2,5,Soybean,0.540737890
+PASTIS,VistaFormer,2,5,Orchard,4.505013070
+PASTIS,VistaFormer,2,5,Mixed cereal,8.192312835
+PASTIS,VistaFormer,2,5,Sorghum,0.869804906
+PASTIS,AdaTAC,2,5,Background,70.730059351
+PASTIS,AdaTAC,2,5,Meadow,60.656033554
+PASTIS,AdaTAC,2,5,Winter wheat,80.264664329
+PASTIS,AdaTAC,2,5,Maize,86.506592459
+PASTIS,AdaTAC,2,5,Winter barley,73.659679318
+PASTIS,AdaTAC,2,5,Rapeseed,88.202183862
+PASTIS,AdaTAC,2,5,Spring barley,23.187294472
+PASTIS,AdaTAC,2,5,Sunflower,74.321126466
+PASTIS,AdaTAC,2,5,Grapevine,40.073137228
+PASTIS,AdaTAC,2,5,Beet,72.119047185
+PASTIS,AdaTAC,2,5,Winter triticale,35.806137791
+PASTIS,AdaTAC,2,5,Durum wheat,45.558699011
+PASTIS,AdaTAC,2,5,"Fruit, vegetables and flowers",46.695255041
+PASTIS,AdaTAC,2,5,Potato,36.759885923
+PASTIS,AdaTAC,2,5,Fodder legumes,35.869614040
+PASTIS,AdaTAC,2,5,Soybean,85.284440563
+PASTIS,AdaTAC,2,5,Orchard,35.207744934
+PASTIS,AdaTAC,2,5,Mixed cereal,22.561714614
+PASTIS,AdaTAC,2,5,Sorghum,36.752011347
+PASTIS,AdaTAC ensemble,2,5,Background,73.913740114
+PASTIS,AdaTAC ensemble,2,5,Meadow,67.041603925
+PASTIS,AdaTAC ensemble,2,5,Winter wheat,83.169131651
+PASTIS,AdaTAC ensemble,2,5,Maize,87.561873229
+PASTIS,AdaTAC ensemble,2,5,Winter barley,75.436532801
+PASTIS,AdaTAC ensemble,2,5,Rapeseed,90.391943803
+PASTIS,AdaTAC ensemble,2,5,Spring barley,29.224635745
+PASTIS,AdaTAC ensemble,2,5,Sunflower,78.522806969
+PASTIS,AdaTAC ensemble,2,5,Grapevine,50.151101615
+PASTIS,AdaTAC ensemble,2,5,Beet,78.065107234
+PASTIS,AdaTAC ensemble,2,5,Winter triticale,43.588061045
+PASTIS,AdaTAC ensemble,2,5,Durum wheat,57.587786863
+PASTIS,AdaTAC ensemble,2,5,"Fruit, vegetables and flowers",51.441967115
+PASTIS,AdaTAC ensemble,2,5,Potato,51.730903383
+PASTIS,AdaTAC ensemble,2,5,Fodder legumes,40.731090886
+PASTIS,AdaTAC ensemble,2,5,Soybean,87.699468779
+PASTIS,AdaTAC ensemble,2,5,Orchard,44.050214940
+PASTIS,AdaTAC ensemble,2,5,Mixed cereal,30.769073179
+PASTIS,AdaTAC ensemble,2,5,Sorghum,41.978702673
+PASTIS,U-TAE,3,6,Background,66.844053616
+PASTIS,U-TAE,3,6,Meadow,60.110504579
+PASTIS,U-TAE,3,6,Winter wheat,5.179672470
+PASTIS,U-TAE,3,6,Maize,44.179716442
+PASTIS,U-TAE,3,6,Winter barley,16.744651265
+PASTIS,U-TAE,3,6,Rapeseed,52.873677299
+PASTIS,U-TAE,3,6,Spring barley,6.857767019
+PASTIS,U-TAE,3,6,Sunflower,56.206275685
+PASTIS,U-TAE,3,6,Grapevine,35.529048280
+PASTIS,U-TAE,3,6,Beet,75.151694539
+PASTIS,U-TAE,3,6,Winter triticale,12.754302205
+PASTIS,U-TAE,3,6,Durum wheat,16.020338628
+PASTIS,U-TAE,3,6,"Fruit, vegetables and flowers",33.433384884
+PASTIS,U-TAE,3,6,Potato,34.659935687
+PASTIS,U-TAE,3,6,Fodder legumes,26.891118700
+PASTIS,U-TAE,3,6,Soybean,51.697277634
+PASTIS,U-TAE,3,6,Orchard,13.916581892
+PASTIS,U-TAE,3,6,Mixed cereal,7.204854046
+PASTIS,U-TAE,3,6,Sorghum,4.813409424
+PASTIS,Exchanger + U-Net,3,6,Background,70.402951409
+PASTIS,Exchanger + U-Net,3,6,Meadow,62.119614470
+PASTIS,Exchanger + U-Net,3,6,Winter wheat,53.662318433
+PASTIS,Exchanger + U-Net,3,6,Maize,86.594383211
+PASTIS,Exchanger + U-Net,3,6,Winter barley,53.772416823
+PASTIS,Exchanger + U-Net,3,6,Rapeseed,78.560790685
+PASTIS,Exchanger + U-Net,3,6,Spring barley,20.061614034
+PASTIS,Exchanger + U-Net,3,6,Sunflower,75.746488351
+PASTIS,Exchanger + U-Net,3,6,Grapevine,52.898906282
+PASTIS,Exchanger + U-Net,3,6,Beet,86.525858384
+PASTIS,Exchanger + U-Net,3,6,Winter triticale,25.404128132
+PASTIS,Exchanger + U-Net,3,6,Durum wheat,25.168820946
+PASTIS,Exchanger + U-Net,3,6,"Fruit, vegetables and flowers",40.278664621
+PASTIS,Exchanger + U-Net,3,6,Potato,45.803198887
+PASTIS,Exchanger + U-Net,3,6,Fodder legumes,35.147325487
+PASTIS,Exchanger + U-Net,3,6,Soybean,84.031672064
+PASTIS,Exchanger + U-Net,3,6,Orchard,38.929955262
+PASTIS,Exchanger + U-Net,3,6,Mixed cereal,13.814211525
+PASTIS,Exchanger + U-Net,3,6,Sorghum,34.786634567
+PASTIS,Exchanger + Mask2Former,3,6,Background,71.501857621
+PASTIS,Exchanger + Mask2Former,3,6,Meadow,62.332515966
+PASTIS,Exchanger + Mask2Former,3,6,Winter wheat,52.191847314
+PASTIS,Exchanger + Mask2Former,3,6,Maize,86.078947404
+PASTIS,Exchanger + Mask2Former,3,6,Winter barley,58.393015325
+PASTIS,Exchanger + Mask2Former,3,6,Rapeseed,75.024861177
+PASTIS,Exchanger + Mask2Former,3,6,Spring barley,17.363882227
+PASTIS,Exchanger + Mask2Former,3,6,Sunflower,70.413634127
+PASTIS,Exchanger + Mask2Former,3,6,Grapevine,47.271109147
+PASTIS,Exchanger + Mask2Former,3,6,Beet,80.596703860
+PASTIS,Exchanger + Mask2Former,3,6,Winter triticale,26.591250350
+PASTIS,Exchanger + Mask2Former,3,6,Durum wheat,13.024996688
+PASTIS,Exchanger + Mask2Former,3,6,"Fruit, vegetables and flowers",27.291385887
+PASTIS,Exchanger + Mask2Former,3,6,Potato,43.267173562
+PASTIS,Exchanger + Mask2Former,3,6,Fodder legumes,35.274927927
+PASTIS,Exchanger + Mask2Former,3,6,Soybean,83.961991365
+PASTIS,Exchanger + Mask2Former,3,6,Orchard,13.761925623
+PASTIS,Exchanger + Mask2Former,3,6,Mixed cereal,8.090999952
+PASTIS,Exchanger + Mask2Former,3,6,Sorghum,41.667335527
+PASTIS,TSViT,3,6,Background,65.549552394
+PASTIS,TSViT,3,6,Meadow,57.199802371
+PASTIS,TSViT,3,6,Winter wheat,18.280095279
+PASTIS,TSViT,3,6,Maize,84.086789856
+PASTIS,TSViT,3,6,Winter barley,28.133155235
+PASTIS,TSViT,3,6,Rapeseed,62.591877284
+PASTIS,TSViT,3,6,Spring barley,7.058618631
+PASTIS,TSViT,3,6,Sunflower,67.816509151
+PASTIS,TSViT,3,6,Grapevine,34.310392457
+PASTIS,TSViT,3,6,Beet,58.489765029
+PASTIS,TSViT,3,6,Winter triticale,14.558741416
+PASTIS,TSViT,3,6,Durum wheat,1.292825553
+PASTIS,TSViT,3,6,"Fruit, vegetables and flowers",36.521091948
+PASTIS,TSViT,3,6,Potato,43.288362224
+PASTIS,TSViT,3,6,Fodder legumes,25.584741612
+PASTIS,TSViT,3,6,Soybean,82.597517820
+PASTIS,TSViT,3,6,Orchard,7.587321541
+PASTIS,TSViT,3,6,Mixed cereal,6.888686872
+PASTIS,TSViT,3,6,Sorghum,25.271973752
+PASTIS,VistaFormer,3,6,Background,62.107865260
+PASTIS,VistaFormer,3,6,Meadow,55.024315703
+PASTIS,VistaFormer,3,6,Winter wheat,5.454592622
+PASTIS,VistaFormer,3,6,Maize,12.957368904
+PASTIS,VistaFormer,3,6,Winter barley,5.393740633
+PASTIS,VistaFormer,3,6,Rapeseed,5.196095071
+PASTIS,VistaFormer,3,6,Spring barley,0.140774258
+PASTIS,VistaFormer,3,6,Sunflower,1.599195738
+PASTIS,VistaFormer,3,6,Grapevine,19.133916511
+PASTIS,VistaFormer,3,6,Beet,2.632574563
+PASTIS,VistaFormer,3,6,Winter triticale,4.274692620
+PASTIS,VistaFormer,3,6,Durum wheat,1.731130676
+PASTIS,VistaFormer,3,6,"Fruit, vegetables and flowers",17.791053201
+PASTIS,VistaFormer,3,6,Potato,1.216888031
+PASTIS,VistaFormer,3,6,Fodder legumes,22.625880125
+PASTIS,VistaFormer,3,6,Soybean,0.803380313
+PASTIS,VistaFormer,3,6,Orchard,3.238998263
+PASTIS,VistaFormer,3,6,Mixed cereal,6.162108568
+PASTIS,VistaFormer,3,6,Sorghum,0.112940046
+PASTIS,AdaTAC,3,6,Background,69.462955585
+PASTIS,AdaTAC,3,6,Meadow,56.820257897
+PASTIS,AdaTAC,3,6,Winter wheat,30.014973319
+PASTIS,AdaTAC,3,6,Maize,75.800055488
+PASTIS,AdaTAC,3,6,Winter barley,28.709023319
+PASTIS,AdaTAC,3,6,Rapeseed,69.536428976
+PASTIS,AdaTAC,3,6,Spring barley,15.325684409
+PASTIS,AdaTAC,3,6,Sunflower,69.398302455
+PASTIS,AdaTAC,3,6,Grapevine,21.861641697
+PASTIS,AdaTAC,3,6,Beet,81.459516085
+PASTIS,AdaTAC,3,6,Winter triticale,6.631009468
+PASTIS,AdaTAC,3,6,Durum wheat,35.830509772
+PASTIS,AdaTAC,3,6,"Fruit, vegetables and flowers",40.385166915
+PASTIS,AdaTAC,3,6,Potato,35.700950441
+PASTIS,AdaTAC,3,6,Fodder legumes,30.723699367
+PASTIS,AdaTAC,3,6,Soybean,78.332173842
+PASTIS,AdaTAC,3,6,Orchard,28.490652140
+PASTIS,AdaTAC,3,6,Mixed cereal,8.062370062
+PASTIS,AdaTAC,3,6,Sorghum,10.562724734
+PASTIS,AdaTAC ensemble,3,6,Background,70.697919257
+PASTIS,AdaTAC ensemble,3,6,Meadow,63.268371138
+PASTIS,AdaTAC ensemble,3,6,Winter wheat,41.461819507
+PASTIS,AdaTAC ensemble,3,6,Maize,82.072576277
+PASTIS,AdaTAC ensemble,3,6,Winter barley,30.385847771
+PASTIS,AdaTAC ensemble,3,6,Rapeseed,75.964580373
+PASTIS,AdaTAC ensemble,3,6,Spring barley,20.017438842
+PASTIS,AdaTAC ensemble,3,6,Sunflower,69.026337576
+PASTIS,AdaTAC ensemble,3,6,Grapevine,28.208004632
+PASTIS,AdaTAC ensemble,3,6,Beet,85.186964101
+PASTIS,AdaTAC ensemble,3,6,Winter triticale,14.462823839
+PASTIS,AdaTAC ensemble,3,6,Durum wheat,35.123416274
+PASTIS,AdaTAC ensemble,3,6,"Fruit, vegetables and flowers",45.312883747
+PASTIS,AdaTAC ensemble,3,6,Potato,45.062836625
+PASTIS,AdaTAC ensemble,3,6,Fodder legumes,35.727384664
+PASTIS,AdaTAC ensemble,3,6,Soybean,83.669826871
+PASTIS,AdaTAC ensemble,3,6,Orchard,28.903213493
+PASTIS,AdaTAC ensemble,3,6,Mixed cereal,9.388502008
+PASTIS,AdaTAC ensemble,3,6,Sorghum,8.239216503
+PASTIS,U-TAE,4,7,Background,67.770189185
+PASTIS,U-TAE,4,7,Meadow,52.641998199
+PASTIS,U-TAE,4,7,Winter wheat,21.351386279
+PASTIS,U-TAE,4,7,Maize,75.052763497
+PASTIS,U-TAE,4,7,Winter barley,6.675881133
+PASTIS,U-TAE,4,7,Rapeseed,29.537533564
+PASTIS,U-TAE,4,7,Spring barley,1.358284177
+PASTIS,U-TAE,4,7,Sunflower,44.457367927
+PASTIS,U-TAE,4,7,Grapevine,46.484794016
+PASTIS,U-TAE,4,7,Beet,65.142867871
+PASTIS,U-TAE,4,7,Winter triticale,2.226835252
+PASTIS,U-TAE,4,7,Durum wheat,14.259555031
+PASTIS,U-TAE,4,7,"Fruit, vegetables and flowers",19.115096162
+PASTIS,U-TAE,4,7,Potato,13.416901577
+PASTIS,U-TAE,4,7,Fodder legumes,23.664725671
+PASTIS,U-TAE,4,7,Soybean,71.440020035
+PASTIS,U-TAE,4,7,Orchard,23.773499167
+PASTIS,U-TAE,4,7,Mixed cereal,5.300253969
+PASTIS,U-TAE,4,7,Sorghum,14.369524821
+PASTIS,Exchanger + U-Net,4,7,Background,66.172718931
+PASTIS,Exchanger + U-Net,4,7,Meadow,54.809531495
+PASTIS,Exchanger + U-Net,4,7,Winter wheat,16.669464065
+PASTIS,Exchanger + U-Net,4,7,Maize,83.695831999
+PASTIS,Exchanger + U-Net,4,7,Winter barley,11.101268584
+PASTIS,Exchanger + U-Net,4,7,Rapeseed,45.035531748
+PASTIS,Exchanger + U-Net,4,7,Spring barley,0.874572455
+PASTIS,Exchanger + U-Net,4,7,Sunflower,37.085346904
+PASTIS,Exchanger + U-Net,4,7,Grapevine,49.716840435
+PASTIS,Exchanger + U-Net,4,7,Beet,70.713771740
+PASTIS,Exchanger + U-Net,4,7,Winter triticale,5.807051122
+PASTIS,Exchanger + U-Net,4,7,Durum wheat,24.419428810
+PASTIS,Exchanger + U-Net,4,7,"Fruit, vegetables and flowers",22.452683935
+PASTIS,Exchanger + U-Net,4,7,Potato,8.004598088
+PASTIS,Exchanger + U-Net,4,7,Fodder legumes,26.364364872
+PASTIS,Exchanger + U-Net,4,7,Soybean,80.611584947
+PASTIS,Exchanger + U-Net,4,7,Orchard,37.823499471
+PASTIS,Exchanger + U-Net,4,7,Mixed cereal,3.563019934
+PASTIS,Exchanger + U-Net,4,7,Sorghum,18.738390290
+PASTIS,Exchanger + Mask2Former,4,7,Background,70.567530502
+PASTIS,Exchanger + Mask2Former,4,7,Meadow,59.364832398
+PASTIS,Exchanger + Mask2Former,4,7,Winter wheat,17.437982936
+PASTIS,Exchanger + Mask2Former,4,7,Maize,82.487340805
+PASTIS,Exchanger + Mask2Former,4,7,Winter barley,13.610483230
+PASTIS,Exchanger + Mask2Former,4,7,Rapeseed,39.994688828
+PASTIS,Exchanger + Mask2Former,4,7,Spring barley,4.600608753
+PASTIS,Exchanger + Mask2Former,4,7,Sunflower,56.099859959
+PASTIS,Exchanger + Mask2Former,4,7,Grapevine,49.529434693
+PASTIS,Exchanger + Mask2Former,4,7,Beet,62.002779996
+PASTIS,Exchanger + Mask2Former,4,7,Winter triticale,5.906965671
+PASTIS,Exchanger + Mask2Former,4,7,Durum wheat,9.716210235
+PASTIS,Exchanger + Mask2Former,4,7,"Fruit, vegetables and flowers",13.622174583
+PASTIS,Exchanger + Mask2Former,4,7,Potato,5.852261101
+PASTIS,Exchanger + Mask2Former,4,7,Fodder legumes,23.619614727
+PASTIS,Exchanger + Mask2Former,4,7,Soybean,74.715959483
+PASTIS,Exchanger + Mask2Former,4,7,Orchard,20.032051282
+PASTIS,Exchanger + Mask2Former,4,7,Mixed cereal,4.291160047
+PASTIS,Exchanger + Mask2Former,4,7,Sorghum,8.453669010
+PASTIS,TSViT,4,7,Background,64.380960239
+PASTIS,TSViT,4,7,Meadow,56.607166012
+PASTIS,TSViT,4,7,Winter wheat,25.187025171
+PASTIS,TSViT,4,7,Maize,79.972260562
+PASTIS,TSViT,4,7,Winter barley,4.997587911
+PASTIS,TSViT,4,7,Rapeseed,50.632337054
+PASTIS,TSViT,4,7,Spring barley,0.729258142
+PASTIS,TSViT,4,7,Sunflower,24.947770241
+PASTIS,TSViT,4,7,Grapevine,28.616881756
+PASTIS,TSViT,4,7,Beet,38.851864193
+PASTIS,TSViT,4,7,Winter triticale,5.017434535
+PASTIS,TSViT,4,7,Durum wheat,4.088198368
+PASTIS,TSViT,4,7,"Fruit, vegetables and flowers",18.270406688
+PASTIS,TSViT,4,7,Potato,1.672825750
+PASTIS,TSViT,4,7,Fodder legumes,26.553372278
+PASTIS,TSViT,4,7,Soybean,80.798571169
+PASTIS,TSViT,4,7,Orchard,16.949675826
+PASTIS,TSViT,4,7,Mixed cereal,4.969878111
+PASTIS,TSViT,4,7,Sorghum,5.611487343
+PASTIS,VistaFormer,4,7,Background,62.330348126
+PASTIS,VistaFormer,4,7,Meadow,54.572440940
+PASTIS,VistaFormer,4,7,Winter wheat,9.054532489
+PASTIS,VistaFormer,4,7,Maize,5.923691998
+PASTIS,VistaFormer,4,7,Winter barley,17.357021226
+PASTIS,VistaFormer,4,7,Rapeseed,13.277684233
+PASTIS,VistaFormer,4,7,Spring barley,0.448262358
+PASTIS,VistaFormer,4,7,Sunflower,2.889218145
+PASTIS,VistaFormer,4,7,Grapevine,17.814183948
+PASTIS,VistaFormer,4,7,Beet,2.023244753
+PASTIS,VistaFormer,4,7,Winter triticale,3.542035958
+PASTIS,VistaFormer,4,7,Durum wheat,0.529666986
+PASTIS,VistaFormer,4,7,"Fruit, vegetables and flowers",17.374052943
+PASTIS,VistaFormer,4,7,Potato,4.656045449
+PASTIS,VistaFormer,4,7,Fodder legumes,23.354801899
+PASTIS,VistaFormer,4,7,Soybean,1.512028116
+PASTIS,VistaFormer,4,7,Orchard,3.680083379
+PASTIS,VistaFormer,4,7,Mixed cereal,5.788477542
+PASTIS,VistaFormer,4,7,Sorghum,0.747343533
+PASTIS,AdaTAC,4,7,Background,67.025386174
+PASTIS,AdaTAC,4,7,Meadow,48.280060942
+PASTIS,AdaTAC,4,7,Winter wheat,28.391161017
+PASTIS,AdaTAC,4,7,Maize,76.977834765
+PASTIS,AdaTAC,4,7,Winter barley,17.014473320
+PASTIS,AdaTAC,4,7,Rapeseed,52.140074826
+PASTIS,AdaTAC,4,7,Spring barley,1.274727149
+PASTIS,AdaTAC,4,7,Sunflower,45.760704239
+PASTIS,AdaTAC,4,7,Grapevine,45.819986895
+PASTIS,AdaTAC,4,7,Beet,69.051970404
+PASTIS,AdaTAC,4,7,Winter triticale,3.232638502
+PASTIS,AdaTAC,4,7,Durum wheat,24.989507021
+PASTIS,AdaTAC,4,7,"Fruit, vegetables and flowers",23.631668301
+PASTIS,AdaTAC,4,7,Potato,0.976251195
+PASTIS,AdaTAC,4,7,Fodder legumes,29.586423369
+PASTIS,AdaTAC,4,7,Soybean,67.322240477
+PASTIS,AdaTAC,4,7,Orchard,32.234976367
+PASTIS,AdaTAC,4,7,Mixed cereal,5.395719513
+PASTIS,AdaTAC,4,7,Sorghum,8.557751135
+PASTIS,AdaTAC ensemble,4,7,Background,67.336801249
+PASTIS,AdaTAC ensemble,4,7,Meadow,54.140316389
+PASTIS,AdaTAC ensemble,4,7,Winter wheat,34.406700626
+PASTIS,AdaTAC ensemble,4,7,Maize,81.307096422
+PASTIS,AdaTAC ensemble,4,7,Winter barley,23.508903279
+PASTIS,AdaTAC ensemble,4,7,Rapeseed,60.150943396
+PASTIS,AdaTAC ensemble,4,7,Spring barley,1.125966066
+PASTIS,AdaTAC ensemble,4,7,Sunflower,54.924652402
+PASTIS,AdaTAC ensemble,4,7,Grapevine,54.376341025
+PASTIS,AdaTAC ensemble,4,7,Beet,72.575687862
+PASTIS,AdaTAC ensemble,4,7,Winter triticale,9.581445455
+PASTIS,AdaTAC ensemble,4,7,Durum wheat,30.527493917
+PASTIS,AdaTAC ensemble,4,7,"Fruit, vegetables and flowers",28.060649768
+PASTIS,AdaTAC ensemble,4,7,Potato,1.415696119
+PASTIS,AdaTAC ensemble,4,7,Fodder legumes,35.098157419
+PASTIS,AdaTAC ensemble,4,7,Soybean,77.094520592
+PASTIS,AdaTAC ensemble,4,7,Orchard,34.760643573
+PASTIS,AdaTAC ensemble,4,7,Mixed cereal,6.652314501
+PASTIS,AdaTAC ensemble,4,7,Sorghum,12.429234657
+PASTIS,U-TAE,5,8,Background,68.804232668
+PASTIS,U-TAE,5,8,Meadow,56.060966401
+PASTIS,U-TAE,5,8,Winter wheat,65.050691734
+PASTIS,U-TAE,5,8,Maize,64.800385228
+PASTIS,U-TAE,5,8,Winter barley,4.866280495
+PASTIS,U-TAE,5,8,Rapeseed,57.492748199
+PASTIS,U-TAE,5,8,Spring barley,1.732833312
+PASTIS,U-TAE,5,8,Sunflower,14.992950605
+PASTIS,U-TAE,5,8,Grapevine,41.432280969
+PASTIS,U-TAE,5,8,Beet,44.731760875
+PASTIS,U-TAE,5,8,Winter triticale,9.745784170
+PASTIS,U-TAE,5,8,Durum wheat,24.562933433
+PASTIS,U-TAE,5,8,"Fruit, vegetables and flowers",22.160167725
+PASTIS,U-TAE,5,8,Potato,17.412163116
+PASTIS,U-TAE,5,8,Fodder legumes,27.511939429
+PASTIS,U-TAE,5,8,Soybean,20.979648011
+PASTIS,U-TAE,5,8,Orchard,33.687278946
+PASTIS,U-TAE,5,8,Mixed cereal,16.494845361
+PASTIS,U-TAE,5,8,Sorghum,5.042670748
+PASTIS,Exchanger + U-Net,5,8,Background,67.384084984
+PASTIS,Exchanger + U-Net,5,8,Meadow,59.831403136
+PASTIS,Exchanger + U-Net,5,8,Winter wheat,64.687668842
+PASTIS,Exchanger + U-Net,5,8,Maize,67.211134875
+PASTIS,Exchanger + U-Net,5,8,Winter barley,37.772654383
+PASTIS,Exchanger + U-Net,5,8,Rapeseed,68.546081661
+PASTIS,Exchanger + U-Net,5,8,Spring barley,1.157376012
+PASTIS,Exchanger + U-Net,5,8,Sunflower,18.405496962
+PASTIS,Exchanger + U-Net,5,8,Grapevine,49.474360740
+PASTIS,Exchanger + U-Net,5,8,Beet,28.093489646
+PASTIS,Exchanger + U-Net,5,8,Winter triticale,16.687462780
+PASTIS,Exchanger + U-Net,5,8,Durum wheat,36.696841756
+PASTIS,Exchanger + U-Net,5,8,"Fruit, vegetables and flowers",18.257044607
+PASTIS,Exchanger + U-Net,5,8,Potato,8.646922751
+PASTIS,Exchanger + U-Net,5,8,Fodder legumes,30.728711342
+PASTIS,Exchanger + U-Net,5,8,Soybean,18.647140441
+PASTIS,Exchanger + U-Net,5,8,Orchard,47.122575448
+PASTIS,Exchanger + U-Net,5,8,Mixed cereal,13.763498463
+PASTIS,Exchanger + U-Net,5,8,Sorghum,7.316288568
+PASTIS,Exchanger + Mask2Former,5,8,Background,70.343975262
+PASTIS,Exchanger + Mask2Former,5,8,Meadow,60.046329075
+PASTIS,Exchanger + Mask2Former,5,8,Winter wheat,57.575200258
+PASTIS,Exchanger + Mask2Former,5,8,Maize,68.640383792
+PASTIS,Exchanger + Mask2Former,5,8,Winter barley,26.103682301
+PASTIS,Exchanger + Mask2Former,5,8,Rapeseed,65.336724092
+PASTIS,Exchanger + Mask2Former,5,8,Spring barley,5.895951392
+PASTIS,Exchanger + Mask2Former,5,8,Sunflower,23.147884798
+PASTIS,Exchanger + Mask2Former,5,8,Grapevine,46.390502791
+PASTIS,Exchanger + Mask2Former,5,8,Beet,28.325322498
+PASTIS,Exchanger + Mask2Former,5,8,Winter triticale,9.189295445
+PASTIS,Exchanger + Mask2Former,5,8,Durum wheat,6.027467220
+PASTIS,Exchanger + Mask2Former,5,8,"Fruit, vegetables and flowers",8.448096470
+PASTIS,Exchanger + Mask2Former,5,8,Potato,5.209307443
+PASTIS,Exchanger + Mask2Former,5,8,Fodder legumes,29.089263663
+PASTIS,Exchanger + Mask2Former,5,8,Soybean,36.247363221
+PASTIS,Exchanger + Mask2Former,5,8,Orchard,28.844871712
+PASTIS,Exchanger + Mask2Former,5,8,Mixed cereal,10.959521680
+PASTIS,Exchanger + Mask2Former,5,8,Sorghum,4.441782786
+PASTIS,TSViT,5,8,Background,64.723690433
+PASTIS,TSViT,5,8,Meadow,53.131949615
+PASTIS,TSViT,5,8,Winter wheat,59.715508811
+PASTIS,TSViT,5,8,Maize,52.962064539
+PASTIS,TSViT,5,8,Winter barley,8.244477809
+PASTIS,TSViT,5,8,Rapeseed,71.131309540
+PASTIS,TSViT,5,8,Spring barley,5.495479525
+PASTIS,TSViT,5,8,Sunflower,15.939330888
+PASTIS,TSViT,5,8,Grapevine,36.020770270
+PASTIS,TSViT,5,8,Beet,30.653824782
+PASTIS,TSViT,5,8,Winter triticale,6.166529485
+PASTIS,TSViT,5,8,Durum wheat,15.608210497
+PASTIS,TSViT,5,8,"Fruit, vegetables and flowers",17.375562186
+PASTIS,TSViT,5,8,Potato,2.853230701
+PASTIS,TSViT,5,8,Fodder legumes,27.341618504
+PASTIS,TSViT,5,8,Soybean,8.248978580
+PASTIS,TSViT,5,8,Orchard,28.709796806
+PASTIS,TSViT,5,8,Mixed cereal,9.132689313
+PASTIS,TSViT,5,8,Sorghum,1.576508294
+PASTIS,VistaFormer,5,8,Background,63.024730775
+PASTIS,VistaFormer,5,8,Meadow,56.463542755
+PASTIS,VistaFormer,5,8,Winter wheat,42.564474729
+PASTIS,VistaFormer,5,8,Maize,5.403256040
+PASTIS,VistaFormer,5,8,Winter barley,33.078853696
+PASTIS,VistaFormer,5,8,Rapeseed,49.336900705
+PASTIS,VistaFormer,5,8,Spring barley,2.750280392
+PASTIS,VistaFormer,5,8,Sunflower,1.911754381
+PASTIS,VistaFormer,5,8,Grapevine,20.575823325
+PASTIS,VistaFormer,5,8,Beet,3.863751193
+PASTIS,VistaFormer,5,8,Winter triticale,8.850078231
+PASTIS,VistaFormer,5,8,Durum wheat,11.338820034
+PASTIS,VistaFormer,5,8,"Fruit, vegetables and flowers",16.545494218
+PASTIS,VistaFormer,5,8,Potato,2.694128311
+PASTIS,VistaFormer,5,8,Fodder legumes,26.516511270
+PASTIS,VistaFormer,5,8,Soybean,1.966937159
+PASTIS,VistaFormer,5,8,Orchard,9.353640686
+PASTIS,VistaFormer,5,8,Mixed cereal,14.114908595
+PASTIS,VistaFormer,5,8,Sorghum,1.378693423
+PASTIS,AdaTAC,5,8,Background,68.726554837
+PASTIS,AdaTAC,5,8,Meadow,52.558865198
+PASTIS,AdaTAC,5,8,Winter wheat,62.211559328
+PASTIS,AdaTAC,5,8,Maize,57.641251881
+PASTIS,AdaTAC,5,8,Winter barley,29.234037139
+PASTIS,AdaTAC,5,8,Rapeseed,61.344764162
+PASTIS,AdaTAC,5,8,Spring barley,1.865261066
+PASTIS,AdaTAC,5,8,Sunflower,5.965745341
+PASTIS,AdaTAC,5,8,Grapevine,43.748311166
+PASTIS,AdaTAC,5,8,Beet,23.823718833
+PASTIS,AdaTAC,5,8,Winter triticale,10.735164835
+PASTIS,AdaTAC,5,8,Durum wheat,40.478928304
+PASTIS,AdaTAC,5,8,"Fruit, vegetables and flowers",19.701558762
+PASTIS,AdaTAC,5,8,Potato,8.904109589
+PASTIS,AdaTAC,5,8,Fodder legumes,27.611592147
+PASTIS,AdaTAC,5,8,Soybean,8.748687601
+PASTIS,AdaTAC,5,8,Orchard,42.098820044
+PASTIS,AdaTAC,5,8,Mixed cereal,10.533782457
+PASTIS,AdaTAC,5,8,Sorghum,4.416063796
+PASTIS,AdaTAC ensemble,5,8,Background,69.318014211
+PASTIS,AdaTAC ensemble,5,8,Meadow,59.511462971
+PASTIS,AdaTAC ensemble,5,8,Winter wheat,69.394954758
+PASTIS,AdaTAC ensemble,5,8,Maize,67.354840166
+PASTIS,AdaTAC ensemble,5,8,Winter barley,37.916740435
+PASTIS,AdaTAC ensemble,5,8,Rapeseed,79.208228458
+PASTIS,AdaTAC ensemble,5,8,Spring barley,9.691621059
+PASTIS,AdaTAC ensemble,5,8,Sunflower,15.160817311
+PASTIS,AdaTAC ensemble,5,8,Grapevine,51.761102042
+PASTIS,AdaTAC ensemble,5,8,Beet,20.876705122
+PASTIS,AdaTAC ensemble,5,8,Winter triticale,12.209104918
+PASTIS,AdaTAC ensemble,5,8,Durum wheat,40.115050600
+PASTIS,AdaTAC ensemble,5,8,"Fruit, vegetables and flowers",19.704825639
+PASTIS,AdaTAC ensemble,5,8,Potato,7.191683857
+PASTIS,AdaTAC ensemble,5,8,Fodder legumes,35.890270656
+PASTIS,AdaTAC ensemble,5,8,Soybean,6.770334419
+PASTIS,AdaTAC ensemble,5,8,Orchard,43.637465763
+PASTIS,AdaTAC ensemble,5,8,Mixed cereal,15.829455561
+PASTIS,AdaTAC ensemble,5,8,Sorghum,8.287923265
+PASTIS,U-TAE,6,9,Background,63.671279597
+PASTIS,U-TAE,6,9,Meadow,54.033827798
+PASTIS,U-TAE,6,9,Winter wheat,60.066251685
+PASTIS,U-TAE,6,9,Maize,4.045299152
+PASTIS,U-TAE,6,9,Winter barley,4.092228335
+PASTIS,U-TAE,6,9,Rapeseed,68.703366337
+PASTIS,U-TAE,6,9,Spring barley,1.604461778
+PASTIS,U-TAE,6,9,Sunflower,6.155405895
+PASTIS,U-TAE,6,9,Grapevine,41.891982357
+PASTIS,U-TAE,6,9,Beet,0.124521254
+PASTIS,U-TAE,6,9,Winter triticale,7.762156856
+PASTIS,U-TAE,6,9,Durum wheat,32.279889786
+PASTIS,U-TAE,6,9,"Fruit, vegetables and flowers",15.028015724
+PASTIS,U-TAE,6,9,Potato,3.014429568
+PASTIS,U-TAE,6,9,Fodder legumes,20.842353867
+PASTIS,U-TAE,6,9,Soybean,0.751305594
+PASTIS,U-TAE,6,9,Orchard,29.814160543
+PASTIS,U-TAE,6,9,Mixed cereal,13.719700698
+PASTIS,U-TAE,6,9,Sorghum,2.285133373
+PASTIS,Exchanger + U-Net,6,9,Background,62.037006551
+PASTIS,Exchanger + U-Net,6,9,Meadow,56.438137128
+PASTIS,Exchanger + U-Net,6,9,Winter wheat,75.206758407
+PASTIS,Exchanger + U-Net,6,9,Maize,5.668763374
+PASTIS,Exchanger + U-Net,6,9,Winter barley,54.745889387
+PASTIS,Exchanger + U-Net,6,9,Rapeseed,86.889077457
+PASTIS,Exchanger + U-Net,6,9,Spring barley,15.560890441
+PASTIS,Exchanger + U-Net,6,9,Sunflower,13.202692003
+PASTIS,Exchanger + U-Net,6,9,Grapevine,42.153986471
+PASTIS,Exchanger + U-Net,6,9,Beet,4.124862688
+PASTIS,Exchanger + U-Net,6,9,Winter triticale,23.255915417
+PASTIS,Exchanger + U-Net,6,9,Durum wheat,37.068705362
+PASTIS,Exchanger + U-Net,6,9,"Fruit, vegetables and flowers",13.761919154
+PASTIS,Exchanger + U-Net,6,9,Potato,6.177333785
+PASTIS,Exchanger + U-Net,6,9,Fodder legumes,34.027461517
+PASTIS,Exchanger + U-Net,6,9,Soybean,0.550486930
+PASTIS,Exchanger + U-Net,6,9,Orchard,38.454373305
+PASTIS,Exchanger + U-Net,6,9,Mixed cereal,21.939190760
+PASTIS,Exchanger + U-Net,6,9,Sorghum,1.755832008
+PASTIS,Exchanger + Mask2Former,6,9,Background,67.861498566
+PASTIS,Exchanger + Mask2Former,6,9,Meadow,57.934066708
+PASTIS,Exchanger + Mask2Former,6,9,Winter wheat,71.576735563
+PASTIS,Exchanger + Mask2Former,6,9,Maize,13.918446970
+PASTIS,Exchanger + Mask2Former,6,9,Winter barley,36.018632865
+PASTIS,Exchanger + Mask2Former,6,9,Rapeseed,83.829960112
+PASTIS,Exchanger + Mask2Former,6,9,Spring barley,15.898854716
+PASTIS,Exchanger + Mask2Former,6,9,Sunflower,9.074850002
+PASTIS,Exchanger + Mask2Former,6,9,Grapevine,40.222696255
+PASTIS,Exchanger + Mask2Former,6,9,Beet,18.327322584
+PASTIS,Exchanger + Mask2Former,6,9,Winter triticale,18.614907997
+PASTIS,Exchanger + Mask2Former,6,9,Durum wheat,9.050857513
+PASTIS,Exchanger + Mask2Former,6,9,"Fruit, vegetables and flowers",9.336435765
+PASTIS,Exchanger + Mask2Former,6,9,Potato,6.307584691
+PASTIS,Exchanger + Mask2Former,6,9,Fodder legumes,20.188773263
+PASTIS,Exchanger + Mask2Former,6,9,Soybean,3.555793800
+PASTIS,Exchanger + Mask2Former,6,9,Orchard,22.459141051
+PASTIS,Exchanger + Mask2Former,6,9,Mixed cereal,11.666647689
+PASTIS,Exchanger + Mask2Former,6,9,Sorghum,2.379513813
+PASTIS,TSViT,6,9,Background,59.077016072
+PASTIS,TSViT,6,9,Meadow,51.052388219
+PASTIS,TSViT,6,9,Winter wheat,68.986088822
+PASTIS,TSViT,6,9,Maize,3.861917462
+PASTIS,TSViT,6,9,Winter barley,13.429823138
+PASTIS,TSViT,6,9,Rapeseed,81.878605562
+PASTIS,TSViT,6,9,Spring barley,9.800705323
+PASTIS,TSViT,6,9,Sunflower,5.671308663
+PASTIS,TSViT,6,9,Grapevine,34.462294755
+PASTIS,TSViT,6,9,Beet,2.946651213
+PASTIS,TSViT,6,9,Winter triticale,12.229228159
+PASTIS,TSViT,6,9,Durum wheat,22.798225173
+PASTIS,TSViT,6,9,"Fruit, vegetables and flowers",16.690454063
+PASTIS,TSViT,6,9,Potato,4.480931331
+PASTIS,TSViT,6,9,Fodder legumes,28.025516074
+PASTIS,TSViT,6,9,Soybean,0.074829194
+PASTIS,TSViT,6,9,Orchard,22.594250797
+PASTIS,TSViT,6,9,Mixed cereal,12.428519624
+PASTIS,TSViT,6,9,Sorghum,1.753223812
+PASTIS,VistaFormer,6,9,Background,63.494218844
+PASTIS,VistaFormer,6,9,Meadow,57.104346696
+PASTIS,VistaFormer,6,9,Winter wheat,71.126267764
+PASTIS,VistaFormer,6,9,Maize,11.015728316
+PASTIS,VistaFormer,6,9,Winter barley,50.428957008
+PASTIS,VistaFormer,6,9,Rapeseed,72.002840801
+PASTIS,VistaFormer,6,9,Spring barley,7.004046365
+PASTIS,VistaFormer,6,9,Sunflower,4.077687590
+PASTIS,VistaFormer,6,9,Grapevine,23.864878816
+PASTIS,VistaFormer,6,9,Beet,1.187617343
+PASTIS,VistaFormer,6,9,Winter triticale,18.898297199
+PASTIS,VistaFormer,6,9,Durum wheat,28.578021102
+PASTIS,VistaFormer,6,9,"Fruit, vegetables and flowers",15.791113509
+PASTIS,VistaFormer,6,9,Potato,3.899340878
+PASTIS,VistaFormer,6,9,Fodder legumes,25.728958782
+PASTIS,VistaFormer,6,9,Soybean,2.449377670
+PASTIS,VistaFormer,6,9,Orchard,15.737763487
+PASTIS,VistaFormer,6,9,Mixed cereal,23.028242285
+PASTIS,VistaFormer,6,9,Sorghum,1.572513562
+PASTIS,AdaTAC,6,9,Background,61.427285740
+PASTIS,AdaTAC,6,9,Meadow,33.256819245
+PASTIS,AdaTAC,6,9,Winter wheat,55.080403375
+PASTIS,AdaTAC,6,9,Maize,5.693186933
+PASTIS,AdaTAC,6,9,Winter barley,24.073306773
+PASTIS,AdaTAC,6,9,Rapeseed,48.490525836
+PASTIS,AdaTAC,6,9,Spring barley,11.912790821
+PASTIS,AdaTAC,6,9,Sunflower,5.235933780
+PASTIS,AdaTAC,6,9,Grapevine,38.662419498
+PASTIS,AdaTAC,6,9,Beet,2.488193919
+PASTIS,AdaTAC,6,9,Winter triticale,8.089692586
+PASTIS,AdaTAC,6,9,Durum wheat,31.022943572
+PASTIS,AdaTAC,6,9,"Fruit, vegetables and flowers",11.713137890
+PASTIS,AdaTAC,6,9,Potato,8.508054724
+PASTIS,AdaTAC,6,9,Fodder legumes,25.630070816
+PASTIS,AdaTAC,6,9,Soybean,1.373667062
+PASTIS,AdaTAC,6,9,Orchard,40.202782963
+PASTIS,AdaTAC,6,9,Mixed cereal,6.788699914
+PASTIS,AdaTAC,6,9,Sorghum,2.488369675
+PASTIS,AdaTAC ensemble,6,9,Background,58.767448997
+PASTIS,AdaTAC ensemble,6,9,Meadow,34.242953117
+PASTIS,AdaTAC ensemble,6,9,Winter wheat,60.940124363
+PASTIS,AdaTAC ensemble,6,9,Maize,8.648749550
+PASTIS,AdaTAC ensemble,6,9,Winter barley,27.207448427
+PASTIS,AdaTAC ensemble,6,9,Rapeseed,69.399178616
+PASTIS,AdaTAC ensemble,6,9,Spring barley,5.263510197
+PASTIS,AdaTAC ensemble,6,9,Sunflower,6.970683398
+PASTIS,AdaTAC ensemble,6,9,Grapevine,47.693695932
+PASTIS,AdaTAC ensemble,6,9,Beet,2.311090771
+PASTIS,AdaTAC ensemble,6,9,Winter triticale,17.565941230
+PASTIS,AdaTAC ensemble,6,9,Durum wheat,13.894024449
+PASTIS,AdaTAC ensemble,6,9,"Fruit, vegetables and flowers",11.870239234
+PASTIS,AdaTAC ensemble,6,9,Potato,1.891097363
+PASTIS,AdaTAC ensemble,6,9,Fodder legumes,34.583532126
+PASTIS,AdaTAC ensemble,6,9,Soybean,0.415246005
+PASTIS,AdaTAC ensemble,6,9,Orchard,47.058823529
+PASTIS,AdaTAC ensemble,6,9,Mixed cereal,8.214007549
+PASTIS,AdaTAC ensemble,6,9,Sorghum,3.835047483
+PASTIS,U-TAE,7,10,Background,69.908611861
+PASTIS,U-TAE,7,10,Meadow,61.531709187
+PASTIS,U-TAE,7,10,Winter wheat,75.053026376
+PASTIS,U-TAE,7,10,Maize,57.733402692
+PASTIS,U-TAE,7,10,Winter barley,73.723088654
+PASTIS,U-TAE,7,10,Rapeseed,87.333572386
+PASTIS,U-TAE,7,10,Spring barley,24.991929626
+PASTIS,U-TAE,7,10,Sunflower,30.401606052
+PASTIS,U-TAE,7,10,Grapevine,51.175544424
+PASTIS,U-TAE,7,10,Beet,76.558107890
+PASTIS,U-TAE,7,10,Winter triticale,36.983324530
+PASTIS,U-TAE,7,10,Durum wheat,60.124051117
+PASTIS,U-TAE,7,10,"Fruit, vegetables and flowers",31.735375742
+PASTIS,U-TAE,7,10,Potato,21.732802417
+PASTIS,U-TAE,7,10,Fodder legumes,25.991866079
+PASTIS,U-TAE,7,10,Soybean,0.714473658
+PASTIS,U-TAE,7,10,Orchard,38.271387560
+PASTIS,U-TAE,7,10,Mixed cereal,20.633167393
+PASTIS,U-TAE,7,10,Sorghum,3.222563860
+PASTIS,Exchanger + U-Net,7,10,Background,70.895422023
+PASTIS,Exchanger + U-Net,7,10,Meadow,62.841567020
+PASTIS,Exchanger + U-Net,7,10,Winter wheat,82.845801738
+PASTIS,Exchanger + U-Net,7,10,Maize,61.540862270
+PASTIS,Exchanger + U-Net,7,10,Winter barley,82.023773053
+PASTIS,Exchanger + U-Net,7,10,Rapeseed,89.106891289
+PASTIS,Exchanger + U-Net,7,10,Spring barley,50.685927673
+PASTIS,Exchanger + U-Net,7,10,Sunflower,32.385251397
+PASTIS,Exchanger + U-Net,7,10,Grapevine,54.942806907
+PASTIS,Exchanger + U-Net,7,10,Beet,69.238973921
+PASTIS,Exchanger + U-Net,7,10,Winter triticale,44.795046106
+PASTIS,Exchanger + U-Net,7,10,Durum wheat,67.595401711
+PASTIS,Exchanger + U-Net,7,10,"Fruit, vegetables and flowers",25.205686701
+PASTIS,Exchanger + U-Net,7,10,Potato,25.775829203
+PASTIS,Exchanger + U-Net,7,10,Fodder legumes,38.579130394
+PASTIS,Exchanger + U-Net,7,10,Soybean,5.896913802
+PASTIS,Exchanger + U-Net,7,10,Orchard,43.955709371
+PASTIS,Exchanger + U-Net,7,10,Mixed cereal,33.378047165
+PASTIS,Exchanger + U-Net,7,10,Sorghum,4.258020192
+PASTIS,Exchanger + Mask2Former,7,10,Background,72.770637339
+PASTIS,Exchanger + Mask2Former,7,10,Meadow,64.768579851
+PASTIS,Exchanger + Mask2Former,7,10,Winter wheat,77.393049568
+PASTIS,Exchanger + Mask2Former,7,10,Maize,59.871162109
+PASTIS,Exchanger + Mask2Former,7,10,Winter barley,76.713115515
+PASTIS,Exchanger + Mask2Former,7,10,Rapeseed,86.723487015
+PASTIS,Exchanger + Mask2Former,7,10,Spring barley,48.560239101
+PASTIS,Exchanger + Mask2Former,7,10,Sunflower,31.495593032
+PASTIS,Exchanger + Mask2Former,7,10,Grapevine,51.778850830
+PASTIS,Exchanger + Mask2Former,7,10,Beet,73.507084243
+PASTIS,Exchanger + Mask2Former,7,10,Winter triticale,35.826687248
+PASTIS,Exchanger + Mask2Former,7,10,Durum wheat,51.314908574
+PASTIS,Exchanger + Mask2Former,7,10,"Fruit, vegetables and flowers",21.155639766
+PASTIS,Exchanger + Mask2Former,7,10,Potato,30.416380437
+PASTIS,Exchanger + Mask2Former,7,10,Fodder legumes,33.849852645
+PASTIS,Exchanger + Mask2Former,7,10,Soybean,19.062129528
+PASTIS,Exchanger + Mask2Former,7,10,Orchard,34.623959187
+PASTIS,Exchanger + Mask2Former,7,10,Mixed cereal,22.189633731
+PASTIS,Exchanger + Mask2Former,7,10,Sorghum,6.811091476
+PASTIS,TSViT,7,10,Background,67.785783875
+PASTIS,TSViT,7,10,Meadow,57.898152589
+PASTIS,TSViT,7,10,Winter wheat,81.341290552
+PASTIS,TSViT,7,10,Maize,47.059885483
+PASTIS,TSViT,7,10,Winter barley,71.309405460
+PASTIS,TSViT,7,10,Rapeseed,87.783325233
+PASTIS,TSViT,7,10,Spring barley,28.968170320
+PASTIS,TSViT,7,10,Sunflower,10.058012693
+PASTIS,TSViT,7,10,Grapevine,32.192180510
+PASTIS,TSViT,7,10,Beet,74.579054065
+PASTIS,TSViT,7,10,Winter triticale,40.122922196
+PASTIS,TSViT,7,10,Durum wheat,52.097714257
+PASTIS,TSViT,7,10,"Fruit, vegetables and flowers",21.907617227
+PASTIS,TSViT,7,10,Potato,21.004547724
+PASTIS,TSViT,7,10,Fodder legumes,27.390925762
+PASTIS,TSViT,7,10,Soybean,2.651391849
+PASTIS,TSViT,7,10,Orchard,31.686155822
+PASTIS,TSViT,7,10,Mixed cereal,16.602268787
+PASTIS,TSViT,7,10,Sorghum,3.798384179
+PASTIS,VistaFormer,7,10,Background,67.364297022
+PASTIS,VistaFormer,7,10,Meadow,61.895095911
+PASTIS,VistaFormer,7,10,Winter wheat,77.711698221
+PASTIS,VistaFormer,7,10,Maize,35.247756946
+PASTIS,VistaFormer,7,10,Winter barley,77.160501339
+PASTIS,VistaFormer,7,10,Rapeseed,84.459359241
+PASTIS,VistaFormer,7,10,Spring barley,16.239963206
+PASTIS,VistaFormer,7,10,Sunflower,18.907128243
+PASTIS,VistaFormer,7,10,Grapevine,37.581689516
+PASTIS,VistaFormer,7,10,Beet,13.105173862
+PASTIS,VistaFormer,7,10,Winter triticale,45.359722668
+PASTIS,VistaFormer,7,10,Durum wheat,40.661226198
+PASTIS,VistaFormer,7,10,"Fruit, vegetables and flowers",26.609298532
+PASTIS,VistaFormer,7,10,Potato,19.614889837
+PASTIS,VistaFormer,7,10,Fodder legumes,32.309890569
+PASTIS,VistaFormer,7,10,Soybean,12.655163269
+PASTIS,VistaFormer,7,10,Orchard,17.865470852
+PASTIS,VistaFormer,7,10,Mixed cereal,32.698886063
+PASTIS,VistaFormer,7,10,Sorghum,1.952115237
+PASTIS,AdaTAC,7,10,Background,70.104208606
+PASTIS,AdaTAC,7,10,Meadow,60.070315151
+PASTIS,AdaTAC,7,10,Winter wheat,51.583719184
+PASTIS,AdaTAC,7,10,Maize,57.020975802
+PASTIS,AdaTAC,7,10,Winter barley,64.709348923
+PASTIS,AdaTAC,7,10,Rapeseed,77.870833988
+PASTIS,AdaTAC,7,10,Spring barley,30.597887309
+PASTIS,AdaTAC,7,10,Sunflower,7.710448256
+PASTIS,AdaTAC,7,10,Grapevine,45.991079587
+PASTIS,AdaTAC,7,10,Beet,61.965530171
+PASTIS,AdaTAC,7,10,Winter triticale,13.927614188
+PASTIS,AdaTAC,7,10,Durum wheat,59.346045183
+PASTIS,AdaTAC,7,10,"Fruit, vegetables and flowers",20.209314017
+PASTIS,AdaTAC,7,10,Potato,13.682752005
+PASTIS,AdaTAC,7,10,Fodder legumes,34.089563199
+PASTIS,AdaTAC,7,10,Soybean,6.693698981
+PASTIS,AdaTAC,7,10,Orchard,46.220234061
+PASTIS,AdaTAC,7,10,Mixed cereal,14.920556597
+PASTIS,AdaTAC,7,10,Sorghum,7.834836156
+PASTIS,AdaTAC ensemble,7,10,Background,70.559398493
+PASTIS,AdaTAC ensemble,7,10,Meadow,64.037657783
+PASTIS,AdaTAC ensemble,7,10,Winter wheat,73.420200939
+PASTIS,AdaTAC ensemble,7,10,Maize,58.234355761
+PASTIS,AdaTAC ensemble,7,10,Winter barley,78.983762386
+PASTIS,AdaTAC ensemble,7,10,Rapeseed,85.113979254
+PASTIS,AdaTAC ensemble,7,10,Spring barley,29.929826110
+PASTIS,AdaTAC ensemble,7,10,Sunflower,3.657080846
+PASTIS,AdaTAC ensemble,7,10,Grapevine,52.826052390
+PASTIS,AdaTAC ensemble,7,10,Beet,67.653592979
+PASTIS,AdaTAC ensemble,7,10,Winter triticale,41.118490886
+PASTIS,AdaTAC ensemble,7,10,Durum wheat,58.983950016
+PASTIS,AdaTAC ensemble,7,10,"Fruit, vegetables and flowers",20.670429086
+PASTIS,AdaTAC ensemble,7,10,Potato,7.269279393
+PASTIS,AdaTAC ensemble,7,10,Fodder legumes,31.538290627
+PASTIS,AdaTAC ensemble,7,10,Soybean,0.632724003
+PASTIS,AdaTAC ensemble,7,10,Orchard,48.033279789
+PASTIS,AdaTAC ensemble,7,10,Mixed cereal,22.459694954
+PASTIS,AdaTAC ensemble,7,10,Sorghum,6.637259277
+PASTIS,U-TAE,8,11,Background,73.342086589
+PASTIS,U-TAE,8,11,Meadow,65.862684954
+PASTIS,U-TAE,8,11,Winter wheat,83.649144723
+PASTIS,U-TAE,8,11,Maize,80.019442536
+PASTIS,U-TAE,8,11,Winter barley,78.748627750
+PASTIS,U-TAE,8,11,Rapeseed,89.960365807
+PASTIS,U-TAE,8,11,Spring barley,47.011479646
+PASTIS,U-TAE,8,11,Sunflower,53.296401721
+PASTIS,U-TAE,8,11,Grapevine,54.108457364
+PASTIS,U-TAE,8,11,Beet,86.948239264
+PASTIS,U-TAE,8,11,Winter triticale,46.486084494
+PASTIS,U-TAE,8,11,Durum wheat,64.145119668
+PASTIS,U-TAE,8,11,"Fruit, vegetables and flowers",42.545108367
+PASTIS,U-TAE,8,11,Potato,20.757778589
+PASTIS,U-TAE,8,11,Fodder legumes,35.870782501
+PASTIS,U-TAE,8,11,Soybean,19.758543914
+PASTIS,U-TAE,8,11,Orchard,41.701749340
+PASTIS,U-TAE,8,11,Mixed cereal,34.158731385
+PASTIS,U-TAE,8,11,Sorghum,16.162636834
+PASTIS,Exchanger + U-Net,8,11,Background,72.879219234
+PASTIS,Exchanger + U-Net,8,11,Meadow,66.158675155
+PASTIS,Exchanger + U-Net,8,11,Winter wheat,84.930249421
+PASTIS,Exchanger + U-Net,8,11,Maize,83.592991633
+PASTIS,Exchanger + U-Net,8,11,Winter barley,83.701308008
+PASTIS,Exchanger + U-Net,8,11,Rapeseed,90.018931271
+PASTIS,Exchanger + U-Net,8,11,Spring barley,60.236949278
+PASTIS,Exchanger + U-Net,8,11,Sunflower,57.207909252
+PASTIS,Exchanger + U-Net,8,11,Grapevine,57.524274073
+PASTIS,Exchanger + U-Net,8,11,Beet,85.930272109
+PASTIS,Exchanger + U-Net,8,11,Winter triticale,47.959318627
+PASTIS,Exchanger + U-Net,8,11,Durum wheat,71.042409005
+PASTIS,Exchanger + U-Net,8,11,"Fruit, vegetables and flowers",38.417590340
+PASTIS,Exchanger + U-Net,8,11,Potato,49.599168148
+PASTIS,Exchanger + U-Net,8,11,Fodder legumes,45.134438394
+PASTIS,Exchanger + U-Net,8,11,Soybean,54.969505068
+PASTIS,Exchanger + U-Net,8,11,Orchard,49.696870549
+PASTIS,Exchanger + U-Net,8,11,Mixed cereal,39.297107326
+PASTIS,Exchanger + U-Net,8,11,Sorghum,30.899680929
+PASTIS,Exchanger + Mask2Former,8,11,Background,74.271498223
+PASTIS,Exchanger + Mask2Former,8,11,Meadow,67.379668208
+PASTIS,Exchanger + Mask2Former,8,11,Winter wheat,83.185610839
+PASTIS,Exchanger + Mask2Former,8,11,Maize,83.365594840
+PASTIS,Exchanger + Mask2Former,8,11,Winter barley,80.860550064
+PASTIS,Exchanger + Mask2Former,8,11,Rapeseed,89.632174016
+PASTIS,Exchanger + Mask2Former,8,11,Spring barley,52.974808944
+PASTIS,Exchanger + Mask2Former,8,11,Sunflower,65.548458959
+PASTIS,Exchanger + Mask2Former,8,11,Grapevine,56.244992547
+PASTIS,Exchanger + Mask2Former,8,11,Beet,81.203737604
+PASTIS,Exchanger + Mask2Former,8,11,Winter triticale,50.007287181
+PASTIS,Exchanger + Mask2Former,8,11,Durum wheat,57.051415055
+PASTIS,Exchanger + Mask2Former,8,11,"Fruit, vegetables and flowers",37.790538693
+PASTIS,Exchanger + Mask2Former,8,11,Potato,43.390764016
+PASTIS,Exchanger + Mask2Former,8,11,Fodder legumes,46.419992276
+PASTIS,Exchanger + Mask2Former,8,11,Soybean,63.499926841
+PASTIS,Exchanger + Mask2Former,8,11,Orchard,37.724008397
+PASTIS,Exchanger + Mask2Former,8,11,Mixed cereal,33.599134547
+PASTIS,Exchanger + Mask2Former,8,11,Sorghum,25.028345779
+PASTIS,TSViT,8,11,Background,72.438602295
+PASTIS,TSViT,8,11,Meadow,63.443445200
+PASTIS,TSViT,8,11,Winter wheat,85.930983174
+PASTIS,TSViT,8,11,Maize,80.405855851
+PASTIS,TSViT,8,11,Winter barley,80.372855895
+PASTIS,TSViT,8,11,Rapeseed,91.640522525
+PASTIS,TSViT,8,11,Spring barley,54.951177801
+PASTIS,TSViT,8,11,Sunflower,40.565715612
+PASTIS,TSViT,8,11,Grapevine,43.615724378
+PASTIS,TSViT,8,11,Beet,84.331493950
+PASTIS,TSViT,8,11,Winter triticale,50.132771562
+PASTIS,TSViT,8,11,Durum wheat,58.949268478
+PASTIS,TSViT,8,11,"Fruit, vegetables and flowers",37.124769689
+PASTIS,TSViT,8,11,Potato,35.663078197
+PASTIS,TSViT,8,11,Fodder legumes,33.358114434
+PASTIS,TSViT,8,11,Soybean,22.522169781
+PASTIS,TSViT,8,11,Orchard,41.047410474
+PASTIS,TSViT,8,11,Mixed cereal,30.143039682
+PASTIS,TSViT,8,11,Sorghum,16.597768662
+PASTIS,VistaFormer,8,11,Background,72.418479563
+PASTIS,VistaFormer,8,11,Meadow,65.593227095
+PASTIS,VistaFormer,8,11,Winter wheat,83.136572084
+PASTIS,VistaFormer,8,11,Maize,79.853259498
+PASTIS,VistaFormer,8,11,Winter barley,79.649394014
+PASTIS,VistaFormer,8,11,Rapeseed,89.037935944
+PASTIS,VistaFormer,8,11,Spring barley,48.838863470
+PASTIS,VistaFormer,8,11,Sunflower,50.041320111
+PASTIS,VistaFormer,8,11,Grapevine,50.990199323
+PASTIS,VistaFormer,8,11,Beet,80.255275760
+PASTIS,VistaFormer,8,11,Winter triticale,54.488078541
+PASTIS,VistaFormer,8,11,Durum wheat,56.209587514
+PASTIS,VistaFormer,8,11,"Fruit, vegetables and flowers",36.775040753
+PASTIS,VistaFormer,8,11,Potato,45.009080514
+PASTIS,VistaFormer,8,11,Fodder legumes,41.192609040
+PASTIS,VistaFormer,8,11,Soybean,56.213919503
+PASTIS,VistaFormer,8,11,Orchard,35.331546851
+PASTIS,VistaFormer,8,11,Mixed cereal,37.545530961
+PASTIS,VistaFormer,8,11,Sorghum,14.851021645
+PASTIS,AdaTAC,8,11,Background,74.151291445
+PASTIS,AdaTAC,8,11,Meadow,66.800570868
+PASTIS,AdaTAC,8,11,Winter wheat,75.814518732
+PASTIS,AdaTAC,8,11,Maize,77.529866133
+PASTIS,AdaTAC,8,11,Winter barley,80.248462793
+PASTIS,AdaTAC,8,11,Rapeseed,90.141227184
+PASTIS,AdaTAC,8,11,Spring barley,52.600949411
+PASTIS,AdaTAC,8,11,Sunflower,36.452884449
+PASTIS,AdaTAC,8,11,Grapevine,51.343032729
+PASTIS,AdaTAC,8,11,Beet,80.027285995
+PASTIS,AdaTAC,8,11,Winter triticale,31.020067574
+PASTIS,AdaTAC,8,11,Durum wheat,64.458704409
+PASTIS,AdaTAC,8,11,"Fruit, vegetables and flowers",35.065156116
+PASTIS,AdaTAC,8,11,Potato,37.237153600
+PASTIS,AdaTAC,8,11,Fodder legumes,41.579281336
+PASTIS,AdaTAC,8,11,Soybean,8.126300197
+PASTIS,AdaTAC,8,11,Orchard,50.779973826
+PASTIS,AdaTAC,8,11,Mixed cereal,33.154322251
+PASTIS,AdaTAC,8,11,Sorghum,15.154973015
+PASTIS,AdaTAC ensemble,8,11,Background,75.092660723
+PASTIS,AdaTAC ensemble,8,11,Meadow,68.354948307
+PASTIS,AdaTAC ensemble,8,11,Winter wheat,84.759304304
+PASTIS,AdaTAC ensemble,8,11,Maize,81.446781381
+PASTIS,AdaTAC ensemble,8,11,Winter barley,82.688437985
+PASTIS,AdaTAC ensemble,8,11,Rapeseed,91.544354931
+PASTIS,AdaTAC ensemble,8,11,Spring barley,53.511006727
+PASTIS,AdaTAC ensemble,8,11,Sunflower,30.581959263
+PASTIS,AdaTAC ensemble,8,11,Grapevine,56.319705738
+PASTIS,AdaTAC ensemble,8,11,Beet,77.758644547
+PASTIS,AdaTAC ensemble,8,11,Winter triticale,47.094012619
+PASTIS,AdaTAC ensemble,8,11,Durum wheat,70.621552403
+PASTIS,AdaTAC ensemble,8,11,"Fruit, vegetables and flowers",38.815354579
+PASTIS,AdaTAC ensemble,8,11,Potato,42.322329776
+PASTIS,AdaTAC ensemble,8,11,Fodder legumes,42.782183872
+PASTIS,AdaTAC ensemble,8,11,Soybean,16.182045270
+PASTIS,AdaTAC ensemble,8,11,Orchard,52.308183748
+PASTIS,AdaTAC ensemble,8,11,Mixed cereal,40.099883037
+PASTIS,AdaTAC ensemble,8,11,Sorghum,22.846385314
+PASTIS,U-TAE,9,12,Background,73.841230660
+PASTIS,U-TAE,9,12,Meadow,66.594450319
+PASTIS,U-TAE,9,12,Winter wheat,85.684844222
+PASTIS,U-TAE,9,12,Maize,86.461925351
+PASTIS,U-TAE,9,12,Winter barley,81.011785279
+PASTIS,U-TAE,9,12,Rapeseed,90.544024504
+PASTIS,U-TAE,9,12,Spring barley,51.144531919
+PASTIS,U-TAE,9,12,Sunflower,71.772486081
+PASTIS,U-TAE,9,12,Grapevine,54.898513718
+PASTIS,U-TAE,9,12,Beet,90.198600062
+PASTIS,U-TAE,9,12,Winter triticale,53.770934376
+PASTIS,U-TAE,9,12,Durum wheat,64.794930620
+PASTIS,U-TAE,9,12,"Fruit, vegetables and flowers",45.721757036
+PASTIS,U-TAE,9,12,Potato,58.984922489
+PASTIS,U-TAE,9,12,Fodder legumes,40.619284034
+PASTIS,U-TAE,9,12,Soybean,65.688061590
+PASTIS,U-TAE,9,12,Orchard,43.266525062
+PASTIS,U-TAE,9,12,Mixed cereal,35.615864723
+PASTIS,U-TAE,9,12,Sorghum,34.616689281
+PASTIS,Exchanger + U-Net,9,12,Background,73.577341849
+PASTIS,Exchanger + U-Net,9,12,Meadow,66.361802032
+PASTIS,Exchanger + U-Net,9,12,Winter wheat,87.063147114
+PASTIS,Exchanger + U-Net,9,12,Maize,88.302054805
+PASTIS,Exchanger + U-Net,9,12,Winter barley,83.537315667
+PASTIS,Exchanger + U-Net,9,12,Rapeseed,90.771153961
+PASTIS,Exchanger + U-Net,9,12,Spring barley,60.476298224
+PASTIS,Exchanger + U-Net,9,12,Sunflower,78.892892326
+PASTIS,Exchanger + U-Net,9,12,Grapevine,57.267779094
+PASTIS,Exchanger + U-Net,9,12,Beet,91.408953287
+PASTIS,Exchanger + U-Net,9,12,Winter triticale,56.267170885
+PASTIS,Exchanger + U-Net,9,12,Durum wheat,71.241780738
+PASTIS,Exchanger + U-Net,9,12,"Fruit, vegetables and flowers",46.716046525
+PASTIS,Exchanger + U-Net,9,12,Potato,67.883525503
+PASTIS,Exchanger + U-Net,9,12,Fodder legumes,48.033631343
+PASTIS,Exchanger + U-Net,9,12,Soybean,84.705178090
+PASTIS,Exchanger + U-Net,9,12,Orchard,51.351274086
+PASTIS,Exchanger + U-Net,9,12,Mixed cereal,41.317064695
+PASTIS,Exchanger + U-Net,9,12,Sorghum,49.207719342
+PASTIS,Exchanger + Mask2Former,9,12,Background,74.764420505
+PASTIS,Exchanger + Mask2Former,9,12,Meadow,67.726831426
+PASTIS,Exchanger + Mask2Former,9,12,Winter wheat,85.678198915
+PASTIS,Exchanger + Mask2Former,9,12,Maize,87.574676551
+PASTIS,Exchanger + Mask2Former,9,12,Winter barley,80.825465336
+PASTIS,Exchanger + Mask2Former,9,12,Rapeseed,90.583161111
+PASTIS,Exchanger + Mask2Former,9,12,Spring barley,54.891884030
+PASTIS,Exchanger + Mask2Former,9,12,Sunflower,76.337980145
+PASTIS,Exchanger + Mask2Former,9,12,Grapevine,56.231434969
+PASTIS,Exchanger + Mask2Former,9,12,Beet,88.373059147
+PASTIS,Exchanger + Mask2Former,9,12,Winter triticale,57.924110623
+PASTIS,Exchanger + Mask2Former,9,12,Durum wheat,59.917431758
+PASTIS,Exchanger + Mask2Former,9,12,"Fruit, vegetables and flowers",44.326088235
+PASTIS,Exchanger + Mask2Former,9,12,Potato,55.962421266
+PASTIS,Exchanger + Mask2Former,9,12,Fodder legumes,49.456980813
+PASTIS,Exchanger + Mask2Former,9,12,Soybean,83.761378075
+PASTIS,Exchanger + Mask2Former,9,12,Orchard,40.781403134
+PASTIS,Exchanger + Mask2Former,9,12,Mixed cereal,38.401520637
+PASTIS,Exchanger + Mask2Former,9,12,Sorghum,41.929661434
+PASTIS,TSViT,9,12,Background,73.552016342
+PASTIS,TSViT,9,12,Meadow,64.878180707
+PASTIS,TSViT,9,12,Winter wheat,86.443315068
+PASTIS,TSViT,9,12,Maize,86.402714654
+PASTIS,TSViT,9,12,Winter barley,81.121975370
+PASTIS,TSViT,9,12,Rapeseed,92.067191213
+PASTIS,TSViT,9,12,Spring barley,56.714757190
+PASTIS,TSViT,9,12,Sunflower,70.681026980
+PASTIS,TSViT,9,12,Grapevine,52.388319209
+PASTIS,TSViT,9,12,Beet,88.199389624
+PASTIS,TSViT,9,12,Winter triticale,54.530940895
+PASTIS,TSViT,9,12,Durum wheat,61.940228446
+PASTIS,TSViT,9,12,"Fruit, vegetables and flowers",45.716004102
+PASTIS,TSViT,9,12,Potato,61.614829468
+PASTIS,TSViT,9,12,Fodder legumes,37.072705602
+PASTIS,TSViT,9,12,Soybean,72.744124670
+PASTIS,TSViT,9,12,Orchard,44.474827256
+PASTIS,TSViT,9,12,Mixed cereal,35.416145964
+PASTIS,TSViT,9,12,Sorghum,34.761402208
+PASTIS,VistaFormer,9,12,Background,73.344091599
+PASTIS,VistaFormer,9,12,Meadow,66.469823267
+PASTIS,VistaFormer,9,12,Winter wheat,83.823804402
+PASTIS,VistaFormer,9,12,Maize,86.028722670
+PASTIS,VistaFormer,9,12,Winter barley,79.390927485
+PASTIS,VistaFormer,9,12,Rapeseed,89.481668774
+PASTIS,VistaFormer,9,12,Spring barley,53.363728867
+PASTIS,VistaFormer,9,12,Sunflower,72.068581204
+PASTIS,VistaFormer,9,12,Grapevine,54.423358615
+PASTIS,VistaFormer,9,12,Beet,88.515426237
+PASTIS,VistaFormer,9,12,Winter triticale,58.241796141
+PASTIS,VistaFormer,9,12,Durum wheat,56.524093124
+PASTIS,VistaFormer,9,12,"Fruit, vegetables and flowers",46.560825639
+PASTIS,VistaFormer,9,12,Potato,59.116775803
+PASTIS,VistaFormer,9,12,Fodder legumes,45.716022011
+PASTIS,VistaFormer,9,12,Soybean,82.769954999
+PASTIS,VistaFormer,9,12,Orchard,40.459610028
+PASTIS,VistaFormer,9,12,Mixed cereal,41.447480543
+PASTIS,VistaFormer,9,12,Sorghum,33.515996719
+PASTIS,AdaTAC,9,12,Background,74.710023798
+PASTIS,AdaTAC,9,12,Meadow,67.214160369
+PASTIS,AdaTAC,9,12,Winter wheat,85.721470746
+PASTIS,AdaTAC,9,12,Maize,86.807020719
+PASTIS,AdaTAC,9,12,Winter barley,82.442504858
+PASTIS,AdaTAC,9,12,Rapeseed,91.746720222
+PASTIS,AdaTAC,9,12,Spring barley,58.256802881
+PASTIS,AdaTAC,9,12,Sunflower,65.846082462
+PASTIS,AdaTAC,9,12,Grapevine,54.053519995
+PASTIS,AdaTAC,9,12,Beet,88.021004835
+PASTIS,AdaTAC,9,12,Winter triticale,52.791717528
+PASTIS,AdaTAC,9,12,Durum wheat,68.791060535
+PASTIS,AdaTAC,9,12,"Fruit, vegetables and flowers",47.053177670
+PASTIS,AdaTAC,9,12,Potato,66.388164955
+PASTIS,AdaTAC,9,12,Fodder legumes,41.957680731
+PASTIS,AdaTAC,9,12,Soybean,79.989659284
+PASTIS,AdaTAC,9,12,Orchard,53.465543543
+PASTIS,AdaTAC,9,12,Mixed cereal,34.395465777
+PASTIS,AdaTAC,9,12,Sorghum,31.148214041
+PASTIS,AdaTAC ensemble,9,12,Background,75.740400568
+PASTIS,AdaTAC ensemble,9,12,Meadow,68.841552404
+PASTIS,AdaTAC ensemble,9,12,Winter wheat,88.169097250
+PASTIS,AdaTAC ensemble,9,12,Maize,88.191906302
+PASTIS,AdaTAC ensemble,9,12,Winter barley,83.485051982
+PASTIS,AdaTAC ensemble,9,12,Rapeseed,92.064267450
+PASTIS,AdaTAC ensemble,9,12,Spring barley,58.275018164
+PASTIS,AdaTAC ensemble,9,12,Sunflower,70.277860287
+PASTIS,AdaTAC ensemble,9,12,Grapevine,57.832921141
+PASTIS,AdaTAC ensemble,9,12,Beet,90.484425981
+PASTIS,AdaTAC ensemble,9,12,Winter triticale,60.125190323
+PASTIS,AdaTAC ensemble,9,12,Durum wheat,71.840568425
+PASTIS,AdaTAC ensemble,9,12,"Fruit, vegetables and flowers",49.313298218
+PASTIS,AdaTAC ensemble,9,12,Potato,69.338575933
+PASTIS,AdaTAC ensemble,9,12,Fodder legumes,48.436761804
+PASTIS,AdaTAC ensemble,9,12,Soybean,79.545430305
+PASTIS,AdaTAC ensemble,9,12,Orchard,55.953985709
+PASTIS,AdaTAC ensemble,9,12,Mixed cereal,40.274908782
+PASTIS,AdaTAC ensemble,9,12,Sorghum,47.306840625
+MTLCC 2016,U-TAE,1,4,Sugar beet,93.258854894
+MTLCC 2016,U-TAE,1,4,Summer oat,77.818941394
+MTLCC 2016,U-TAE,1,4,Meadow,86.317717029
+MTLCC 2016,U-TAE,1,4,Rape,96.786182772
+MTLCC 2016,U-TAE,1,4,Hop,88.069724246
+MTLCC 2016,U-TAE,1,4,Winter spelt,60.491765707
+MTLCC 2016,U-TAE,1,4,Winter triticale,46.677288883
+MTLCC 2016,U-TAE,1,4,Beans,89.263379268
+MTLCC 2016,U-TAE,1,4,Peas,88.240623301
+MTLCC 2016,U-TAE,1,4,Potato,90.323787550
+MTLCC 2016,U-TAE,1,4,Soybeans,86.130660955
+MTLCC 2016,U-TAE,1,4,Asparagus,74.796981674
+MTLCC 2016,U-TAE,1,4,Winter wheat,92.069155571
+MTLCC 2016,U-TAE,1,4,Winter barley,89.810013787
+MTLCC 2016,U-TAE,1,4,Winter rye,70.618232881
+MTLCC 2016,U-TAE,1,4,Summer barley,83.312989937
+MTLCC 2016,U-TAE,1,4,Maize,96.322980792
+MTLCC 2016,Exchanger + U-Net,1,4,Sugar beet,95.303218086
+MTLCC 2016,Exchanger + U-Net,1,4,Summer oat,88.803229062
+MTLCC 2016,Exchanger + U-Net,1,4,Meadow,88.038710576
+MTLCC 2016,Exchanger + U-Net,1,4,Rape,97.097354978
+MTLCC 2016,Exchanger + U-Net,1,4,Hop,94.279652991
+MTLCC 2016,Exchanger + U-Net,1,4,Winter spelt,37.717985029
+MTLCC 2016,Exchanger + U-Net,1,4,Winter triticale,58.639311151
+MTLCC 2016,Exchanger + U-Net,1,4,Beans,93.848995355
+MTLCC 2016,Exchanger + U-Net,1,4,Peas,93.270791990
+MTLCC 2016,Exchanger + U-Net,1,4,Potato,92.978830014
+MTLCC 2016,Exchanger + U-Net,1,4,Soybeans,90.416768616
+MTLCC 2016,Exchanger + U-Net,1,4,Asparagus,91.856677524
+MTLCC 2016,Exchanger + U-Net,1,4,Winter wheat,92.273264821
+MTLCC 2016,Exchanger + U-Net,1,4,Winter barley,92.951663615
+MTLCC 2016,Exchanger + U-Net,1,4,Winter rye,78.133767026
+MTLCC 2016,Exchanger + U-Net,1,4,Summer barley,91.425016230
+MTLCC 2016,Exchanger + U-Net,1,4,Maize,97.035324576
+MTLCC 2016,Exchanger + Mask2Former,1,4,Sugar beet,92.749752294
+MTLCC 2016,Exchanger + Mask2Former,1,4,Summer oat,87.365897269
+MTLCC 2016,Exchanger + Mask2Former,1,4,Meadow,87.900198548
+MTLCC 2016,Exchanger + Mask2Former,1,4,Rape,97.126126258
+MTLCC 2016,Exchanger + Mask2Former,1,4,Hop,95.501412969
+MTLCC 2016,Exchanger + Mask2Former,1,4,Winter spelt,60.365939479
+MTLCC 2016,Exchanger + Mask2Former,1,4,Winter triticale,58.097443623
+MTLCC 2016,Exchanger + Mask2Former,1,4,Beans,91.011547857
+MTLCC 2016,Exchanger + Mask2Former,1,4,Peas,86.429207480
+MTLCC 2016,Exchanger + Mask2Former,1,4,Potato,93.248471234
+MTLCC 2016,Exchanger + Mask2Former,1,4,Soybeans,85.267275098
+MTLCC 2016,Exchanger + Mask2Former,1,4,Asparagus,92.987783349
+MTLCC 2016,Exchanger + Mask2Former,1,4,Winter wheat,94.085738565
+MTLCC 2016,Exchanger + Mask2Former,1,4,Winter barley,95.803912942
+MTLCC 2016,Exchanger + Mask2Former,1,4,Winter rye,73.265494912
+MTLCC 2016,Exchanger + Mask2Former,1,4,Summer barley,91.665067836
+MTLCC 2016,Exchanger + Mask2Former,1,4,Maize,97.194724587
+MTLCC 2016,TSViT,1,4,Sugar beet,94.231503884
+MTLCC 2016,TSViT,1,4,Summer oat,80.882810071
+MTLCC 2016,TSViT,1,4,Meadow,85.288375120
+MTLCC 2016,TSViT,1,4,Rape,95.079424353
+MTLCC 2016,TSViT,1,4,Hop,94.469271609
+MTLCC 2016,TSViT,1,4,Winter spelt,56.627923560
+MTLCC 2016,TSViT,1,4,Winter triticale,52.930060963
+MTLCC 2016,TSViT,1,4,Beans,91.712031996
+MTLCC 2016,TSViT,1,4,Peas,92.541584690
+MTLCC 2016,TSViT,1,4,Potato,91.081155941
+MTLCC 2016,TSViT,1,4,Soybeans,90.506074503
+MTLCC 2016,TSViT,1,4,Asparagus,92.588697237
+MTLCC 2016,TSViT,1,4,Winter wheat,91.579770478
+MTLCC 2016,TSViT,1,4,Winter barley,92.221123869
+MTLCC 2016,TSViT,1,4,Winter rye,73.332046332
+MTLCC 2016,TSViT,1,4,Summer barley,83.079402654
+MTLCC 2016,TSViT,1,4,Maize,95.697156034
+MTLCC 2016,VistaFormer,1,4,Sugar beet,53.010818534
+MTLCC 2016,VistaFormer,1,4,Summer oat,0.327369623
+MTLCC 2016,VistaFormer,1,4,Meadow,65.533565741
+MTLCC 2016,VistaFormer,1,4,Rape,17.440293136
+MTLCC 2016,VistaFormer,1,4,Hop,0.000000000
+MTLCC 2016,VistaFormer,1,4,Winter spelt,0.002680606
+MTLCC 2016,VistaFormer,1,4,Winter triticale,0.017084769
+MTLCC 2016,VistaFormer,1,4,Beans,0.000000000
+MTLCC 2016,VistaFormer,1,4,Peas,0.000000000
+MTLCC 2016,VistaFormer,1,4,Potato,33.502999000
+MTLCC 2016,VistaFormer,1,4,Soybeans,0.024740228
+MTLCC 2016,VistaFormer,1,4,Asparagus,0.000000000
+MTLCC 2016,VistaFormer,1,4,Winter wheat,71.463496370
+MTLCC 2016,VistaFormer,1,4,Winter barley,21.823213814
+MTLCC 2016,VistaFormer,1,4,Winter rye,0.000000000
+MTLCC 2016,VistaFormer,1,4,Summer barley,0.371311747
+MTLCC 2016,VistaFormer,1,4,Maize,89.524192192
+MTLCC 2016,AdaTAC,1,4,Sugar beet,94.129780834
+MTLCC 2016,AdaTAC,1,4,Summer oat,71.876908047
+MTLCC 2016,AdaTAC,1,4,Meadow,87.339895546
+MTLCC 2016,AdaTAC,1,4,Rape,96.586269249
+MTLCC 2016,AdaTAC,1,4,Hop,92.491582492
+MTLCC 2016,AdaTAC,1,4,Winter spelt,54.116438085
+MTLCC 2016,AdaTAC,1,4,Winter triticale,44.132490195
+MTLCC 2016,AdaTAC,1,4,Beans,91.388332220
+MTLCC 2016,AdaTAC,1,4,Peas,92.348333030
+MTLCC 2016,AdaTAC,1,4,Potato,94.032847004
+MTLCC 2016,AdaTAC,1,4,Soybeans,91.934816776
+MTLCC 2016,AdaTAC,1,4,Asparagus,88.517462580
+MTLCC 2016,AdaTAC,1,4,Winter wheat,90.461731639
+MTLCC 2016,AdaTAC,1,4,Winter barley,91.496982345
+MTLCC 2016,AdaTAC,1,4,Winter rye,61.804171139
+MTLCC 2016,AdaTAC,1,4,Summer barley,73.072120321
+MTLCC 2016,AdaTAC,1,4,Maize,96.962235076
+MTLCC 2016,AdaTAC ensemble,1,4,Sugar beet,95.309616788
+MTLCC 2016,AdaTAC ensemble,1,4,Summer oat,73.927145709
+MTLCC 2016,AdaTAC ensemble,1,4,Meadow,89.589079194
+MTLCC 2016,AdaTAC ensemble,1,4,Rape,97.248793330
+MTLCC 2016,AdaTAC ensemble,1,4,Hop,94.833059242
+MTLCC 2016,AdaTAC ensemble,1,4,Winter spelt,58.546176924
+MTLCC 2016,AdaTAC ensemble,1,4,Winter triticale,51.702370436
+MTLCC 2016,AdaTAC ensemble,1,4,Beans,93.672804851
+MTLCC 2016,AdaTAC ensemble,1,4,Peas,92.398077265
+MTLCC 2016,AdaTAC ensemble,1,4,Potato,94.561517392
+MTLCC 2016,AdaTAC ensemble,1,4,Soybeans,92.785373085
+MTLCC 2016,AdaTAC ensemble,1,4,Asparagus,91.024719747
+MTLCC 2016,AdaTAC ensemble,1,4,Winter wheat,92.755529286
+MTLCC 2016,AdaTAC ensemble,1,4,Winter barley,93.850308534
+MTLCC 2016,AdaTAC ensemble,1,4,Winter rye,71.940084516
+MTLCC 2016,AdaTAC ensemble,1,4,Summer barley,81.287815709
+MTLCC 2016,AdaTAC ensemble,1,4,Maize,97.217529621
+MTLCC 2016,U-TAE,2,5,Sugar beet,82.716356108
+MTLCC 2016,U-TAE,2,5,Summer oat,37.600533400
+MTLCC 2016,U-TAE,2,5,Meadow,60.256753143
+MTLCC 2016,U-TAE,2,5,Rape,18.526221751
+MTLCC 2016,U-TAE,2,5,Hop,75.928494375
+MTLCC 2016,U-TAE,2,5,Winter spelt,8.819629852
+MTLCC 2016,U-TAE,2,5,Winter triticale,4.740047920
+MTLCC 2016,U-TAE,2,5,Beans,76.728472659
+MTLCC 2016,U-TAE,2,5,Peas,7.650579453
+MTLCC 2016,U-TAE,2,5,Potato,54.969337883
+MTLCC 2016,U-TAE,2,5,Soybeans,66.894022264
+MTLCC 2016,U-TAE,2,5,Asparagus,45.881518656
+MTLCC 2016,U-TAE,2,5,Winter wheat,67.111158451
+MTLCC 2016,U-TAE,2,5,Winter barley,52.814271981
+MTLCC 2016,U-TAE,2,5,Winter rye,22.150738358
+MTLCC 2016,U-TAE,2,5,Summer barley,15.353430891
+MTLCC 2016,U-TAE,2,5,Maize,90.965078813
+MTLCC 2016,Exchanger + U-Net,2,5,Sugar beet,94.213542772
+MTLCC 2016,Exchanger + U-Net,2,5,Summer oat,78.857142857
+MTLCC 2016,Exchanger + U-Net,2,5,Meadow,84.114475628
+MTLCC 2016,Exchanger + U-Net,2,5,Rape,89.709085895
+MTLCC 2016,Exchanger + U-Net,2,5,Hop,93.144916540
+MTLCC 2016,Exchanger + U-Net,2,5,Winter spelt,29.679275739
+MTLCC 2016,Exchanger + U-Net,2,5,Winter triticale,33.856395625
+MTLCC 2016,Exchanger + U-Net,2,5,Beans,91.558114832
+MTLCC 2016,Exchanger + U-Net,2,5,Peas,50.941795350
+MTLCC 2016,Exchanger + U-Net,2,5,Potato,86.824769433
+MTLCC 2016,Exchanger + U-Net,2,5,Soybeans,89.644487932
+MTLCC 2016,Exchanger + U-Net,2,5,Asparagus,85.603112840
+MTLCC 2016,Exchanger + U-Net,2,5,Winter wheat,88.319792694
+MTLCC 2016,Exchanger + U-Net,2,5,Winter barley,86.975589242
+MTLCC 2016,Exchanger + U-Net,2,5,Winter rye,51.242684503
+MTLCC 2016,Exchanger + U-Net,2,5,Summer barley,45.005846375
+MTLCC 2016,Exchanger + U-Net,2,5,Maize,96.193842794
+MTLCC 2016,Exchanger + Mask2Former,2,5,Sugar beet,95.221843003
+MTLCC 2016,Exchanger + Mask2Former,2,5,Summer oat,62.561352856
+MTLCC 2016,Exchanger + Mask2Former,2,5,Meadow,85.836225424
+MTLCC 2016,Exchanger + Mask2Former,2,5,Rape,75.636817002
+MTLCC 2016,Exchanger + Mask2Former,2,5,Hop,89.480291238
+MTLCC 2016,Exchanger + Mask2Former,2,5,Winter spelt,16.486709856
+MTLCC 2016,Exchanger + Mask2Former,2,5,Winter triticale,33.669118784
+MTLCC 2016,Exchanger + Mask2Former,2,5,Beans,91.267170519
+MTLCC 2016,Exchanger + Mask2Former,2,5,Peas,8.505747126
+MTLCC 2016,Exchanger + Mask2Former,2,5,Potato,90.287610619
+MTLCC 2016,Exchanger + Mask2Former,2,5,Soybeans,85.727611940
+MTLCC 2016,Exchanger + Mask2Former,2,5,Asparagus,76.220353006
+MTLCC 2016,Exchanger + Mask2Former,2,5,Winter wheat,85.814151156
+MTLCC 2016,Exchanger + Mask2Former,2,5,Winter barley,90.523783473
+MTLCC 2016,Exchanger + Mask2Former,2,5,Winter rye,27.759897631
+MTLCC 2016,Exchanger + Mask2Former,2,5,Summer barley,9.852155237
+MTLCC 2016,Exchanger + Mask2Former,2,5,Maize,96.703095274
+MTLCC 2016,TSViT,2,5,Sugar beet,92.727424889
+MTLCC 2016,TSViT,2,5,Summer oat,66.344561016
+MTLCC 2016,TSViT,2,5,Meadow,81.788901615
+MTLCC 2016,TSViT,2,5,Rape,87.481800950
+MTLCC 2016,TSViT,2,5,Hop,93.837354646
+MTLCC 2016,TSViT,2,5,Winter spelt,30.636141209
+MTLCC 2016,TSViT,2,5,Winter triticale,33.021806854
+MTLCC 2016,TSViT,2,5,Beans,89.402803841
+MTLCC 2016,TSViT,2,5,Peas,74.055292001
+MTLCC 2016,TSViT,2,5,Potato,87.489341332
+MTLCC 2016,TSViT,2,5,Soybeans,89.649136765
+MTLCC 2016,TSViT,2,5,Asparagus,79.626717714
+MTLCC 2016,TSViT,2,5,Winter wheat,86.275370503
+MTLCC 2016,TSViT,2,5,Winter barley,85.987970301
+MTLCC 2016,TSViT,2,5,Winter rye,52.214120576
+MTLCC 2016,TSViT,2,5,Summer barley,53.716191543
+MTLCC 2016,TSViT,2,5,Maize,94.882558015
+MTLCC 2016,VistaFormer,2,5,Sugar beet,44.929031340
+MTLCC 2016,VistaFormer,2,5,Summer oat,0.508505579
+MTLCC 2016,VistaFormer,2,5,Meadow,60.091441882
+MTLCC 2016,VistaFormer,2,5,Rape,1.424515615
+MTLCC 2016,VistaFormer,2,5,Hop,0.000000000
+MTLCC 2016,VistaFormer,2,5,Winter spelt,0.020644569
+MTLCC 2016,VistaFormer,2,5,Winter triticale,0.014843843
+MTLCC 2016,VistaFormer,2,5,Beans,0.004081799
+MTLCC 2016,VistaFormer,2,5,Peas,0.000000000
+MTLCC 2016,VistaFormer,2,5,Potato,24.079609289
+MTLCC 2016,VistaFormer,2,5,Soybeans,0.058719906
+MTLCC 2016,VistaFormer,2,5,Asparagus,0.000000000
+MTLCC 2016,VistaFormer,2,5,Winter wheat,50.662471960
+MTLCC 2016,VistaFormer,2,5,Winter barley,13.287579957
+MTLCC 2016,VistaFormer,2,5,Winter rye,0.000000000
+MTLCC 2016,VistaFormer,2,5,Summer barley,2.931475221
+MTLCC 2016,VistaFormer,2,5,Maize,85.937251987
+MTLCC 2016,AdaTAC,2,5,Sugar beet,82.328378153
+MTLCC 2016,AdaTAC,2,5,Summer oat,38.684559311
+MTLCC 2016,AdaTAC,2,5,Meadow,67.167867776
+MTLCC 2016,AdaTAC,2,5,Rape,73.923655523
+MTLCC 2016,AdaTAC,2,5,Hop,80.850155280
+MTLCC 2016,AdaTAC,2,5,Winter spelt,0.270099177
+MTLCC 2016,AdaTAC,2,5,Winter triticale,5.033120595
+MTLCC 2016,AdaTAC,2,5,Beans,90.274900621
+MTLCC 2016,AdaTAC,2,5,Peas,23.637486491
+MTLCC 2016,AdaTAC,2,5,Potato,80.934901699
+MTLCC 2016,AdaTAC,2,5,Soybeans,86.860590034
+MTLCC 2016,AdaTAC,2,5,Asparagus,75.913344443
+MTLCC 2016,AdaTAC,2,5,Winter wheat,80.228926185
+MTLCC 2016,AdaTAC,2,5,Winter barley,53.996018297
+MTLCC 2016,AdaTAC,2,5,Winter rye,3.078512397
+MTLCC 2016,AdaTAC,2,5,Summer barley,19.978671666
+MTLCC 2016,AdaTAC,2,5,Maize,93.202698983
+MTLCC 2016,AdaTAC ensemble,2,5,Sugar beet,91.783482520
+MTLCC 2016,AdaTAC ensemble,2,5,Summer oat,46.321819993
+MTLCC 2016,AdaTAC ensemble,2,5,Meadow,82.497339584
+MTLCC 2016,AdaTAC ensemble,2,5,Rape,87.299878918
+MTLCC 2016,AdaTAC ensemble,2,5,Hop,82.380332268
+MTLCC 2016,AdaTAC ensemble,2,5,Winter spelt,6.330851462
+MTLCC 2016,AdaTAC ensemble,2,5,Winter triticale,2.957142429
+MTLCC 2016,AdaTAC ensemble,2,5,Beans,92.242104673
+MTLCC 2016,AdaTAC ensemble,2,5,Peas,41.905813098
+MTLCC 2016,AdaTAC ensemble,2,5,Potato,87.969298777
+MTLCC 2016,AdaTAC ensemble,2,5,Soybeans,90.530052840
+MTLCC 2016,AdaTAC ensemble,2,5,Asparagus,80.223186609
+MTLCC 2016,AdaTAC ensemble,2,5,Winter wheat,84.262521138
+MTLCC 2016,AdaTAC ensemble,2,5,Winter barley,87.510944559
+MTLCC 2016,AdaTAC ensemble,2,5,Winter rye,22.832956230
+MTLCC 2016,AdaTAC ensemble,2,5,Summer barley,39.638197632
+MTLCC 2016,AdaTAC ensemble,2,5,Maize,95.333237216
+MTLCC 2016,U-TAE,3,6,Sugar beet,86.628100549
+MTLCC 2016,U-TAE,3,6,Summer oat,40.809644951
+MTLCC 2016,U-TAE,3,6,Meadow,61.476663903
+MTLCC 2016,U-TAE,3,6,Rape,8.462514401
+MTLCC 2016,U-TAE,3,6,Hop,80.009543736
+MTLCC 2016,U-TAE,3,6,Winter spelt,14.444774115
+MTLCC 2016,U-TAE,3,6,Winter triticale,12.461963259
+MTLCC 2016,U-TAE,3,6,Beans,81.668502203
+MTLCC 2016,U-TAE,3,6,Peas,16.882390540
+MTLCC 2016,U-TAE,3,6,Potato,74.429486237
+MTLCC 2016,U-TAE,3,6,Soybeans,81.600706430
+MTLCC 2016,U-TAE,3,6,Asparagus,60.390325796
+MTLCC 2016,U-TAE,3,6,Winter wheat,69.301667750
+MTLCC 2016,U-TAE,3,6,Winter barley,76.847053979
+MTLCC 2016,U-TAE,3,6,Winter rye,35.102739726
+MTLCC 2016,U-TAE,3,6,Summer barley,15.892774202
+MTLCC 2016,U-TAE,3,6,Maize,91.152483171
+MTLCC 2016,Exchanger + U-Net,3,6,Sugar beet,95.287755890
+MTLCC 2016,Exchanger + U-Net,3,6,Summer oat,81.854678432
+MTLCC 2016,Exchanger + U-Net,3,6,Meadow,84.701090566
+MTLCC 2016,Exchanger + U-Net,3,6,Rape,90.645651793
+MTLCC 2016,Exchanger + U-Net,3,6,Hop,88.903752983
+MTLCC 2016,Exchanger + U-Net,3,6,Winter spelt,29.674058875
+MTLCC 2016,Exchanger + U-Net,3,6,Winter triticale,42.416107383
+MTLCC 2016,Exchanger + U-Net,3,6,Beans,92.352447552
+MTLCC 2016,Exchanger + U-Net,3,6,Peas,70.708732057
+MTLCC 2016,Exchanger + U-Net,3,6,Potato,90.655780798
+MTLCC 2016,Exchanger + U-Net,3,6,Soybeans,90.512549752
+MTLCC 2016,Exchanger + U-Net,3,6,Asparagus,88.558210192
+MTLCC 2016,Exchanger + U-Net,3,6,Winter wheat,89.046993950
+MTLCC 2016,Exchanger + U-Net,3,6,Winter barley,88.361940400
+MTLCC 2016,Exchanger + U-Net,3,6,Winter rye,66.328982141
+MTLCC 2016,Exchanger + U-Net,3,6,Summer barley,62.007378678
+MTLCC 2016,Exchanger + U-Net,3,6,Maize,96.288199935
+MTLCC 2016,Exchanger + Mask2Former,3,6,Sugar beet,92.347301880
+MTLCC 2016,Exchanger + Mask2Former,3,6,Summer oat,68.976371833
+MTLCC 2016,Exchanger + Mask2Former,3,6,Meadow,85.279738442
+MTLCC 2016,Exchanger + Mask2Former,3,6,Rape,93.496766388
+MTLCC 2016,Exchanger + Mask2Former,3,6,Hop,93.876400271
+MTLCC 2016,Exchanger + Mask2Former,3,6,Winter spelt,27.809991079
+MTLCC 2016,Exchanger + Mask2Former,3,6,Winter triticale,47.643348373
+MTLCC 2016,Exchanger + Mask2Former,3,6,Beans,90.712074303
+MTLCC 2016,Exchanger + Mask2Former,3,6,Peas,62.866962624
+MTLCC 2016,Exchanger + Mask2Former,3,6,Potato,92.823771846
+MTLCC 2016,Exchanger + Mask2Former,3,6,Soybeans,85.809174025
+MTLCC 2016,Exchanger + Mask2Former,3,6,Asparagus,93.518715064
+MTLCC 2016,Exchanger + Mask2Former,3,6,Winter wheat,88.067159528
+MTLCC 2016,Exchanger + Mask2Former,3,6,Winter barley,92.244088675
+MTLCC 2016,Exchanger + Mask2Former,3,6,Winter rye,57.727323399
+MTLCC 2016,Exchanger + Mask2Former,3,6,Summer barley,73.969157770
+MTLCC 2016,Exchanger + Mask2Former,3,6,Maize,96.530573717
+MTLCC 2016,TSViT,3,6,Sugar beet,92.745507731
+MTLCC 2016,TSViT,3,6,Summer oat,76.133220652
+MTLCC 2016,TSViT,3,6,Meadow,81.766087727
+MTLCC 2016,TSViT,3,6,Rape,90.343341635
+MTLCC 2016,TSViT,3,6,Hop,93.144431029
+MTLCC 2016,TSViT,3,6,Winter spelt,33.369346010
+MTLCC 2016,TSViT,3,6,Winter triticale,37.747465269
+MTLCC 2016,TSViT,3,6,Beans,91.161168917
+MTLCC 2016,TSViT,3,6,Peas,83.736108661
+MTLCC 2016,TSViT,3,6,Potato,88.644875980
+MTLCC 2016,TSViT,3,6,Soybeans,86.908249807
+MTLCC 2016,TSViT,3,6,Asparagus,89.107948629
+MTLCC 2016,TSViT,3,6,Winter wheat,87.279461453
+MTLCC 2016,TSViT,3,6,Winter barley,89.219010089
+MTLCC 2016,TSViT,3,6,Winter rye,57.896231102
+MTLCC 2016,TSViT,3,6,Summer barley,69.093529940
+MTLCC 2016,TSViT,3,6,Maize,94.992779425
+MTLCC 2016,VistaFormer,3,6,Sugar beet,29.228359909
+MTLCC 2016,VistaFormer,3,6,Summer oat,0.024620435
+MTLCC 2016,VistaFormer,3,6,Meadow,63.696551908
+MTLCC 2016,VistaFormer,3,6,Rape,0.327685130
+MTLCC 2016,VistaFormer,3,6,Hop,0.000000000
+MTLCC 2016,VistaFormer,3,6,Winter spelt,0.003119930
+MTLCC 2016,VistaFormer,3,6,Winter triticale,0.000000000
+MTLCC 2016,VistaFormer,3,6,Beans,0.096614468
+MTLCC 2016,VistaFormer,3,6,Peas,0.000000000
+MTLCC 2016,VistaFormer,3,6,Potato,14.138804577
+MTLCC 2016,VistaFormer,3,6,Soybeans,2.645459041
+MTLCC 2016,VistaFormer,3,6,Asparagus,0.000000000
+MTLCC 2016,VistaFormer,3,6,Winter wheat,44.591740085
+MTLCC 2016,VistaFormer,3,6,Winter barley,17.586703073
+MTLCC 2016,VistaFormer,3,6,Winter rye,0.000000000
+MTLCC 2016,VistaFormer,3,6,Summer barley,1.653880642
+MTLCC 2016,VistaFormer,3,6,Maize,78.814416864
+MTLCC 2016,AdaTAC,3,6,Sugar beet,89.040568299
+MTLCC 2016,AdaTAC,3,6,Summer oat,34.415394269
+MTLCC 2016,AdaTAC,3,6,Meadow,70.240843596
+MTLCC 2016,AdaTAC,3,6,Rape,78.944315545
+MTLCC 2016,AdaTAC,3,6,Hop,84.520100597
+MTLCC 2016,AdaTAC,3,6,Winter spelt,30.872610773
+MTLCC 2016,AdaTAC,3,6,Winter triticale,17.212813481
+MTLCC 2016,AdaTAC,3,6,Beans,82.386268955
+MTLCC 2016,AdaTAC,3,6,Peas,32.734761120
+MTLCC 2016,AdaTAC,3,6,Potato,76.008986222
+MTLCC 2016,AdaTAC,3,6,Soybeans,86.784359017
+MTLCC 2016,AdaTAC,3,6,Asparagus,84.610464373
+MTLCC 2016,AdaTAC,3,6,Winter wheat,84.305842649
+MTLCC 2016,AdaTAC,3,6,Winter barley,76.785041717
+MTLCC 2016,AdaTAC,3,6,Winter rye,48.046445944
+MTLCC 2016,AdaTAC,3,6,Summer barley,59.389655856
+MTLCC 2016,AdaTAC,3,6,Maize,95.852334419
+MTLCC 2016,AdaTAC ensemble,3,6,Sugar beet,92.774072174
+MTLCC 2016,AdaTAC ensemble,3,6,Summer oat,43.320058688
+MTLCC 2016,AdaTAC ensemble,3,6,Meadow,78.377190313
+MTLCC 2016,AdaTAC ensemble,3,6,Rape,84.995822401
+MTLCC 2016,AdaTAC ensemble,3,6,Hop,90.164062196
+MTLCC 2016,AdaTAC ensemble,3,6,Winter spelt,41.339041295
+MTLCC 2016,AdaTAC ensemble,3,6,Winter triticale,18.212435233
+MTLCC 2016,AdaTAC ensemble,3,6,Beans,91.308026397
+MTLCC 2016,AdaTAC ensemble,3,6,Peas,63.297971338
+MTLCC 2016,AdaTAC ensemble,3,6,Potato,86.421465845
+MTLCC 2016,AdaTAC ensemble,3,6,Soybeans,88.869622657
+MTLCC 2016,AdaTAC ensemble,3,6,Asparagus,90.019783068
+MTLCC 2016,AdaTAC ensemble,3,6,Winter wheat,87.020514366
+MTLCC 2016,AdaTAC ensemble,3,6,Winter barley,86.706812143
+MTLCC 2016,AdaTAC ensemble,3,6,Winter rye,59.639495826
+MTLCC 2016,AdaTAC ensemble,3,6,Summer barley,73.274480251
+MTLCC 2016,AdaTAC ensemble,3,6,Maize,96.142833016
+MTLCC 2016,U-TAE,4,7,Sugar beet,76.235220693
+MTLCC 2016,U-TAE,4,7,Summer oat,15.562149687
+MTLCC 2016,U-TAE,4,7,Meadow,30.397189949
+MTLCC 2016,U-TAE,4,7,Rape,3.899072614
+MTLCC 2016,U-TAE,4,7,Hop,64.469167949
+MTLCC 2016,U-TAE,4,7,Winter spelt,3.379117072
+MTLCC 2016,U-TAE,4,7,Winter triticale,3.236555921
+MTLCC 2016,U-TAE,4,7,Beans,34.676627385
+MTLCC 2016,U-TAE,4,7,Peas,1.982307902
+MTLCC 2016,U-TAE,4,7,Potato,20.080288751
+MTLCC 2016,U-TAE,4,7,Soybeans,49.770136960
+MTLCC 2016,U-TAE,4,7,Asparagus,21.749404040
+MTLCC 2016,U-TAE,4,7,Winter wheat,21.070823897
+MTLCC 2016,U-TAE,4,7,Winter barley,19.229236353
+MTLCC 2016,U-TAE,4,7,Winter rye,4.719898784
+MTLCC 2016,U-TAE,4,7,Summer barley,5.792388552
+MTLCC 2016,U-TAE,4,7,Maize,79.838193642
+MTLCC 2016,Exchanger + U-Net,4,7,Sugar beet,88.327560811
+MTLCC 2016,Exchanger + U-Net,4,7,Summer oat,43.513782325
+MTLCC 2016,Exchanger + U-Net,4,7,Meadow,56.531688893
+MTLCC 2016,Exchanger + U-Net,4,7,Rape,77.438733118
+MTLCC 2016,Exchanger + U-Net,4,7,Hop,83.124147340
+MTLCC 2016,Exchanger + U-Net,4,7,Winter spelt,4.888260847
+MTLCC 2016,Exchanger + U-Net,4,7,Winter triticale,23.476392196
+MTLCC 2016,Exchanger + U-Net,4,7,Beans,66.586403853
+MTLCC 2016,Exchanger + U-Net,4,7,Peas,13.077404548
+MTLCC 2016,Exchanger + U-Net,4,7,Potato,66.023528308
+MTLCC 2016,Exchanger + U-Net,4,7,Soybeans,88.298214573
+MTLCC 2016,Exchanger + U-Net,4,7,Asparagus,82.073260977
+MTLCC 2016,Exchanger + U-Net,4,7,Winter wheat,63.777432515
+MTLCC 2016,Exchanger + U-Net,4,7,Winter barley,67.000541061
+MTLCC 2016,Exchanger + U-Net,4,7,Winter rye,17.865880783
+MTLCC 2016,Exchanger + U-Net,4,7,Summer barley,15.976538053
+MTLCC 2016,Exchanger + U-Net,4,7,Maize,93.958779674
+MTLCC 2016,Exchanger + Mask2Former,4,7,Sugar beet,88.061910094
+MTLCC 2016,Exchanger + Mask2Former,4,7,Summer oat,31.078604621
+MTLCC 2016,Exchanger + Mask2Former,4,7,Meadow,70.629291831
+MTLCC 2016,Exchanger + Mask2Former,4,7,Rape,59.087997039
+MTLCC 2016,Exchanger + Mask2Former,4,7,Hop,73.239859489
+MTLCC 2016,Exchanger + Mask2Former,4,7,Winter spelt,5.315001026
+MTLCC 2016,Exchanger + Mask2Former,4,7,Winter triticale,21.367828109
+MTLCC 2016,Exchanger + Mask2Former,4,7,Beans,55.224806202
+MTLCC 2016,Exchanger + Mask2Former,4,7,Peas,0.443964483
+MTLCC 2016,Exchanger + Mask2Former,4,7,Potato,59.240359590
+MTLCC 2016,Exchanger + Mask2Former,4,7,Soybeans,75.038325668
+MTLCC 2016,Exchanger + Mask2Former,4,7,Asparagus,64.323503478
+MTLCC 2016,Exchanger + Mask2Former,4,7,Winter wheat,78.464604766
+MTLCC 2016,Exchanger + Mask2Former,4,7,Winter barley,70.092029940
+MTLCC 2016,Exchanger + Mask2Former,4,7,Winter rye,9.705086295
+MTLCC 2016,Exchanger + Mask2Former,4,7,Summer barley,25.785004432
+MTLCC 2016,Exchanger + Mask2Former,4,7,Maize,96.101811423
+MTLCC 2016,TSViT,4,7,Sugar beet,86.836167298
+MTLCC 2016,TSViT,4,7,Summer oat,51.249661338
+MTLCC 2016,TSViT,4,7,Meadow,78.615286096
+MTLCC 2016,TSViT,4,7,Rape,85.336880612
+MTLCC 2016,TSViT,4,7,Hop,92.984058136
+MTLCC 2016,TSViT,4,7,Winter spelt,3.780869334
+MTLCC 2016,TSViT,4,7,Winter triticale,21.253873659
+MTLCC 2016,TSViT,4,7,Beans,88.404371585
+MTLCC 2016,TSViT,4,7,Peas,29.927826784
+MTLCC 2016,TSViT,4,7,Potato,82.900889472
+MTLCC 2016,TSViT,4,7,Soybeans,89.542902967
+MTLCC 2016,TSViT,4,7,Asparagus,87.328140874
+MTLCC 2016,TSViT,4,7,Winter wheat,80.310826807
+MTLCC 2016,TSViT,4,7,Winter barley,82.254034220
+MTLCC 2016,TSViT,4,7,Winter rye,26.415754923
+MTLCC 2016,TSViT,4,7,Summer barley,61.555817975
+MTLCC 2016,TSViT,4,7,Maize,94.548947989
+MTLCC 2016,VistaFormer,4,7,Sugar beet,54.674642360
+MTLCC 2016,VistaFormer,4,7,Summer oat,0.004171359
+MTLCC 2016,VistaFormer,4,7,Meadow,64.298513490
+MTLCC 2016,VistaFormer,4,7,Rape,15.577841058
+MTLCC 2016,VistaFormer,4,7,Hop,0.031684423
+MTLCC 2016,VistaFormer,4,7,Winter spelt,0.052892062
+MTLCC 2016,VistaFormer,4,7,Winter triticale,1.900045025
+MTLCC 2016,VistaFormer,4,7,Beans,0.091812036
+MTLCC 2016,VistaFormer,4,7,Peas,0.644923530
+MTLCC 2016,VistaFormer,4,7,Potato,15.852187229
+MTLCC 2016,VistaFormer,4,7,Soybeans,18.699508950
+MTLCC 2016,VistaFormer,4,7,Asparagus,0.000000000
+MTLCC 2016,VistaFormer,4,7,Winter wheat,47.299071547
+MTLCC 2016,VistaFormer,4,7,Winter barley,27.914261886
+MTLCC 2016,VistaFormer,4,7,Winter rye,0.000000000
+MTLCC 2016,VistaFormer,4,7,Summer barley,0.810639645
+MTLCC 2016,VistaFormer,4,7,Maize,80.603054191
+MTLCC 2016,AdaTAC,4,7,Sugar beet,87.888839448
+MTLCC 2016,AdaTAC,4,7,Summer oat,8.958036686
+MTLCC 2016,AdaTAC,4,7,Meadow,59.637749378
+MTLCC 2016,AdaTAC,4,7,Rape,64.587469284
+MTLCC 2016,AdaTAC,4,7,Hop,83.227720596
+MTLCC 2016,AdaTAC,4,7,Winter spelt,3.964619927
+MTLCC 2016,AdaTAC,4,7,Winter triticale,15.934772312
+MTLCC 2016,AdaTAC,4,7,Beans,42.249256853
+MTLCC 2016,AdaTAC,4,7,Peas,0.418643595
+MTLCC 2016,AdaTAC,4,7,Potato,46.812500561
+MTLCC 2016,AdaTAC,4,7,Soybeans,52.832664965
+MTLCC 2016,AdaTAC,4,7,Asparagus,27.383341696
+MTLCC 2016,AdaTAC,4,7,Winter wheat,53.019991625
+MTLCC 2016,AdaTAC,4,7,Winter barley,50.309824353
+MTLCC 2016,AdaTAC,4,7,Winter rye,2.396451592
+MTLCC 2016,AdaTAC,4,7,Summer barley,12.800981451
+MTLCC 2016,AdaTAC,4,7,Maize,92.685901632
+MTLCC 2016,AdaTAC ensemble,4,7,Sugar beet,90.739379085
+MTLCC 2016,AdaTAC ensemble,4,7,Summer oat,1.849315068
+MTLCC 2016,AdaTAC ensemble,4,7,Meadow,56.731484057
+MTLCC 2016,AdaTAC ensemble,4,7,Rape,69.628141588
+MTLCC 2016,AdaTAC ensemble,4,7,Hop,87.574074074
+MTLCC 2016,AdaTAC ensemble,4,7,Winter spelt,4.831961876
+MTLCC 2016,AdaTAC ensemble,4,7,Winter triticale,16.767594633
+MTLCC 2016,AdaTAC ensemble,4,7,Beans,56.807858278
+MTLCC 2016,AdaTAC ensemble,4,7,Peas,0.000000000
+MTLCC 2016,AdaTAC ensemble,4,7,Potato,60.376806886
+MTLCC 2016,AdaTAC ensemble,4,7,Soybeans,67.960576194
+MTLCC 2016,AdaTAC ensemble,4,7,Asparagus,31.751431788
+MTLCC 2016,AdaTAC ensemble,4,7,Winter wheat,49.881427697
+MTLCC 2016,AdaTAC ensemble,4,7,Winter barley,45.588893662
+MTLCC 2016,AdaTAC ensemble,4,7,Winter rye,6.524845214
+MTLCC 2016,AdaTAC ensemble,4,7,Summer barley,16.555992521
+MTLCC 2016,AdaTAC ensemble,4,7,Maize,92.914304953
+MTLCC 2016,U-TAE,5,8,Sugar beet,66.747910864
+MTLCC 2016,U-TAE,5,8,Summer oat,3.256396493
+MTLCC 2016,U-TAE,5,8,Meadow,47.104771687
+MTLCC 2016,U-TAE,5,8,Rape,62.592188111
+MTLCC 2016,U-TAE,5,8,Hop,54.936718095
+MTLCC 2016,U-TAE,5,8,Winter spelt,11.505289051
+MTLCC 2016,U-TAE,5,8,Winter triticale,3.814016389
+MTLCC 2016,U-TAE,5,8,Beans,0.418041804
+MTLCC 2016,U-TAE,5,8,Peas,3.765091306
+MTLCC 2016,U-TAE,5,8,Potato,12.371850337
+MTLCC 2016,U-TAE,5,8,Soybeans,30.018840276
+MTLCC 2016,U-TAE,5,8,Asparagus,36.479940380
+MTLCC 2016,U-TAE,5,8,Winter wheat,65.012147240
+MTLCC 2016,U-TAE,5,8,Winter barley,8.336745028
+MTLCC 2016,U-TAE,5,8,Winter rye,3.909187655
+MTLCC 2016,U-TAE,5,8,Summer barley,7.815646208
+MTLCC 2016,U-TAE,5,8,Maize,87.354465068
+MTLCC 2016,Exchanger + U-Net,5,8,Sugar beet,83.682304786
+MTLCC 2016,Exchanger + U-Net,5,8,Summer oat,4.682035275
+MTLCC 2016,Exchanger + U-Net,5,8,Meadow,72.554331467
+MTLCC 2016,Exchanger + U-Net,5,8,Rape,90.239102215
+MTLCC 2016,Exchanger + U-Net,5,8,Hop,82.241349630
+MTLCC 2016,Exchanger + U-Net,5,8,Winter spelt,38.661463091
+MTLCC 2016,Exchanger + U-Net,5,8,Winter triticale,33.814828634
+MTLCC 2016,Exchanger + U-Net,5,8,Beans,3.476425053
+MTLCC 2016,Exchanger + U-Net,5,8,Peas,4.995705997
+MTLCC 2016,Exchanger + U-Net,5,8,Potato,55.060671951
+MTLCC 2016,Exchanger + U-Net,5,8,Soybeans,34.916570296
+MTLCC 2016,Exchanger + U-Net,5,8,Asparagus,68.693944701
+MTLCC 2016,Exchanger + U-Net,5,8,Winter wheat,85.749687818
+MTLCC 2016,Exchanger + U-Net,5,8,Winter barley,87.205175652
+MTLCC 2016,Exchanger + U-Net,5,8,Winter rye,10.199870529
+MTLCC 2016,Exchanger + U-Net,5,8,Summer barley,31.386576483
+MTLCC 2016,Exchanger + U-Net,5,8,Maize,91.665441883
+MTLCC 2016,Exchanger + Mask2Former,5,8,Sugar beet,76.001173537
+MTLCC 2016,Exchanger + Mask2Former,5,8,Summer oat,9.653150199
+MTLCC 2016,Exchanger + Mask2Former,5,8,Meadow,66.608066952
+MTLCC 2016,Exchanger + Mask2Former,5,8,Rape,92.821595106
+MTLCC 2016,Exchanger + Mask2Former,5,8,Hop,64.807809317
+MTLCC 2016,Exchanger + Mask2Former,5,8,Winter spelt,23.475922131
+MTLCC 2016,Exchanger + Mask2Former,5,8,Winter triticale,29.452214906
+MTLCC 2016,Exchanger + Mask2Former,5,8,Beans,3.353853731
+MTLCC 2016,Exchanger + Mask2Former,5,8,Peas,1.458687182
+MTLCC 2016,Exchanger + Mask2Former,5,8,Potato,49.745226695
+MTLCC 2016,Exchanger + Mask2Former,5,8,Soybeans,43.825061340
+MTLCC 2016,Exchanger + Mask2Former,5,8,Asparagus,58.638919594
+MTLCC 2016,Exchanger + Mask2Former,5,8,Winter wheat,84.875111299
+MTLCC 2016,Exchanger + Mask2Former,5,8,Winter barley,81.779933219
+MTLCC 2016,Exchanger + Mask2Former,5,8,Winter rye,9.763073338
+MTLCC 2016,Exchanger + Mask2Former,5,8,Summer barley,36.681443118
+MTLCC 2016,Exchanger + Mask2Former,5,8,Maize,92.525146953
+MTLCC 2016,TSViT,5,8,Sugar beet,82.881310928
+MTLCC 2016,TSViT,5,8,Summer oat,25.786543662
+MTLCC 2016,TSViT,5,8,Meadow,74.908743137
+MTLCC 2016,TSViT,5,8,Rape,91.988508969
+MTLCC 2016,TSViT,5,8,Hop,90.485814806
+MTLCC 2016,TSViT,5,8,Winter spelt,30.472210093
+MTLCC 2016,TSViT,5,8,Winter triticale,29.417994755
+MTLCC 2016,TSViT,5,8,Beans,21.678947368
+MTLCC 2016,TSViT,5,8,Peas,14.023440146
+MTLCC 2016,TSViT,5,8,Potato,67.828997373
+MTLCC 2016,TSViT,5,8,Soybeans,72.333413713
+MTLCC 2016,TSViT,5,8,Asparagus,86.059591563
+MTLCC 2016,TSViT,5,8,Winter wheat,84.817561955
+MTLCC 2016,TSViT,5,8,Winter barley,86.788994495
+MTLCC 2016,TSViT,5,8,Winter rye,37.219123255
+MTLCC 2016,TSViT,5,8,Summer barley,55.886909373
+MTLCC 2016,TSViT,5,8,Maize,91.953481980
+MTLCC 2016,VistaFormer,5,8,Sugar beet,46.708297349
+MTLCC 2016,VistaFormer,5,8,Summer oat,0.291958625
+MTLCC 2016,VistaFormer,5,8,Meadow,57.712385852
+MTLCC 2016,VistaFormer,5,8,Rape,84.383168901
+MTLCC 2016,VistaFormer,5,8,Hop,7.975144463
+MTLCC 2016,VistaFormer,5,8,Winter spelt,10.660540997
+MTLCC 2016,VistaFormer,5,8,Winter triticale,10.620327569
+MTLCC 2016,VistaFormer,5,8,Beans,2.538090353
+MTLCC 2016,VistaFormer,5,8,Peas,0.162016202
+MTLCC 2016,VistaFormer,5,8,Potato,27.450133118
+MTLCC 2016,VistaFormer,5,8,Soybeans,20.006361323
+MTLCC 2016,VistaFormer,5,8,Asparagus,0.189090909
+MTLCC 2016,VistaFormer,5,8,Winter wheat,67.305810924
+MTLCC 2016,VistaFormer,5,8,Winter barley,49.585905792
+MTLCC 2016,VistaFormer,5,8,Winter rye,0.386278708
+MTLCC 2016,VistaFormer,5,8,Summer barley,3.971816032
+MTLCC 2016,VistaFormer,5,8,Maize,73.410399472
+MTLCC 2016,AdaTAC,5,8,Sugar beet,82.842561465
+MTLCC 2016,AdaTAC,5,8,Summer oat,2.844738474
+MTLCC 2016,AdaTAC,5,8,Meadow,55.688223839
+MTLCC 2016,AdaTAC,5,8,Rape,83.212537264
+MTLCC 2016,AdaTAC,5,8,Hop,74.359741901
+MTLCC 2016,AdaTAC,5,8,Winter spelt,32.220840904
+MTLCC 2016,AdaTAC,5,8,Winter triticale,24.835538611
+MTLCC 2016,AdaTAC,5,8,Beans,1.824331249
+MTLCC 2016,AdaTAC,5,8,Peas,0.000000000
+MTLCC 2016,AdaTAC,5,8,Potato,43.284785436
+MTLCC 2016,AdaTAC,5,8,Soybeans,28.061564060
+MTLCC 2016,AdaTAC,5,8,Asparagus,49.272508039
+MTLCC 2016,AdaTAC,5,8,Winter wheat,80.489294138
+MTLCC 2016,AdaTAC,5,8,Winter barley,81.373271026
+MTLCC 2016,AdaTAC,5,8,Winter rye,20.632439154
+MTLCC 2016,AdaTAC,5,8,Summer barley,18.826210274
+MTLCC 2016,AdaTAC,5,8,Maize,89.870056844
+MTLCC 2016,AdaTAC ensemble,5,8,Sugar beet,78.695544758
+MTLCC 2016,AdaTAC ensemble,5,8,Summer oat,4.223338485
+MTLCC 2016,AdaTAC ensemble,5,8,Meadow,56.190169458
+MTLCC 2016,AdaTAC ensemble,5,8,Rape,91.843493720
+MTLCC 2016,AdaTAC ensemble,5,8,Hop,72.387579315
+MTLCC 2016,AdaTAC ensemble,5,8,Winter spelt,34.696565683
+MTLCC 2016,AdaTAC ensemble,5,8,Winter triticale,25.289350418
+MTLCC 2016,AdaTAC ensemble,5,8,Beans,1.437915282
+MTLCC 2016,AdaTAC ensemble,5,8,Peas,0.119846596
+MTLCC 2016,AdaTAC ensemble,5,8,Potato,44.479783724
+MTLCC 2016,AdaTAC ensemble,5,8,Soybeans,40.252407838
+MTLCC 2016,AdaTAC ensemble,5,8,Asparagus,57.475129606
+MTLCC 2016,AdaTAC ensemble,5,8,Winter wheat,83.414736414
+MTLCC 2016,AdaTAC ensemble,5,8,Winter barley,82.846172242
+MTLCC 2016,AdaTAC ensemble,5,8,Winter rye,24.203647179
+MTLCC 2016,AdaTAC ensemble,5,8,Summer barley,23.034605611
+MTLCC 2016,AdaTAC ensemble,5,8,Maize,90.452020792
+MTLCC 2016,U-TAE,6,9,Sugar beet,2.288276116
+MTLCC 2016,U-TAE,6,9,Summer oat,15.945071285
+MTLCC 2016,U-TAE,6,9,Meadow,23.438306227
+MTLCC 2016,U-TAE,6,9,Rape,50.760777684
+MTLCC 2016,U-TAE,6,9,Hop,8.477690757
+MTLCC 2016,U-TAE,6,9,Winter spelt,10.389859069
+MTLCC 2016,U-TAE,6,9,Winter triticale,13.006729366
+MTLCC 2016,U-TAE,6,9,Beans,2.045638828
+MTLCC 2016,U-TAE,6,9,Peas,2.440721071
+MTLCC 2016,U-TAE,6,9,Potato,10.092898220
+MTLCC 2016,U-TAE,6,9,Soybeans,0.012957564
+MTLCC 2016,U-TAE,6,9,Asparagus,18.824864456
+MTLCC 2016,U-TAE,6,9,Winter wheat,74.727492623
+MTLCC 2016,U-TAE,6,9,Winter barley,36.759183114
+MTLCC 2016,U-TAE,6,9,Winter rye,4.330870279
+MTLCC 2016,U-TAE,6,9,Summer barley,10.029472803
+MTLCC 2016,U-TAE,6,9,Maize,4.842727637
+MTLCC 2016,Exchanger + U-Net,6,9,Sugar beet,4.383939502
+MTLCC 2016,Exchanger + U-Net,6,9,Summer oat,37.879607914
+MTLCC 2016,Exchanger + U-Net,6,9,Meadow,33.633796065
+MTLCC 2016,Exchanger + U-Net,6,9,Rape,87.669844713
+MTLCC 2016,Exchanger + U-Net,6,9,Hop,39.973213826
+MTLCC 2016,Exchanger + U-Net,6,9,Winter spelt,50.279088580
+MTLCC 2016,Exchanger + U-Net,6,9,Winter triticale,39.299500544
+MTLCC 2016,Exchanger + U-Net,6,9,Beans,33.405120842
+MTLCC 2016,Exchanger + U-Net,6,9,Peas,19.683304647
+MTLCC 2016,Exchanger + U-Net,6,9,Potato,20.337032536
+MTLCC 2016,Exchanger + U-Net,6,9,Soybeans,2.259633065
+MTLCC 2016,Exchanger + U-Net,6,9,Asparagus,26.121851720
+MTLCC 2016,Exchanger + U-Net,6,9,Winter wheat,82.514265803
+MTLCC 2016,Exchanger + U-Net,6,9,Winter barley,85.827633379
+MTLCC 2016,Exchanger + U-Net,6,9,Winter rye,43.528526855
+MTLCC 2016,Exchanger + U-Net,6,9,Summer barley,57.289787503
+MTLCC 2016,Exchanger + U-Net,6,9,Maize,39.158943027
+MTLCC 2016,Exchanger + Mask2Former,6,9,Sugar beet,1.608806097
+MTLCC 2016,Exchanger + Mask2Former,6,9,Summer oat,9.753172258
+MTLCC 2016,Exchanger + Mask2Former,6,9,Meadow,34.349396360
+MTLCC 2016,Exchanger + Mask2Former,6,9,Rape,90.410565997
+MTLCC 2016,Exchanger + Mask2Former,6,9,Hop,13.378954891
+MTLCC 2016,Exchanger + Mask2Former,6,9,Winter spelt,3.075166198
+MTLCC 2016,Exchanger + Mask2Former,6,9,Winter triticale,13.130430986
+MTLCC 2016,Exchanger + Mask2Former,6,9,Beans,1.602209945
+MTLCC 2016,Exchanger + Mask2Former,6,9,Peas,1.867884655
+MTLCC 2016,Exchanger + Mask2Former,6,9,Potato,13.785778794
+MTLCC 2016,Exchanger + Mask2Former,6,9,Soybeans,1.004437076
+MTLCC 2016,Exchanger + Mask2Former,6,9,Asparagus,13.770802327
+MTLCC 2016,Exchanger + Mask2Former,6,9,Winter wheat,69.873616775
+MTLCC 2016,Exchanger + Mask2Former,6,9,Winter barley,16.182311309
+MTLCC 2016,Exchanger + Mask2Former,6,9,Winter rye,17.807385122
+MTLCC 2016,Exchanger + Mask2Former,6,9,Summer barley,4.666968736
+MTLCC 2016,Exchanger + Mask2Former,6,9,Maize,8.760937538
+MTLCC 2016,TSViT,6,9,Sugar beet,0.076916503
+MTLCC 2016,TSViT,6,9,Summer oat,34.856423378
+MTLCC 2016,TSViT,6,9,Meadow,71.226693928
+MTLCC 2016,TSViT,6,9,Rape,94.148355156
+MTLCC 2016,TSViT,6,9,Hop,73.392070485
+MTLCC 2016,TSViT,6,9,Winter spelt,47.781210249
+MTLCC 2016,TSViT,6,9,Winter triticale,49.022097358
+MTLCC 2016,TSViT,6,9,Beans,64.995098798
+MTLCC 2016,TSViT,6,9,Peas,21.047497104
+MTLCC 2016,TSViT,6,9,Potato,26.222269666
+MTLCC 2016,TSViT,6,9,Soybeans,0.000000000
+MTLCC 2016,TSViT,6,9,Asparagus,39.194064739
+MTLCC 2016,TSViT,6,9,Winter wheat,88.957506185
+MTLCC 2016,TSViT,6,9,Winter barley,89.047088608
+MTLCC 2016,TSViT,6,9,Winter rye,64.490154950
+MTLCC 2016,TSViT,6,9,Summer barley,67.784070722
+MTLCC 2016,TSViT,6,9,Maize,75.553685668
+MTLCC 2016,VistaFormer,6,9,Sugar beet,0.991899488
+MTLCC 2016,VistaFormer,6,9,Summer oat,20.851046436
+MTLCC 2016,VistaFormer,6,9,Meadow,55.404887874
+MTLCC 2016,VistaFormer,6,9,Rape,88.565831667
+MTLCC 2016,VistaFormer,6,9,Hop,21.938088829
+MTLCC 2016,VistaFormer,6,9,Winter spelt,42.725439355
+MTLCC 2016,VistaFormer,6,9,Winter triticale,40.318245606
+MTLCC 2016,VistaFormer,6,9,Beans,29.804784163
+MTLCC 2016,VistaFormer,6,9,Peas,1.902985075
+MTLCC 2016,VistaFormer,6,9,Potato,14.928390071
+MTLCC 2016,VistaFormer,6,9,Soybeans,0.451882845
+MTLCC 2016,VistaFormer,6,9,Asparagus,40.644927536
+MTLCC 2016,VistaFormer,6,9,Winter wheat,67.481340358
+MTLCC 2016,VistaFormer,6,9,Winter barley,46.283658064
+MTLCC 2016,VistaFormer,6,9,Winter rye,27.728848683
+MTLCC 2016,VistaFormer,6,9,Summer barley,51.844537098
+MTLCC 2016,VistaFormer,6,9,Maize,13.660524418
+MTLCC 2016,AdaTAC,6,9,Sugar beet,3.911590964
+MTLCC 2016,AdaTAC,6,9,Summer oat,13.518920633
+MTLCC 2016,AdaTAC,6,9,Meadow,16.768930446
+MTLCC 2016,AdaTAC,6,9,Rape,59.486805180
+MTLCC 2016,AdaTAC,6,9,Hop,23.859405049
+MTLCC 2016,AdaTAC,6,9,Winter spelt,11.325143860
+MTLCC 2016,AdaTAC,6,9,Winter triticale,17.409750512
+MTLCC 2016,AdaTAC,6,9,Beans,14.781328229
+MTLCC 2016,AdaTAC,6,9,Peas,8.540305011
+MTLCC 2016,AdaTAC,6,9,Potato,13.444148480
+MTLCC 2016,AdaTAC,6,9,Soybeans,1.153750724
+MTLCC 2016,AdaTAC,6,9,Asparagus,6.354708261
+MTLCC 2016,AdaTAC,6,9,Winter wheat,70.104148227
+MTLCC 2016,AdaTAC,6,9,Winter barley,35.625344119
+MTLCC 2016,AdaTAC,6,9,Winter rye,3.499597747
+MTLCC 2016,AdaTAC,6,9,Summer barley,8.352285034
+MTLCC 2016,AdaTAC,6,9,Maize,7.712235593
+MTLCC 2016,AdaTAC ensemble,6,9,Sugar beet,4.596986777
+MTLCC 2016,AdaTAC ensemble,6,9,Summer oat,11.047274533
+MTLCC 2016,AdaTAC ensemble,6,9,Meadow,18.999095807
+MTLCC 2016,AdaTAC ensemble,6,9,Rape,84.126961278
+MTLCC 2016,AdaTAC ensemble,6,9,Hop,33.819819395
+MTLCC 2016,AdaTAC ensemble,6,9,Winter spelt,11.106580771
+MTLCC 2016,AdaTAC ensemble,6,9,Winter triticale,17.409790210
+MTLCC 2016,AdaTAC ensemble,6,9,Beans,13.199505019
+MTLCC 2016,AdaTAC ensemble,6,9,Peas,7.249190939
+MTLCC 2016,AdaTAC ensemble,6,9,Potato,18.941945190
+MTLCC 2016,AdaTAC ensemble,6,9,Soybeans,0.000000000
+MTLCC 2016,AdaTAC ensemble,6,9,Asparagus,7.473914099
+MTLCC 2016,AdaTAC ensemble,6,9,Winter wheat,70.953034474
+MTLCC 2016,AdaTAC ensemble,6,9,Winter barley,66.624878018
+MTLCC 2016,AdaTAC ensemble,6,9,Winter rye,15.930443382
+MTLCC 2016,AdaTAC ensemble,6,9,Summer barley,10.859653025
+MTLCC 2016,AdaTAC ensemble,6,9,Maize,12.826720452
+MTLCC 2016,U-TAE,7,10,Sugar beet,9.537432379
+MTLCC 2016,U-TAE,7,10,Summer oat,13.852280589
+MTLCC 2016,U-TAE,7,10,Meadow,28.292227083
+MTLCC 2016,U-TAE,7,10,Rape,47.248574171
+MTLCC 2016,U-TAE,7,10,Hop,18.070552398
+MTLCC 2016,U-TAE,7,10,Winter spelt,19.747579530
+MTLCC 2016,U-TAE,7,10,Winter triticale,19.550214758
+MTLCC 2016,U-TAE,7,10,Beans,2.780111204
+MTLCC 2016,U-TAE,7,10,Peas,1.667451641
+MTLCC 2016,U-TAE,7,10,Potato,22.350029697
+MTLCC 2016,U-TAE,7,10,Soybeans,0.061546036
+MTLCC 2016,U-TAE,7,10,Asparagus,16.914285714
+MTLCC 2016,U-TAE,7,10,Winter wheat,75.722047830
+MTLCC 2016,U-TAE,7,10,Winter barley,63.686110061
+MTLCC 2016,U-TAE,7,10,Winter rye,21.144928101
+MTLCC 2016,U-TAE,7,10,Summer barley,16.740845858
+MTLCC 2016,U-TAE,7,10,Maize,22.656241117
+MTLCC 2016,Exchanger + U-Net,7,10,Sugar beet,20.917636805
+MTLCC 2016,Exchanger + U-Net,7,10,Summer oat,51.705753215
+MTLCC 2016,Exchanger + U-Net,7,10,Meadow,53.098672647
+MTLCC 2016,Exchanger + U-Net,7,10,Rape,93.953128137
+MTLCC 2016,Exchanger + U-Net,7,10,Hop,65.518265518
+MTLCC 2016,Exchanger + U-Net,7,10,Winter spelt,58.224855704
+MTLCC 2016,Exchanger + U-Net,7,10,Winter triticale,34.864213065
+MTLCC 2016,Exchanger + U-Net,7,10,Beans,41.609110560
+MTLCC 2016,Exchanger + U-Net,7,10,Peas,21.186051847
+MTLCC 2016,Exchanger + U-Net,7,10,Potato,37.208523567
+MTLCC 2016,Exchanger + U-Net,7,10,Soybeans,2.817587593
+MTLCC 2016,Exchanger + U-Net,7,10,Asparagus,31.853144593
+MTLCC 2016,Exchanger + U-Net,7,10,Winter wheat,80.400064932
+MTLCC 2016,Exchanger + U-Net,7,10,Winter barley,87.722122955
+MTLCC 2016,Exchanger + U-Net,7,10,Winter rye,47.936102569
+MTLCC 2016,Exchanger + U-Net,7,10,Summer barley,67.627747645
+MTLCC 2016,Exchanger + U-Net,7,10,Maize,65.874649983
+MTLCC 2016,Exchanger + Mask2Former,7,10,Sugar beet,16.972735178
+MTLCC 2016,Exchanger + Mask2Former,7,10,Summer oat,34.585565266
+MTLCC 2016,Exchanger + Mask2Former,7,10,Meadow,57.829090015
+MTLCC 2016,Exchanger + Mask2Former,7,10,Rape,94.817707591
+MTLCC 2016,Exchanger + Mask2Former,7,10,Hop,54.557155115
+MTLCC 2016,Exchanger + Mask2Former,7,10,Winter spelt,17.550495204
+MTLCC 2016,Exchanger + Mask2Former,7,10,Winter triticale,36.907584027
+MTLCC 2016,Exchanger + Mask2Former,7,10,Beans,4.203319502
+MTLCC 2016,Exchanger + Mask2Former,7,10,Peas,7.778425656
+MTLCC 2016,Exchanger + Mask2Former,7,10,Potato,21.088901905
+MTLCC 2016,Exchanger + Mask2Former,7,10,Soybeans,0.750943699
+MTLCC 2016,Exchanger + Mask2Former,7,10,Asparagus,32.447740278
+MTLCC 2016,Exchanger + Mask2Former,7,10,Winter wheat,84.691249819
+MTLCC 2016,Exchanger + Mask2Former,7,10,Winter barley,90.820422584
+MTLCC 2016,Exchanger + Mask2Former,7,10,Winter rye,37.698218807
+MTLCC 2016,Exchanger + Mask2Former,7,10,Summer barley,59.754821689
+MTLCC 2016,Exchanger + Mask2Former,7,10,Maize,50.512743020
+MTLCC 2016,TSViT,7,10,Sugar beet,12.256030001
+MTLCC 2016,TSViT,7,10,Summer oat,50.579586121
+MTLCC 2016,TSViT,7,10,Meadow,72.463451580
+MTLCC 2016,TSViT,7,10,Rape,93.804333998
+MTLCC 2016,TSViT,7,10,Hop,72.165950290
+MTLCC 2016,TSViT,7,10,Winter spelt,50.607056135
+MTLCC 2016,TSViT,7,10,Winter triticale,47.387089146
+MTLCC 2016,TSViT,7,10,Beans,66.717980296
+MTLCC 2016,TSViT,7,10,Peas,26.852160391
+MTLCC 2016,TSViT,7,10,Potato,45.381526104
+MTLCC 2016,TSViT,7,10,Soybeans,8.637152778
+MTLCC 2016,TSViT,7,10,Asparagus,54.147743604
+MTLCC 2016,TSViT,7,10,Winter wheat,89.141693566
+MTLCC 2016,TSViT,7,10,Winter barley,90.162629287
+MTLCC 2016,TSViT,7,10,Winter rye,61.766077974
+MTLCC 2016,TSViT,7,10,Summer barley,73.011344025
+MTLCC 2016,TSViT,7,10,Maize,81.590516676
+MTLCC 2016,VistaFormer,7,10,Sugar beet,17.304245933
+MTLCC 2016,VistaFormer,7,10,Summer oat,44.987166831
+MTLCC 2016,VistaFormer,7,10,Meadow,56.286846847
+MTLCC 2016,VistaFormer,7,10,Rape,90.061124694
+MTLCC 2016,VistaFormer,7,10,Hop,40.507126545
+MTLCC 2016,VistaFormer,7,10,Winter spelt,46.584250853
+MTLCC 2016,VistaFormer,7,10,Winter triticale,44.388395500
+MTLCC 2016,VistaFormer,7,10,Beans,36.087506780
+MTLCC 2016,VistaFormer,7,10,Peas,33.593334515
+MTLCC 2016,VistaFormer,7,10,Potato,19.001952685
+MTLCC 2016,VistaFormer,7,10,Soybeans,0.233340196
+MTLCC 2016,VistaFormer,7,10,Asparagus,44.119553475
+MTLCC 2016,VistaFormer,7,10,Winter wheat,70.957940327
+MTLCC 2016,VistaFormer,7,10,Winter barley,46.826096843
+MTLCC 2016,VistaFormer,7,10,Winter rye,36.629580643
+MTLCC 2016,VistaFormer,7,10,Summer barley,56.457089334
+MTLCC 2016,VistaFormer,7,10,Maize,18.051985584
+MTLCC 2016,AdaTAC,7,10,Sugar beet,11.158044613
+MTLCC 2016,AdaTAC,7,10,Summer oat,23.727553156
+MTLCC 2016,AdaTAC,7,10,Meadow,38.481554019
+MTLCC 2016,AdaTAC,7,10,Rape,66.301521963
+MTLCC 2016,AdaTAC,7,10,Hop,28.713611258
+MTLCC 2016,AdaTAC,7,10,Winter spelt,16.896621485
+MTLCC 2016,AdaTAC,7,10,Winter triticale,26.459575183
+MTLCC 2016,AdaTAC,7,10,Beans,21.118452981
+MTLCC 2016,AdaTAC,7,10,Peas,10.104457545
+MTLCC 2016,AdaTAC,7,10,Potato,10.538220693
+MTLCC 2016,AdaTAC,7,10,Soybeans,1.264873342
+MTLCC 2016,AdaTAC,7,10,Asparagus,4.337910622
+MTLCC 2016,AdaTAC,7,10,Winter wheat,77.167192366
+MTLCC 2016,AdaTAC,7,10,Winter barley,73.393763697
+MTLCC 2016,AdaTAC,7,10,Winter rye,11.688259757
+MTLCC 2016,AdaTAC,7,10,Summer barley,33.558369234
+MTLCC 2016,AdaTAC,7,10,Maize,54.642742918
+MTLCC 2016,AdaTAC ensemble,7,10,Sugar beet,14.156546057
+MTLCC 2016,AdaTAC ensemble,7,10,Summer oat,15.891374497
+MTLCC 2016,AdaTAC ensemble,7,10,Meadow,48.322527687
+MTLCC 2016,AdaTAC ensemble,7,10,Rape,93.148132464
+MTLCC 2016,AdaTAC ensemble,7,10,Hop,45.937279063
+MTLCC 2016,AdaTAC ensemble,7,10,Winter spelt,23.323987796
+MTLCC 2016,AdaTAC ensemble,7,10,Winter triticale,35.274949084
+MTLCC 2016,AdaTAC ensemble,7,10,Beans,4.619789659
+MTLCC 2016,AdaTAC ensemble,7,10,Peas,6.673744881
+MTLCC 2016,AdaTAC ensemble,7,10,Potato,18.046342147
+MTLCC 2016,AdaTAC ensemble,7,10,Soybeans,0.000000000
+MTLCC 2016,AdaTAC ensemble,7,10,Asparagus,8.787822765
+MTLCC 2016,AdaTAC ensemble,7,10,Winter wheat,83.380409795
+MTLCC 2016,AdaTAC ensemble,7,10,Winter barley,87.848074850
+MTLCC 2016,AdaTAC ensemble,7,10,Winter rye,23.975502487
+MTLCC 2016,AdaTAC ensemble,7,10,Summer barley,49.085373925
+MTLCC 2016,AdaTAC ensemble,7,10,Maize,65.025659270
+MTLCC 2016,U-TAE,8,11,Sugar beet,74.228238391
+MTLCC 2016,U-TAE,8,11,Summer oat,52.855859752
+MTLCC 2016,U-TAE,8,11,Meadow,75.994872865
+MTLCC 2016,U-TAE,8,11,Rape,96.197883537
+MTLCC 2016,U-TAE,8,11,Hop,67.771639042
+MTLCC 2016,U-TAE,8,11,Winter spelt,68.648838846
+MTLCC 2016,U-TAE,8,11,Winter triticale,52.702585081
+MTLCC 2016,U-TAE,8,11,Beans,46.037967873
+MTLCC 2016,U-TAE,8,11,Peas,29.288551824
+MTLCC 2016,U-TAE,8,11,Potato,75.013893219
+MTLCC 2016,U-TAE,8,11,Soybeans,25.529661017
+MTLCC 2016,U-TAE,8,11,Asparagus,33.534326190
+MTLCC 2016,U-TAE,8,11,Winter wheat,88.797337009
+MTLCC 2016,U-TAE,8,11,Winter barley,91.933958091
+MTLCC 2016,U-TAE,8,11,Winter rye,68.023278831
+MTLCC 2016,U-TAE,8,11,Summer barley,79.684991027
+MTLCC 2016,U-TAE,8,11,Maize,90.807613236
+MTLCC 2016,Exchanger + U-Net,8,11,Sugar beet,84.377751407
+MTLCC 2016,Exchanger + U-Net,8,11,Summer oat,79.456168831
+MTLCC 2016,Exchanger + U-Net,8,11,Meadow,83.810755029
+MTLCC 2016,Exchanger + U-Net,8,11,Rape,96.620984700
+MTLCC 2016,Exchanger + U-Net,8,11,Hop,88.259080078
+MTLCC 2016,Exchanger + U-Net,8,11,Winter spelt,72.078653727
+MTLCC 2016,Exchanger + U-Net,8,11,Winter triticale,62.999848449
+MTLCC 2016,Exchanger + U-Net,8,11,Beans,80.042725433
+MTLCC 2016,Exchanger + U-Net,8,11,Peas,67.924217463
+MTLCC 2016,Exchanger + U-Net,8,11,Potato,85.438696562
+MTLCC 2016,Exchanger + U-Net,8,11,Soybeans,70.153081047
+MTLCC 2016,Exchanger + U-Net,8,11,Asparagus,63.406384328
+MTLCC 2016,Exchanger + U-Net,8,11,Winter wheat,93.572960020
+MTLCC 2016,Exchanger + U-Net,8,11,Winter barley,95.583462078
+MTLCC 2016,Exchanger + U-Net,8,11,Winter rye,77.957420785
+MTLCC 2016,Exchanger + U-Net,8,11,Summer barley,89.635595458
+MTLCC 2016,Exchanger + U-Net,8,11,Maize,95.214030688
+MTLCC 2016,Exchanger + Mask2Former,8,11,Sugar beet,82.687188983
+MTLCC 2016,Exchanger + Mask2Former,8,11,Summer oat,78.282766245
+MTLCC 2016,Exchanger + Mask2Former,8,11,Meadow,83.062332684
+MTLCC 2016,Exchanger + Mask2Former,8,11,Rape,97.119803902
+MTLCC 2016,Exchanger + Mask2Former,8,11,Hop,81.779354754
+MTLCC 2016,Exchanger + Mask2Former,8,11,Winter spelt,68.313371560
+MTLCC 2016,Exchanger + Mask2Former,8,11,Winter triticale,61.464453913
+MTLCC 2016,Exchanger + Mask2Former,8,11,Beans,53.162210739
+MTLCC 2016,Exchanger + Mask2Former,8,11,Peas,52.276350753
+MTLCC 2016,Exchanger + Mask2Former,8,11,Potato,84.588939600
+MTLCC 2016,Exchanger + Mask2Former,8,11,Soybeans,37.538493658
+MTLCC 2016,Exchanger + Mask2Former,8,11,Asparagus,72.313786518
+MTLCC 2016,Exchanger + Mask2Former,8,11,Winter wheat,93.559224023
+MTLCC 2016,Exchanger + Mask2Former,8,11,Winter barley,96.239240723
+MTLCC 2016,Exchanger + Mask2Former,8,11,Winter rye,73.766981430
+MTLCC 2016,Exchanger + Mask2Former,8,11,Summer barley,89.252962661
+MTLCC 2016,Exchanger + Mask2Former,8,11,Maize,95.040850357
+MTLCC 2016,TSViT,8,11,Sugar beet,82.527107590
+MTLCC 2016,TSViT,8,11,Summer oat,74.983927997
+MTLCC 2016,TSViT,8,11,Meadow,80.658140867
+MTLCC 2016,TSViT,8,11,Rape,94.972347193
+MTLCC 2016,TSViT,8,11,Hop,89.196468652
+MTLCC 2016,TSViT,8,11,Winter spelt,67.793434560
+MTLCC 2016,TSViT,8,11,Winter triticale,59.677610245
+MTLCC 2016,TSViT,8,11,Beans,85.397240853
+MTLCC 2016,TSViT,8,11,Peas,62.651964942
+MTLCC 2016,TSViT,8,11,Potato,80.581996970
+MTLCC 2016,TSViT,8,11,Soybeans,50.395894428
+MTLCC 2016,TSViT,8,11,Asparagus,78.682042834
+MTLCC 2016,TSViT,8,11,Winter wheat,91.939242697
+MTLCC 2016,TSViT,8,11,Winter barley,92.996046661
+MTLCC 2016,TSViT,8,11,Winter rye,69.679136367
+MTLCC 2016,TSViT,8,11,Summer barley,84.582114235
+MTLCC 2016,TSViT,8,11,Maize,93.409407992
+MTLCC 2016,VistaFormer,8,11,Sugar beet,85.571183253
+MTLCC 2016,VistaFormer,8,11,Summer oat,83.148980998
+MTLCC 2016,VistaFormer,8,11,Meadow,77.228694244
+MTLCC 2016,VistaFormer,8,11,Rape,94.909988509
+MTLCC 2016,VistaFormer,8,11,Hop,82.231676658
+MTLCC 2016,VistaFormer,8,11,Winter spelt,74.813973525
+MTLCC 2016,VistaFormer,8,11,Winter triticale,59.968819935
+MTLCC 2016,VistaFormer,8,11,Beans,74.499798577
+MTLCC 2016,VistaFormer,8,11,Peas,81.654411765
+MTLCC 2016,VistaFormer,8,11,Potato,67.714458363
+MTLCC 2016,VistaFormer,8,11,Soybeans,14.265606889
+MTLCC 2016,VistaFormer,8,11,Asparagus,65.091976236
+MTLCC 2016,VistaFormer,8,11,Winter wheat,90.170396053
+MTLCC 2016,VistaFormer,8,11,Winter barley,88.758755917
+MTLCC 2016,VistaFormer,8,11,Winter rye,75.086107922
+MTLCC 2016,VistaFormer,8,11,Summer barley,87.907693139
+MTLCC 2016,VistaFormer,8,11,Maize,91.964631124
+MTLCC 2016,AdaTAC,8,11,Sugar beet,75.672914318
+MTLCC 2016,AdaTAC,8,11,Summer oat,64.263398222
+MTLCC 2016,AdaTAC,8,11,Meadow,72.889468544
+MTLCC 2016,AdaTAC,8,11,Rape,94.877699900
+MTLCC 2016,AdaTAC,8,11,Hop,83.670877143
+MTLCC 2016,AdaTAC,8,11,Winter spelt,50.572053504
+MTLCC 2016,AdaTAC,8,11,Winter triticale,41.070485446
+MTLCC 2016,AdaTAC,8,11,Beans,57.035306334
+MTLCC 2016,AdaTAC,8,11,Peas,33.099601594
+MTLCC 2016,AdaTAC,8,11,Potato,69.603662642
+MTLCC 2016,AdaTAC,8,11,Soybeans,9.373221689
+MTLCC 2016,AdaTAC,8,11,Asparagus,75.347728176
+MTLCC 2016,AdaTAC,8,11,Winter wheat,89.358329937
+MTLCC 2016,AdaTAC,8,11,Winter barley,94.699203047
+MTLCC 2016,AdaTAC,8,11,Winter rye,59.479175157
+MTLCC 2016,AdaTAC,8,11,Summer barley,85.789684126
+MTLCC 2016,AdaTAC,8,11,Maize,93.117508425
+MTLCC 2016,AdaTAC ensemble,8,11,Sugar beet,76.862290591
+MTLCC 2016,AdaTAC ensemble,8,11,Summer oat,73.855574324
+MTLCC 2016,AdaTAC ensemble,8,11,Meadow,78.376651483
+MTLCC 2016,AdaTAC ensemble,8,11,Rape,96.683214306
+MTLCC 2016,AdaTAC ensemble,8,11,Hop,91.189444064
+MTLCC 2016,AdaTAC ensemble,8,11,Winter spelt,51.788957885
+MTLCC 2016,AdaTAC ensemble,8,11,Winter triticale,47.874186551
+MTLCC 2016,AdaTAC ensemble,8,11,Beans,69.830334776
+MTLCC 2016,AdaTAC ensemble,8,11,Peas,49.440646364
+MTLCC 2016,AdaTAC ensemble,8,11,Potato,79.957138789
+MTLCC 2016,AdaTAC ensemble,8,11,Soybeans,0.210243041
+MTLCC 2016,AdaTAC ensemble,8,11,Asparagus,81.144758284
+MTLCC 2016,AdaTAC ensemble,8,11,Winter wheat,91.112599775
+MTLCC 2016,AdaTAC ensemble,8,11,Winter barley,96.190943971
+MTLCC 2016,AdaTAC ensemble,8,11,Winter rye,69.794123526
+MTLCC 2016,AdaTAC ensemble,8,11,Summer barley,90.131348275
+MTLCC 2016,AdaTAC ensemble,8,11,Maize,94.537910351
+MTLCC 2016,U-TAE,9,12,Sugar beet,93.323541754
+MTLCC 2016,U-TAE,9,12,Summer oat,83.553882572
+MTLCC 2016,U-TAE,9,12,Meadow,85.890752923
+MTLCC 2016,U-TAE,9,12,Rape,96.790639243
+MTLCC 2016,U-TAE,9,12,Hop,91.502399409
+MTLCC 2016,U-TAE,9,12,Winter spelt,71.699142068
+MTLCC 2016,U-TAE,9,12,Winter triticale,55.342197267
+MTLCC 2016,U-TAE,9,12,Beans,90.626221999
+MTLCC 2016,U-TAE,9,12,Peas,81.080634501
+MTLCC 2016,U-TAE,9,12,Potato,89.561805910
+MTLCC 2016,U-TAE,9,12,Soybeans,81.567745563
+MTLCC 2016,U-TAE,9,12,Asparagus,79.643473260
+MTLCC 2016,U-TAE,9,12,Winter wheat,93.297158700
+MTLCC 2016,U-TAE,9,12,Winter barley,93.855471113
+MTLCC 2016,U-TAE,9,12,Winter rye,81.285169008
+MTLCC 2016,U-TAE,9,12,Summer barley,88.787406651
+MTLCC 2016,U-TAE,9,12,Maize,96.755877455
+MTLCC 2016,Exchanger + U-Net,9,12,Sugar beet,95.471022218
+MTLCC 2016,Exchanger + U-Net,9,12,Summer oat,87.923832924
+MTLCC 2016,Exchanger + U-Net,9,12,Meadow,88.645439995
+MTLCC 2016,Exchanger + U-Net,9,12,Rape,97.177955332
+MTLCC 2016,Exchanger + U-Net,9,12,Hop,95.894178255
+MTLCC 2016,Exchanger + U-Net,9,12,Winter spelt,78.704760502
+MTLCC 2016,Exchanger + U-Net,9,12,Winter triticale,70.103196324
+MTLCC 2016,Exchanger + U-Net,9,12,Beans,94.971320376
+MTLCC 2016,Exchanger + U-Net,9,12,Peas,93.401015228
+MTLCC 2016,Exchanger + U-Net,9,12,Potato,92.401343409
+MTLCC 2016,Exchanger + U-Net,9,12,Soybeans,91.098531463
+MTLCC 2016,Exchanger + U-Net,9,12,Asparagus,94.086700337
+MTLCC 2016,Exchanger + U-Net,9,12,Winter wheat,94.901374285
+MTLCC 2016,Exchanger + U-Net,9,12,Winter barley,96.152885336
+MTLCC 2016,Exchanger + U-Net,9,12,Winter rye,81.217100016
+MTLCC 2016,Exchanger + U-Net,9,12,Summer barley,92.020090785
+MTLCC 2016,Exchanger + U-Net,9,12,Maize,97.003374378
+MTLCC 2016,Exchanger + Mask2Former,9,12,Sugar beet,93.704383456
+MTLCC 2016,Exchanger + Mask2Former,9,12,Summer oat,83.030423543
+MTLCC 2016,Exchanger + Mask2Former,9,12,Meadow,88.101417760
+MTLCC 2016,Exchanger + Mask2Former,9,12,Rape,97.476137495
+MTLCC 2016,Exchanger + Mask2Former,9,12,Hop,95.803150512
+MTLCC 2016,Exchanger + Mask2Former,9,12,Winter spelt,71.453894665
+MTLCC 2016,Exchanger + Mask2Former,9,12,Winter triticale,64.899870955
+MTLCC 2016,Exchanger + Mask2Former,9,12,Beans,90.945953452
+MTLCC 2016,Exchanger + Mask2Former,9,12,Peas,87.165588390
+MTLCC 2016,Exchanger + Mask2Former,9,12,Potato,92.503226007
+MTLCC 2016,Exchanger + Mask2Former,9,12,Soybeans,83.686251118
+MTLCC 2016,Exchanger + Mask2Former,9,12,Asparagus,93.496508429
+MTLCC 2016,Exchanger + Mask2Former,9,12,Winter wheat,94.324956486
+MTLCC 2016,Exchanger + Mask2Former,9,12,Winter barley,96.768328908
+MTLCC 2016,Exchanger + Mask2Former,9,12,Winter rye,80.403603046
+MTLCC 2016,Exchanger + Mask2Former,9,12,Summer barley,90.114159504
+MTLCC 2016,Exchanger + Mask2Former,9,12,Maize,97.251323624
+MTLCC 2016,TSViT,9,12,Sugar beet,90.120413771
+MTLCC 2016,TSViT,9,12,Summer oat,82.873654843
+MTLCC 2016,TSViT,9,12,Meadow,83.301677013
+MTLCC 2016,TSViT,9,12,Rape,95.204997487
+MTLCC 2016,TSViT,9,12,Hop,91.741825335
+MTLCC 2016,TSViT,9,12,Winter spelt,64.234822621
+MTLCC 2016,TSViT,9,12,Winter triticale,57.019226041
+MTLCC 2016,TSViT,9,12,Beans,90.155756333
+MTLCC 2016,TSViT,9,12,Peas,75.520514391
+MTLCC 2016,TSViT,9,12,Potato,88.310446855
+MTLCC 2016,TSViT,9,12,Soybeans,84.685042497
+MTLCC 2016,TSViT,9,12,Asparagus,89.703719269
+MTLCC 2016,TSViT,9,12,Winter wheat,91.948821272
+MTLCC 2016,TSViT,9,12,Winter barley,92.755547522
+MTLCC 2016,TSViT,9,12,Winter rye,71.727276146
+MTLCC 2016,TSViT,9,12,Summer barley,84.844069530
+MTLCC 2016,TSViT,9,12,Maize,95.287001884
+MTLCC 2016,VistaFormer,9,12,Sugar beet,93.054907780
+MTLCC 2016,VistaFormer,9,12,Summer oat,86.991441204
+MTLCC 2016,VistaFormer,9,12,Meadow,84.943691159
+MTLCC 2016,VistaFormer,9,12,Rape,95.887636874
+MTLCC 2016,VistaFormer,9,12,Hop,94.371618017
+MTLCC 2016,VistaFormer,9,12,Winter spelt,76.526339829
+MTLCC 2016,VistaFormer,9,12,Winter triticale,62.898773006
+MTLCC 2016,VistaFormer,9,12,Beans,90.973209404
+MTLCC 2016,VistaFormer,9,12,Peas,87.415401500
+MTLCC 2016,VistaFormer,9,12,Potato,87.452841488
+MTLCC 2016,VistaFormer,9,12,Soybeans,88.564219437
+MTLCC 2016,VistaFormer,9,12,Asparagus,92.465513619
+MTLCC 2016,VistaFormer,9,12,Winter wheat,92.566238342
+MTLCC 2016,VistaFormer,9,12,Winter barley,93.955149747
+MTLCC 2016,VistaFormer,9,12,Winter rye,79.467852567
+MTLCC 2016,VistaFormer,9,12,Summer barley,90.482664854
+MTLCC 2016,VistaFormer,9,12,Maize,95.692192351
+MTLCC 2016,AdaTAC,9,12,Sugar beet,94.605116796
+MTLCC 2016,AdaTAC,9,12,Summer oat,90.580073554
+MTLCC 2016,AdaTAC,9,12,Meadow,86.993929797
+MTLCC 2016,AdaTAC,9,12,Rape,97.164737519
+MTLCC 2016,AdaTAC,9,12,Hop,94.377387319
+MTLCC 2016,AdaTAC,9,12,Winter spelt,79.025991173
+MTLCC 2016,AdaTAC,9,12,Winter triticale,63.067240012
+MTLCC 2016,AdaTAC,9,12,Beans,91.213136361
+MTLCC 2016,AdaTAC,9,12,Peas,89.729059678
+MTLCC 2016,AdaTAC,9,12,Potato,91.615794158
+MTLCC 2016,AdaTAC,9,12,Soybeans,86.585972476
+MTLCC 2016,AdaTAC,9,12,Asparagus,90.208793558
+MTLCC 2016,AdaTAC,9,12,Winter wheat,94.371369130
+MTLCC 2016,AdaTAC,9,12,Winter barley,96.343030978
+MTLCC 2016,AdaTAC,9,12,Winter rye,76.877563900
+MTLCC 2016,AdaTAC,9,12,Summer barley,93.506387160
+MTLCC 2016,AdaTAC,9,12,Maize,96.967507067
+MTLCC 2016,AdaTAC ensemble,9,12,Sugar beet,95.603166409
+MTLCC 2016,AdaTAC ensemble,9,12,Summer oat,91.687835756
+MTLCC 2016,AdaTAC ensemble,9,12,Meadow,88.809176705
+MTLCC 2016,AdaTAC ensemble,9,12,Rape,97.438936939
+MTLCC 2016,AdaTAC ensemble,9,12,Hop,95.920421118
+MTLCC 2016,AdaTAC ensemble,9,12,Winter spelt,81.145749454
+MTLCC 2016,AdaTAC ensemble,9,12,Winter triticale,64.899154196
+MTLCC 2016,AdaTAC ensemble,9,12,Beans,93.291862811
+MTLCC 2016,AdaTAC ensemble,9,12,Peas,93.241056984
+MTLCC 2016,AdaTAC ensemble,9,12,Potato,92.405299787
+MTLCC 2016,AdaTAC ensemble,9,12,Soybeans,86.520479934
+MTLCC 2016,AdaTAC ensemble,9,12,Asparagus,92.925814321
+MTLCC 2016,AdaTAC ensemble,9,12,Winter wheat,94.415019700
+MTLCC 2016,AdaTAC ensemble,9,12,Winter barley,96.897114861
+MTLCC 2016,AdaTAC ensemble,9,12,Winter rye,80.228319648
+MTLCC 2016,AdaTAC ensemble,9,12,Summer barley,94.573088466
+MTLCC 2016,AdaTAC ensemble,9,12,Maize,97.290213518

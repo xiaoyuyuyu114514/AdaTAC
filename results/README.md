@@ -4,11 +4,11 @@ Each CSV uses percentages for accuracy and percentage points for differences. Th
 
 | Paper location | File | What to compare |
 | --- | --- | --- |
-| Table 2, Fig. S1 | [FLOP coefficients](flops.csv) · [Per-length values](flops_by_length.csv) · [Operator counts](operator_counts.csv) | How much work is added by one observation? |
+| Table 2, Fig. S1 | [FLOP coefficients](flops.csv) · [Variants and ensembles](variant_flops.csv) · [Per-length values](flops_by_length.csv) · [Operator counts](operator_counts.csv) | How much work is added by one observation? |
 | Table 3 | [Single models](single_models.csv) | Test accuracy, input size, seconds per training epoch and milliseconds per prediction |
 | Table 4 | [Ablations](ablations.csv) · [Class IoU](class_iou.csv) | Which classes benefit from the window, feature and spatial choices? |
 | Table 5 | [Ensembles](ensembles.csv) · [Confusion counts](test_confusions.json) | Validation and test scores for the weighted combinations, including both eight-member sets |
-| Table 6, Figs. 7–9 | [Gap comparison](missing_dates.csv) · [Variants](variants_missing.csv) · [Four-month gaps](four_month_gaps.csv) | Identical missing dates across methods |
+| Table 6, Figs. 7–9 | [Gap comparison](missing_dates.csv) · [Variants](variants_missing.csv) · [Four-month gaps](four_month_gaps.csv) · [Each crop by month](four_month_class_iou.csv) | Identical missing dates across methods |
 | Table 7, Fig. 11 | [Transfer](transfer.csv) · [Annual accuracy](france_annual.csv) · [Site scores](france_sites.csv) | Common locations, using each year's own labels |
 | Calendar replacement | [Dates](replacement_dates.csv) · [Scores](replacement_scores.csv) | 2017 MTLCC images, including the 15-date replacement experiment |
 

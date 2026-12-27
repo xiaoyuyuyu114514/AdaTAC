@@ -49,3 +49,17 @@ python scripts/check_flops.py
 ```
 
 The script sums each operator row, converts to a common area, computes the slope and intercept from the two reference lengths, and verifies every other measurement independently. [Per-length totals](../results/flops_by_length.csv) · [Implementation links](baselines.md)
+
+## Profiling a new length
+
+The AdaTAC network can be profiled without downloading imagery or weights. The commands below run the real network on synthetic inputs using the published dimensions. CUDA is used when available. Profiling a full PASTIS map on the CPU can take several minutes and requires more memory than inference alone.
+
+```bash
+python -m adatac.compute pastis --dates 23 46
+python -m adatac.compute mtlcc --dates 18 36
+python -m adatac.compute pastis --variant V7 --dates 12 23 46
+```
+
+[Variant and ensemble costs](../results/variant_flops.csv) report the same coefficients for all Table 4 networks and Table 5 combinations. For each dataset, all nine networks were profiled at four input lengths. Disabled summary channels in V1, V4 and V5 retain their layout for compatibility. V6 masks the content scores. These rows describe the executed model. A zeroed feature does not remove its computation.
+
+Each ensemble member runs its own feature extractor. For a set of members $S$, their network costs add to $N\sum_{j\in S}a_j+\sum_{j\in S}b_j$. The CSV reports this sum and excludes the final class-weighted reduction, which is independent of $N$. The eight-member transfer ensemble on PASTIS uses 122.82 GFLOPs in member networks at 46 dates, compared with 16.06 for the single model. On MTLCC, the nine networks use 4.68 GFLOPs at 36 dates, compared with 0.54 for the single model.
