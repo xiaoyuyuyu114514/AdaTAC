@@ -1,0 +1,17 @@
+dataset,test_split,model,train_side,inference_side,test_miou_pct,oa_pct,training_s_per_epoch,inference_ms,checkpoint
+PASTIS,1,U-TAE,128,128,64.850,83.94,75.12,32.49,
+PASTIS,1,Exchanger + U-Net,32,128,68.469,84.41,59.81,146.32,
+PASTIS,1,Exchanger + Mask2Former,64,128,66.403,84.55,189.89,156.50,
+PASTIS,1,TSViT,24,24,66.215,83.93,266.86,96.17,
+PASTIS,1,VistaFormer,32,32,66.605,84.28,123.09,21.75,
+PASTIS,1,AdaTAC,24,24,67.470,84.63,16.93,11.05,pastis-f1-adatac-24
+PASTIS,1,AdaTAC,32,32,67.906,84.77,12.81,8.59,pastis-f1-adatac-32
+PASTIS,1,AdaTAC,48,48,67.393,84.80,17.16,11.03,pastis-f1-adatac-48
+PASTIS,1,AdaTAC,64,64,67.130,84.51,12.93,8.89,pastis-f1-adatac-64
+PASTIS,1,AdaTAC,128,128,67.386,84.67,13.67,9.18,pastis-f1-adatac-128
+MTLCC 2016,0,U-TAE,24,24,87.11,96.05,99.66,4.12,
+MTLCC 2016,0,Exchanger + U-Net,24,24,91.06,97.06,207.94,4.58,
+MTLCC 2016,0,Exchanger + Mask2Former,24,24,88.62,96.69,328.83,11.51,
+MTLCC 2016,0,TSViT,24,24,85.39,95.42,120.98,2.03,
+MTLCC 2016,0,VistaFormer,24,24,87.43,95.74,60.53,1.93,
+MTLCC 2016,0,AdaTAC,24,24,89.70,96.72,29.94,2.00,mtlcc-f0-adatac-24

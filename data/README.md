@@ -1,4 +1,36 @@
-# Data for AdaTAC
+# Datasets
+
+## Original benchmarks
+
+| Dataset | Official files | Input |
+| --- | --- | --- |
+| [PASTIS](https://zenodo.org/records/5012942) | [PASTIS.zip](https://zenodo.org/records/5012942/files/PASTIS.zip?download=1) | 2,433 Sentinel-2 time series, 10 bands, 128 × 128 |
+| [MTLCC](https://zenodo.org/records/5712933) | [data_IJGI18.zip](https://zenodo.org/records/5712933/files/data_IJGI18.zip?download=1) | Bavaria, 13 bands, 24 × 24 and 48 × 48, 2016–2017 |
+
+Use `python -m adatac.fetch pastis` or `python -m adatac.fetch mtlcc`. The downloader checks archive sizes and the publishers' MD5 values in [benchmarks.json](benchmarks.json). Pass the original ZIP to `--data`. PASTIS also works with the extracted folder containing `DATA_S2`, `ANNOTATIONS` and `metadata.geojson`. For MTLCC, `test_fold0` in the original tile list is the validation set. `eval` is the held-out test set. Raw label 0 is ignored. [Class maps and normalization](../configs) use the channel groups in the original order.
+
+| Study | Training | Validation | Testing |
+| --- | ---: | ---: | ---: |
+| PASTIS fold 1 | 1,450 | 496 | 487 |
+| MTLCC 2016 split 0, 24 × 24 | 27,053 | 8,519 | 8,391 |
+| MTLCC 2016, 48 × 48 | — | — | 1,540 |
+| MTLCC 2017, 24 × 24 | — | — | 8,394 |
+| MTLCC 2017, 48 × 48 | — | — | 1,543 |
+
+[PASTIS splits](splits/pastis.json) use the author's metadata fold IDs. [MTLCC splits](splits/mtlcc.json) list the fixed evaluation IDs and the validation groups. The supplementary groups 2, 4, 6 and 8 partition the rest of the original development set into disjoint validation areas. They retain the same test IDs. Labels are mapped in the order of the published `classes.txt`. MTLCC channel groups at 20 m and 60 m are bilinearly aligned to the 10 m grid. PASTIS uses the mean of the supplied fold-wise means and standard deviations for each split. French transfer uses the statistics of training folds 2, 3 and 4.
+
+## French extension
+
+[Release](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/france-v1.0) · [ZIP inventory](archives.json) · [Patch index](patches.csv) · [Scene IDs and calibration](calendar.json) · [Archive checksums](SHA256SUMS) · [Sample checksums](patches.sha256)
+
+The release contains 347 independent ZIPs totalling 39.85 GiB. A single part is sufficient to inspect examples. Annual labels are stored in the same file as the corresponding imagery. No concatenation is needed. Use unaccented site keys in commands, e.g. `Chalons` and `Loudeac`.
+
+```bash
+python -m adatac.fetch france --list
+python -m adatac.fetch france --site Angers --year 2019 --part 1
+python -m adatac.fetch france --site Beauce
+python -m adatac.fetch france
+```
 
 | Crop year | Patch sequences |
 | --- | ---: |
@@ -27,4 +59,6 @@ The input dates span the previous September to October of the labelled year. Eac
 
 The calendar supplies per-date and per-band multiplicative and additive corrections. Apply these to the stored values in floating point before standardizing. The model's time origin is September 1 of the preceding year.
 
-[Provenance and terms](../DATA_NOTICES.md)
+## Observation protocols
+
+[PASTIS date masks](splits/pastis_gaps.json) and [MTLCC date masks](splits/mtlcc_gaps.json) store the retained zero-based indices, acquisition dates, calendar membership and continuous-gap pooling weights. For PASTIS, the four-month calendar experiment removes dates only in the specified months of 2019. [Reproduction commands](../docs/evaluation.md) · [Provenance and terms](../DATA_NOTICES.md)

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this repository when using the AdaTAC implementation. Please also cite the datasets listed in DATA_NOTICES.md."
+type: software
+title: "AdaTAC for Crop Mapping from Satellite Image Time Series"
+authors:
+  - name: "AdaTAC contributors"
+version: "1.0.0"
+repository-code: "https://github.com/xiaoyuyuyu114514/AdaTAC"
+license: MIT
+keywords:
+  - crop mapping
+  - satellite image time series
+  - Sentinel-2
+  - semantic segmentation

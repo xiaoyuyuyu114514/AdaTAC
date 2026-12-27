@@ -5,7 +5,9 @@
 - **PASTIS** by Vivien Sainte Fare Garnot and Loïc Landrieu. [Zenodo record and license](https://zenodo.org/records/5012942) · [Benchmark](https://github.com/VSainteuf/pastis-benchmark) · [Paper](https://doi.org/10.1109/ICCV48922.2021.00483).
 - **MTLCC** by Marc Rußwurm and Marco Körner. [Zenodo record and terms](https://zenodo.org/records/5712933) · [Dataset code](https://github.com/MarcCoru/MTLCC) · [Paper](https://doi.org/10.3390/ijgi7040129).
 
-Download these datasets directly from their maintainers. Their respective terms apply. No original benchmark archive is redistributed in this repository.
+The Zenodo records for PASTIS and MTLCC each list [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Download both archives directly from their maintainers. Their respective terms apply. No original benchmark archive is redistributed in this repository.
+
+The implementation includes sample IDs and statistics for both benchmarks. The architecture illustration uses the PASTIS optical imagery and crop labels supplied by Sainte Fare Garnot and Landrieu. The model outputs are our own.
 
 ## French extension, crop years 2019–2024
 

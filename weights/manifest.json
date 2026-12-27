@@ -1,0 +1,810 @@
+{
+  "release": "weights-v1.0",
+  "models": [
+    {
+      "id": "pastis-f1-adatac-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "AdaTAC",
+      "side": 128,
+      "group": "main",
+      "epoch": 79,
+      "parameters": 999294,
+      "validation_miou": 66.522073,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f1-adatac-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "91bc3935d0e3eb8a78ec246ff942b8daedb8234efc827360fd49662afae9f3c8"
+    },
+    {
+      "id": "pastis-f1-v1-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V1",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 93,
+      "parameters": 999294,
+      "validation_miou": 65.8771159,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V1"
+      },
+      "file": "pastis-f1-v1-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "4b84059bb327ae98251aafa2003897da9541c754fd4e5fa6ebe4b6e1fcf748e6"
+    },
+    {
+      "id": "pastis-f1-v2-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V2",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 90,
+      "parameters": 999294,
+      "validation_miou": 65.895087,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V2"
+      },
+      "file": "pastis-f1-v2-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "61adbe1b96ccf58ef86248d9103077f112acd01df44d2fbd78ce93a4d93a2575"
+    },
+    {
+      "id": "pastis-f1-v3-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V3",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 100,
+      "parameters": 999294,
+      "validation_miou": 66.003193,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V3"
+      },
+      "file": "pastis-f1-v3-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "1ad0b667c771a282e3aee89d4455ec816a1fce731370e23353c10e0d2e796173"
+    },
+    {
+      "id": "pastis-f1-v4-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V4",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 84,
+      "parameters": 999294,
+      "validation_miou": 65.0007315,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V4"
+      },
+      "file": "pastis-f1-v4-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "d35095b327e3d87caa77215f29f24d375902174b6137510a654c46f16d1d3e01"
+    },
+    {
+      "id": "pastis-f1-v5-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V5",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 91,
+      "parameters": 999294,
+      "validation_miou": 66.315632,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V5"
+      },
+      "file": "pastis-f1-v5-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "34a8366cd0327e74dd5ca413521d286b796deee01327af2488a50b635e155f84"
+    },
+    {
+      "id": "pastis-f1-v6-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V6",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 96,
+      "parameters": 999294,
+      "validation_miou": 64.7118845,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V6"
+      },
+      "file": "pastis-f1-v6-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "691e7d67c27e606289ee2dfe99336e1c86c3d9f8e6f8f3cece5592042908f0d4"
+    },
+    {
+      "id": "pastis-f1-v7-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V7",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 53,
+      "parameters": 1037566,
+      "validation_miou": 65.7035327,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V7"
+      },
+      "file": "pastis-f1-v7-128.safetensors",
+      "bytes": 4162592,
+      "sha256": "d0934851f2ffdc7f1dad03afdebc18335e19c4514def506463f36fa60018eebc"
+    },
+    {
+      "id": "pastis-f1-v8-128",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "V8",
+      "side": 128,
+      "group": "ablation",
+      "epoch": 83,
+      "parameters": 998462,
+      "validation_miou": 65.8277586,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V8"
+      },
+      "file": "pastis-f1-v8-128.safetensors",
+      "bytes": 4007592,
+      "sha256": "0bb512ed6cfeb15326c6bb3a95595434b4d92bc1e14783cc8b8c93e5e93a1a0f"
+    },
+    {
+      "id": "mtlcc-f0-adatac-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "main",
+      "epoch": 96,
+      "parameters": 999219,
+      "validation_miou": 89.6823037,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "mtlcc-f0-adatac-24.safetensors",
+      "bytes": 4010844,
+      "sha256": "9834b6782ecfe690129dc27342284df7f80b59f7d97f156252dc88193423a5e6"
+    },
+    {
+      "id": "mtlcc-f0-v1-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V1",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 95,
+      "parameters": 999219,
+      "validation_miou": 89.2845,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V1"
+      },
+      "file": "mtlcc-f0-v1-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "a528553bffdeed539a50b225f7f41fdba27dee936e9ddb2b75c549623058509d"
+    },
+    {
+      "id": "mtlcc-f0-v2-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V2",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 83,
+      "parameters": 999219,
+      "validation_miou": 89.6687961,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V2"
+      },
+      "file": "mtlcc-f0-v2-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "f705e571d47aaeed61e166789c409bbba0034a73680ec7b8a7d59076f4333088"
+    },
+    {
+      "id": "mtlcc-f0-v3-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V3",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 98,
+      "parameters": 999219,
+      "validation_miou": 88.8102368,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V3"
+      },
+      "file": "mtlcc-f0-v3-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "b665c02bb3f80c3fabc85b38a277e1a69bb960f2442a062aa664983aae826a33"
+    },
+    {
+      "id": "mtlcc-f0-v4-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V4",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 98,
+      "parameters": 999219,
+      "validation_miou": 88.6236777,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V4"
+      },
+      "file": "mtlcc-f0-v4-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "9a6d3f20282cbcace793989e52bf1241de96b35a446f8d108ce76207aac53f6f"
+    },
+    {
+      "id": "mtlcc-f0-v5-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V5",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 96,
+      "parameters": 999219,
+      "validation_miou": 88.8865747,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V5"
+      },
+      "file": "mtlcc-f0-v5-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "285b2d237831550cd33c59216ba244ec88a9900d5057fed3c4d91a0ad9f120d5"
+    },
+    {
+      "id": "mtlcc-f0-v6-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V6",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 99,
+      "parameters": 999219,
+      "validation_miou": 85.8757454,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V6"
+      },
+      "file": "mtlcc-f0-v6-24.safetensors",
+      "bytes": 4010836,
+      "sha256": "4dda00d58c928007eacfb94bc538dd360b9e9f5133958019ab999bd911eec0d1"
+    },
+    {
+      "id": "mtlcc-f0-v7-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V7",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 81,
+      "parameters": 1037491,
+      "validation_miou": 88.554686,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V7"
+      },
+      "file": "mtlcc-f0-v7-24.safetensors",
+      "bytes": 4162292,
+      "sha256": "cabb03244142c3a81ef813b1436b826d6cc6d674f76572f13af8576cf41041f0"
+    },
+    {
+      "id": "mtlcc-f0-v8-24",
+      "dataset": "mtlcc",
+      "fold": 0,
+      "variant": "V8",
+      "side": 24,
+      "group": "ablation",
+      "epoch": 94,
+      "parameters": 998435,
+      "validation_miou": 89.0353416,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "V8"
+      },
+      "file": "mtlcc-f0-v8-24.safetensors",
+      "bytes": 4007476,
+      "sha256": "34f85cca848d74d52a8749d32bf639152cd1409b0ed6e0d376ff3d33ff1c6b4d"
+    },
+    {
+      "id": "pastis-f1-adatac-24",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "size",
+      "epoch": 84,
+      "parameters": 999294,
+      "validation_miou": 65.9037242,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f1-adatac-24.safetensors",
+      "bytes": 4011144,
+      "sha256": "441223761c2b65ab0edb8b5536883dea742844bd22147b9cc873d5abf2686df5"
+    },
+    {
+      "id": "pastis-f1-adatac-32",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "AdaTAC",
+      "side": 32,
+      "group": "size",
+      "epoch": 90,
+      "parameters": 999294,
+      "validation_miou": 66.5394168,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f1-adatac-32.safetensors",
+      "bytes": 4011144,
+      "sha256": "189d4214487696a1aab7a2789dd1f69aba3a582a60967fd732aa1dd5032d3a09"
+    },
+    {
+      "id": "pastis-f1-adatac-48",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "AdaTAC",
+      "side": 48,
+      "group": "size",
+      "epoch": 90,
+      "parameters": 999294,
+      "validation_miou": 66.1615797,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f1-adatac-48.safetensors",
+      "bytes": 4011144,
+      "sha256": "fb5cd520f75c76406211a57848d742f8679c90f3e4521acd139cc212c3494c7f"
+    },
+    {
+      "id": "pastis-f1-adatac-64",
+      "dataset": "pastis",
+      "fold": 1,
+      "variant": "AdaTAC",
+      "side": 64,
+      "group": "size",
+      "epoch": 75,
+      "parameters": 999294,
+      "validation_miou": 66.4504103,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f1-adatac-64.safetensors",
+      "bytes": 4011144,
+      "sha256": "1bd012ef1bc440ee00c09b77e9046741cf3fc3dea4ee173ea92b63a6ec83a223"
+    },
+    {
+      "id": "pastis-f2-adatac-128",
+      "dataset": "pastis",
+      "fold": 2,
+      "variant": "AdaTAC",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 84,
+      "parameters": 999294,
+      "validation_miou": 67.7206986,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f2-adatac-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "d025128ad7a1619919c45136da8e7e48d4d728b174535bc769e48eff5286b593"
+    },
+    {
+      "id": "pastis-f3-adatac-128",
+      "dataset": "pastis",
+      "fold": 3,
+      "variant": "AdaTAC",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 95,
+      "parameters": 999294,
+      "validation_miou": 65.8585236,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f3-adatac-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "c93420fc0e938cf93f9e4dfe03d80018f1d2959494ac9f162fcb70f44286a336"
+    },
+    {
+      "id": "pastis-f4-adatac-128",
+      "dataset": "pastis",
+      "fold": 4,
+      "variant": "AdaTAC",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 98,
+      "parameters": 999294,
+      "validation_miou": 65.2265298,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f4-adatac-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "15e3d99e651d24aed5a7d8f4de1a690bb0a12cb3475cd1dd44cb67ccdca9282d"
+    },
+    {
+      "id": "pastis-f5-adatac-128",
+      "dataset": "pastis",
+      "fold": 5,
+      "variant": "AdaTAC",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 100,
+      "parameters": 999294,
+      "validation_miou": 67.6273029,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "pastis-f5-adatac-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "9ec03f423f694e428ab342bbc99cb4b9baffa1d48d1dd718d7a291b9aad1ce4d"
+    },
+    {
+      "id": "mtlcc-f2-adatac-24",
+      "dataset": "mtlcc",
+      "fold": 2,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "additional-fold",
+      "epoch": 92,
+      "parameters": 999219,
+      "validation_miou": 91.5735588,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "mtlcc-f2-adatac-24.safetensors",
+      "bytes": 4010844,
+      "sha256": "c8da3840662587bf7a4d79d2299d1cb958aa4508c0a916aee65e47dca43f747e"
+    },
+    {
+      "id": "mtlcc-f4-adatac-24",
+      "dataset": "mtlcc",
+      "fold": 4,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "additional-fold",
+      "epoch": 95,
+      "parameters": 999219,
+      "validation_miou": 89.6874573,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "mtlcc-f4-adatac-24.safetensors",
+      "bytes": 4010844,
+      "sha256": "b32cba99b4521f4449d1447fdd117971c5f0184df983cc85675910113d842f97"
+    },
+    {
+      "id": "mtlcc-f6-adatac-24",
+      "dataset": "mtlcc",
+      "fold": 6,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "additional-fold",
+      "epoch": 93,
+      "parameters": 999219,
+      "validation_miou": 89.0655196,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "mtlcc-f6-adatac-24.safetensors",
+      "bytes": 4010844,
+      "sha256": "67d6aaa1a28e6085ffce281d56cc6a5db022f7efcec0ecf1dfb30226bd48af7e"
+    },
+    {
+      "id": "mtlcc-f8-adatac-24",
+      "dataset": "mtlcc",
+      "fold": 8,
+      "variant": "AdaTAC",
+      "side": 24,
+      "group": "additional-fold",
+      "epoch": 99,
+      "parameters": 999219,
+      "validation_miou": 90.6124631,
+      "network": {
+        "in_channels": 13,
+        "classes": 17,
+        "day_range": [
+          3.0,
+          343.0
+        ],
+        "variant": "AdaTAC"
+      },
+      "file": "mtlcc-f8-adatac-24.safetensors",
+      "bytes": 4010844,
+      "sha256": "d03b2947614fa6f6a4e4f6c46ee95866b46890da1ecac10d6ae734bf7e5fcb4b"
+    },
+    {
+      "id": "pastis-f2-v3-128",
+      "dataset": "pastis",
+      "fold": 2,
+      "variant": "V3",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 91,
+      "parameters": 999294,
+      "validation_miou": 67.8638255,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V3"
+      },
+      "file": "pastis-f2-v3-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "50c3e535222e87d67ef91bcf504183730bee6bdfb38e3cd7147f047b6258ac95"
+    },
+    {
+      "id": "pastis-f3-v3-128",
+      "dataset": "pastis",
+      "fold": 3,
+      "variant": "V3",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 69,
+      "parameters": 999294,
+      "validation_miou": 66.5351103,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V3"
+      },
+      "file": "pastis-f3-v3-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "efa85a6c94e6035379b06520557a272a8b00f269c8a5a5e36db86dc27f416958"
+    },
+    {
+      "id": "pastis-f4-v3-128",
+      "dataset": "pastis",
+      "fold": 4,
+      "variant": "V3",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 98,
+      "parameters": 999294,
+      "validation_miou": 65.7657925,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V3"
+      },
+      "file": "pastis-f4-v3-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "3c938bb86e450ffb95e0c47951fff5e4e047ed63c4bb8c1231f475104270257e"
+    },
+    {
+      "id": "pastis-f5-v3-128",
+      "dataset": "pastis",
+      "fold": 5,
+      "variant": "V3",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 89,
+      "parameters": 999294,
+      "validation_miou": 66.9380653,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V3"
+      },
+      "file": "pastis-f5-v3-128.safetensors",
+      "bytes": 4011144,
+      "sha256": "68aa04578b8fd612b9ba62a97efddb636266ab5d799c387a9618a7921fba106e"
+    },
+    {
+      "id": "pastis-f2-v8-128",
+      "dataset": "pastis",
+      "fold": 2,
+      "variant": "V8",
+      "side": 128,
+      "group": "additional-fold",
+      "epoch": 86,
+      "parameters": 998462,
+      "validation_miou": 67.4874718,
+      "network": {
+        "in_channels": 10,
+        "classes": 20,
+        "day_range": [
+          16.0,
+          421.0
+        ],
+        "variant": "V8"
+      },
+      "file": "pastis-f2-v8-128.safetensors",
+      "bytes": 4007592,
+      "sha256": "774f2fc696f3c3f920f1de82102968f169a7a2f180c1031883de3c6400038e2e"
+    }
+  ]
+}

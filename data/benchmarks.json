@@ -1,0 +1,20 @@
+{
+  "pastis": {
+    "record": "https://zenodo.org/records/5012942",
+    "filename": "PASTIS.zip",
+    "bytes": 28760245504,
+    "md5": "cfc441bf18137ff0bbf4fad58828fb98",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/5012942/files/PASTIS.zip?download=1",
+    "mirror": "https://zenodo.org/api/records/5012942/files/PASTIS.zip/content"
+  },
+  "mtlcc": {
+    "record": "https://zenodo.org/records/5712933",
+    "filename": "data_IJGI18.zip",
+    "bytes": 41883344666,
+    "md5": "9250c37402dad463df5ec1b4578b8bdb",
+    "license": "CC BY 4.0",
+    "url": "https://zenodo.org/records/5712933/files/data_IJGI18.zip?download=1",
+    "mirror": "https://zenodo.org/api/records/5712933/files/data_IJGI18.zip/content"
+  }
+}
