@@ -13,13 +13,13 @@ Use `python -m adatac.fetch pastis` or `python -m adatac.fetch mtlcc`. The downl
 | --- | ---: | ---: | ---: |
 | PASTIS fold 1 | 1,450 | 496 | 487 |
 | MTLCC 2016 split 0, 24 × 24 | 27,053 | 8,519 | 8,391 |
-| MTLCC 2016, 48 × 48 | — | — | 1,540 |
-| MTLCC 2017, 24 × 24 | — | — | 8,394 |
-| MTLCC 2017, 48 × 48 | — | — | 1,543 |
+| MTLCC extension, 48 × 48 | — | — | 1,540 |
 
-[PASTIS splits](splits/pastis.json) use the author's metadata fold IDs. [MTLCC splits](splits/mtlcc.json) list the fixed evaluation IDs and the validation groups. The supplementary groups 2, 4, 6 and 8 partition the rest of the original development set into disjoint validation areas. They retain the same test IDs. Labels are mapped in the order of the published `classes.txt`. MTLCC channel groups at 20 m and 60 m are bilinearly aligned to the 10 m grid. PASTIS uses the mean of the supplied fold-wise means and standard deviations for each split. French transfer uses the statistics of training folds 2, 3 and 4.
+The MTLCC extension uses the same year and model weights as the main test. Both grids cover overlapping areas. The missing-observation study uses the 1,290 extension patches with 36 dates. The 2017 data in the archive are outside the current comparison.
 
-## French extension
+[PASTIS splits](splits/pastis.json) use the author's metadata fold IDs. [MTLCC splits](splits/mtlcc.json) list the fixed evaluation IDs and the validation groups. The supplementary groups 2, 4, 6 and 8 partition the rest of the original development set into disjoint validation areas. They retain the same test IDs. Labels are mapped in the order of the published `classes.txt`. MTLCC channel groups at 20 m and 60 m are bilinearly aligned to the 10 m grid. PASTIS uses the mean of the supplied fold-wise means and standard deviations for each split. The PASTIS extension uses the statistics of training folds 2, 3 and 4.
+
+## PASTIS extension
 
 [Release](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/france-v1.0) · [ZIP inventory](archives.json) · [Patch index](patches.csv) · [Scene IDs and calibration](calendar.json) · [Archive checksums](SHA256SUMS) · [Sample checksums](patches.sha256)
 

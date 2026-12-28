@@ -1,0 +1,32 @@
+{
+  "dataset": "mtlcc",
+  "fold": 0,
+  "base_checkpoints": [
+    "mtlcc-f0-adatac-24",
+    "mtlcc-f0-v2-24",
+    "mtlcc-f0-v5-24",
+    "mtlcc-f0-v3-24",
+    "mtlcc-f0-v4-24"
+  ],
+  "seeds": [
+    1,
+    17,
+    93
+  ],
+  "classes": 17,
+  "candidates": 3,
+  "files": {
+    "boundary.safetensors": {
+      "bytes": 50892,
+      "sha256": "143d932d5ff18406b8da280ea7345c9e40ff8048b7e2972b91d260f4430a589b"
+    },
+    "fusion.safetensors": {
+      "bytes": 283036,
+      "sha256": "aa4c1f027557b8b5e379820a425b05791eba5d17273daca9b0d86178c81d6ced"
+    },
+    "offsets.safetensors": {
+      "bytes": 8164,
+      "sha256": "488a0c4e5bd52b4aabdba77ffddc090b895ac51a6af51bcbf2e24cd70f98e18c"
+    }
+  }
+}

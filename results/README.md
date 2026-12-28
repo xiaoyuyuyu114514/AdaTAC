@@ -1,8 +1,16 @@
-# Results and audit data
+# Results
+
+**[Current paper tables and supporting data](current/README.md)**
+
+The main comparison includes AdaTAC, AdaTAC (post-trained) and five baselines. See the [seven-method comparison](current/table3_performance.csv), [extension tests](current/table4_extensions.csv) and [missing-observation results](current/table5_gaps.csv).
+
+## Earlier experiments
+
+The files in this directory beside `current/` are preserved for earlier experiments. Their table numbers, class-weighted combinations, tile-size comparisons and additional-year evaluations refer to the original protocol. For that protocol, `--ensemble validation` selects models by validation score and `--ensemble transfer` reproduces the historical exploratory selection. For the current paper, use `--post-trained`.
 
 Each CSV uses percentages for accuracy and percentage points for differences. The primary PASTIS result uses test fold 1. The primary MTLCC result uses the fixed 2016 test set after validation on split 0. Additional checkpoints do not enter these tables.
 
-| Paper location | File | What to compare |
+| Earlier numbering | File | What to compare |
 | --- | --- | --- |
 | Table 2, Fig. S1 | [FLOP coefficients](flops.csv) · [Variants and ensembles](variant_flops.csv) · [Per-length values](flops_by_length.csv) · [Operator counts](operator_counts.csv) | How much work is added by one observation? |
 | Table 3 | [Single models](single_models.csv) | Test accuracy, input size, seconds per training epoch and milliseconds per prediction |

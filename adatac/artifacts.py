@@ -113,6 +113,12 @@ def select_weights(names):
         "all": [r["id"] for r in rows],
         "main": [r["id"] for r in rows if r["group"] == "main"],
     }
+    if "posttrained" in names:
+        groups["posttrained"] = [
+            member
+            for family in ("pastis", "mtlcc")
+            for member in read_json(ROOT / "weights" / "posttrained" / family / "manifest.json")["base_checkpoints"]
+        ]
     selected = []
     for name in names:
         if name in groups:
@@ -121,7 +127,11 @@ def select_weights(names):
             dataset, choice = name.split(":", 1)
             if dataset not in ("pastis", "mtlcc"):
                 raise ValueError("Invalid ensemble dataset")
-            selected.extend(ensemble_ids(dataset, choice))
+            if choice == "posttrained":
+                spec = read_json(ROOT / "weights" / "posttrained" / dataset / "manifest.json")
+                selected.extend(spec["base_checkpoints"])
+            else:
+                selected.extend(ensemble_ids(dataset, choice))
         else:
             selected.append(name)
     return [model_info(name) for name in dict.fromkeys(selected)]
@@ -161,7 +171,7 @@ def cli(argv=None):
         sub.add_argument("--out", type=Path, default=Path(default))
         sub.add_argument("--list", action="store_true", help="Preview files without downloading")
         if key == "weights":
-            sub.add_argument("names", nargs="+", help="IDs, main, paper, all, or dataset:ensemble")
+            sub.add_argument("names", nargs="+", help="IDs, main, posttrained, dataset:posttrained, paper, all, or dataset:ensemble")
         if key == "france":
             sub.add_argument("--site", help="Site name, e.g. Angers or Chalons")
             sub.add_argument("--year", type=int, choices=range(2019, 2025))

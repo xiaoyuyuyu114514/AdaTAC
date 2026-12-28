@@ -4,7 +4,7 @@ type: software
 title: "AdaTAC for Crop Mapping from Satellite Image Time Series"
 authors:
   - name: "AdaTAC contributors"
-version: "1.0.0"
+version: "1.1.0"
 repository-code: "https://github.com/xiaoyuyuyu114514/AdaTAC"
 license: MIT
 keywords:

@@ -1,0 +1,5 @@
+dataset,bands,train,validation,test,min_dates,max_dates,unit
+PASTIS,10,1450,496,487,38,61,patches
+MTLCC,13,27053,8519,8391,15,45,patches
+PASTIS extension,10,,,606,46,50,common locations
+MTLCC extension,13,,,1540,15,45,patches

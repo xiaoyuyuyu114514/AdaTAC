@@ -1,0 +1,1301 @@
+dataset,model,reference_order,predicted_order,reference,predicted,n_pixels,row_pct,displayed
+PASTIS,AdaTAC,1,1,Winter wheat,Winter wheat,452717,92.644389464,1
+PASTIS,AdaTAC,1,2,Winter wheat,Durum wheat,3795,0.776612007,0
+PASTIS,AdaTAC,1,3,Winter wheat,Winter barley,1384,0.28322293,0
+PASTIS,AdaTAC,1,4,Winter wheat,Spring barley,539,0.110301416,0
+PASTIS,AdaTAC,1,5,Winter wheat,Winter triticale,9356,1.914619747,0
+PASTIS,AdaTAC,1,6,Winter wheat,Mixed cereal,3241,0.663240979,0
+PASTIS,AdaTAC,1,7,Winter wheat,Maize,1598,0.32701607,0
+PASTIS,AdaTAC,1,8,Winter wheat,Sorghum,17,0.003478894,0
+PASTIS,AdaTAC,1,9,Winter wheat,Rapeseed,658,0.134653676,0
+PASTIS,AdaTAC,1,10,Winter wheat,Sunflower,121,0.024761542,0
+PASTIS,AdaTAC,1,11,Winter wheat,Soybean,186,0.038063197,0
+PASTIS,AdaTAC,1,12,Winter wheat,Beet,275,0.056276232,0
+PASTIS,AdaTAC,1,13,Winter wheat,Potato,133,0.027217232,0
+PASTIS,AdaTAC,1,14,Winter wheat,Fodder legumes,137,0.028035796,0
+PASTIS,AdaTAC,1,15,Winter wheat,Meadow,1580,0.323332535,0
+PASTIS,AdaTAC,1,16,Winter wheat,Grapevine,5,0.001023204,0
+PASTIS,AdaTAC,1,17,Winter wheat,Orchard,31,0.006343866,0
+PASTIS,AdaTAC,1,18,Winter wheat,"Fruit, vegetables and flowers",150,0.030696127,0
+PASTIS,AdaTAC,1,19,Winter wheat,Background,12738,2.606715085,1
+PASTIS,AdaTAC,2,1,Durum wheat,Winter wheat,2410,2.728960957,1
+PASTIS,AdaTAC,2,2,Durum wheat,Durum wheat,76932,87.11386901,1
+PASTIS,AdaTAC,2,3,Durum wheat,Winter barley,750,0.849261708,0
+PASTIS,AdaTAC,2,4,Durum wheat,Spring barley,672,0.760938491,0
+PASTIS,AdaTAC,2,5,Durum wheat,Winter triticale,136,0.153999456,0
+PASTIS,AdaTAC,2,6,Durum wheat,Mixed cereal,11,0.012455838,0
+PASTIS,AdaTAC,2,7,Durum wheat,Maize,317,0.358954615,0
+PASTIS,AdaTAC,2,8,Durum wheat,Sorghum,76,0.08605852,0
+PASTIS,AdaTAC,2,9,Durum wheat,Rapeseed,0,0.0,0
+PASTIS,AdaTAC,2,10,Durum wheat,Sunflower,145,0.164190597,0
+PASTIS,AdaTAC,2,11,Durum wheat,Soybean,820,0.928526135,0
+PASTIS,AdaTAC,2,12,Durum wheat,Beet,7,0.007926443,0
+PASTIS,AdaTAC,2,13,Durum wheat,Potato,2,0.002264698,0
+PASTIS,AdaTAC,2,14,Durum wheat,Fodder legumes,651,0.737159163,0
+PASTIS,AdaTAC,2,15,Durum wheat,Meadow,509,0.576365613,0
+PASTIS,AdaTAC,2,16,Durum wheat,Grapevine,132,0.149470061,0
+PASTIS,AdaTAC,2,17,Durum wheat,Orchard,16,0.018117583,0
+PASTIS,AdaTAC,2,18,Durum wheat,"Fruit, vegetables and flowers",147,0.166455295,0
+PASTIS,AdaTAC,2,19,Durum wheat,Background,4579,5.185025818,1
+PASTIS,AdaTAC,3,1,Winter barley,Winter wheat,1401,0.97016114,0
+PASTIS,AdaTAC,3,2,Winter barley,Durum wheat,1408,0.975008483,0
+PASTIS,AdaTAC,3,3,Winter barley,Winter barley,131780,91.254700192,1
+PASTIS,AdaTAC,3,4,Winter barley,Spring barley,1219,0.844130213,0
+PASTIS,AdaTAC,3,5,Winter barley,Winter triticale,298,0.206358329,0
+PASTIS,AdaTAC,3,6,Winter barley,Mixed cereal,1932,1.337866753,0
+PASTIS,AdaTAC,3,7,Winter barley,Maize,374,0.258986628,0
+PASTIS,AdaTAC,3,8,Winter barley,Sorghum,4,0.00276991,0
+PASTIS,AdaTAC,3,9,Winter barley,Rapeseed,278,0.192508777,0
+PASTIS,AdaTAC,3,10,Winter barley,Sunflower,14,0.009694687,0
+PASTIS,AdaTAC,3,11,Winter barley,Soybean,7,0.004847343,0
+PASTIS,AdaTAC,3,12,Winter barley,Beet,23,0.015926985,0
+PASTIS,AdaTAC,3,13,Winter barley,Potato,5,0.003462388,0
+PASTIS,AdaTAC,3,14,Winter barley,Fodder legumes,21,0.01454203,0
+PASTIS,AdaTAC,3,15,Winter barley,Meadow,420,0.290840599,0
+PASTIS,AdaTAC,3,16,Winter barley,Grapevine,76,0.052628299,0
+PASTIS,AdaTAC,3,17,Winter barley,Orchard,2,0.001384955,0
+PASTIS,AdaTAC,3,18,Winter barley,"Fruit, vegetables and flowers",26,0.018004418,0
+PASTIS,AdaTAC,3,19,Winter barley,Background,5121,3.54617787,1
+PASTIS,AdaTAC,4,1,Spring barley,Winter wheat,365,0.85997691,0
+PASTIS,AdaTAC,4,2,Spring barley,Durum wheat,4573,10.774450439,1
+PASTIS,AdaTAC,4,3,Spring barley,Winter barley,1807,4.257474731,1
+PASTIS,AdaTAC,4,4,Spring barley,Spring barley,30598,72.091982188,1
+PASTIS,AdaTAC,4,5,Spring barley,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,4,6,Spring barley,Mixed cereal,1319,3.107697382,1
+PASTIS,AdaTAC,4,7,Spring barley,Maize,55,0.129585562,0
+PASTIS,AdaTAC,4,8,Spring barley,Sorghum,0,0.0,0
+PASTIS,AdaTAC,4,9,Spring barley,Rapeseed,170,0.400537191,0
+PASTIS,AdaTAC,4,10,Spring barley,Sunflower,30,0.070683034,0
+PASTIS,AdaTAC,4,11,Spring barley,Soybean,2,0.004712202,0
+PASTIS,AdaTAC,4,12,Spring barley,Beet,0,0.0,0
+PASTIS,AdaTAC,4,13,Spring barley,Potato,0,0.0,0
+PASTIS,AdaTAC,4,14,Spring barley,Fodder legumes,195,0.459439719,0
+PASTIS,AdaTAC,4,15,Spring barley,Meadow,389,0.916523337,0
+PASTIS,AdaTAC,4,16,Spring barley,Grapevine,169,0.39818109,0
+PASTIS,AdaTAC,4,17,Spring barley,Orchard,6,0.014136607,0
+PASTIS,AdaTAC,4,18,Spring barley,"Fruit, vegetables and flowers",156,0.367551775,0
+PASTIS,AdaTAC,4,19,Spring barley,Background,2609,6.147067832,1
+PASTIS,AdaTAC,5,1,Winter triticale,Winter wheat,5443,11.606533606,1
+PASTIS,AdaTAC,5,2,Winter triticale,Durum wheat,269,0.57360969,0
+PASTIS,AdaTAC,5,3,Winter triticale,Winter barley,252,0.537359263,0
+PASTIS,AdaTAC,5,4,Winter triticale,Spring barley,244,0.520300239,0
+PASTIS,AdaTAC,5,5,Winter triticale,Winter triticale,35399,75.484049812,1
+PASTIS,AdaTAC,5,6,Winter triticale,Mixed cereal,2643,5.635875128,1
+PASTIS,AdaTAC,5,7,Winter triticale,Maize,106,0.226032071,0
+PASTIS,AdaTAC,5,8,Winter triticale,Sorghum,74,0.157795974,0
+PASTIS,AdaTAC,5,9,Winter triticale,Rapeseed,66,0.14073695,0
+PASTIS,AdaTAC,5,10,Winter triticale,Sunflower,18,0.038382805,0
+PASTIS,AdaTAC,5,11,Winter triticale,Soybean,5,0.01066189,0
+PASTIS,AdaTAC,5,12,Winter triticale,Beet,0,0.0,0
+PASTIS,AdaTAC,5,13,Winter triticale,Potato,0,0.0,0
+PASTIS,AdaTAC,5,14,Winter triticale,Fodder legumes,7,0.014926646,0
+PASTIS,AdaTAC,5,15,Winter triticale,Meadow,549,1.170675537,0
+PASTIS,AdaTAC,5,16,Winter triticale,Grapevine,0,0.0,0
+PASTIS,AdaTAC,5,17,Winter triticale,Orchard,0,0.0,0
+PASTIS,AdaTAC,5,18,Winter triticale,"Fruit, vegetables and flowers",11,0.023456158,0
+PASTIS,AdaTAC,5,19,Winter triticale,Background,1810,3.859604231,1
+PASTIS,AdaTAC,6,1,Mixed cereal,Winter wheat,2951,7.407872276,1
+PASTIS,AdaTAC,6,2,Mixed cereal,Durum wheat,0,0.0,0
+PASTIS,AdaTAC,6,3,Mixed cereal,Winter barley,1211,3.039963852,1
+PASTIS,AdaTAC,6,4,Mixed cereal,Spring barley,2322,5.828898484,1
+PASTIS,AdaTAC,6,5,Mixed cereal,Winter triticale,5849,14.682699066,1
+PASTIS,AdaTAC,6,6,Mixed cereal,Mixed cereal,20206,50.722964153,1
+PASTIS,AdaTAC,6,7,Mixed cereal,Maize,530,1.330454865,0
+PASTIS,AdaTAC,6,8,Mixed cereal,Sorghum,269,0.675268601,0
+PASTIS,AdaTAC,6,9,Mixed cereal,Rapeseed,170,0.426749674,0
+PASTIS,AdaTAC,6,10,Mixed cereal,Sunflower,22,0.055226428,0
+PASTIS,AdaTAC,6,11,Mixed cereal,Soybean,4,0.010041169,0
+PASTIS,AdaTAC,6,12,Mixed cereal,Beet,67,0.168189577,0
+PASTIS,AdaTAC,6,13,Mixed cereal,Potato,5,0.012551461,0
+PASTIS,AdaTAC,6,14,Mixed cereal,Fodder legumes,183,0.459383472,0
+PASTIS,AdaTAC,6,15,Mixed cereal,Meadow,3032,7.611205944,1
+PASTIS,AdaTAC,6,16,Mixed cereal,Grapevine,94,0.235967467,0
+PASTIS,AdaTAC,6,17,Mixed cereal,Orchard,0,0.0,0
+PASTIS,AdaTAC,6,18,Mixed cereal,"Fruit, vegetables and flowers",151,0.379054122,0
+PASTIS,AdaTAC,6,19,Mixed cereal,Background,2770,6.953509388,1
+PASTIS,AdaTAC,7,1,Maize,Winter wheat,1941,0.290105475,0
+PASTIS,AdaTAC,7,2,Maize,Durum wheat,197,0.029443987,0
+PASTIS,AdaTAC,7,3,Maize,Winter barley,538,0.080410482,0
+PASTIS,AdaTAC,7,4,Maize,Spring barley,130,0.019430042,0
+PASTIS,AdaTAC,7,5,Maize,Winter triticale,82,0.012255873,0
+PASTIS,AdaTAC,7,6,Maize,Mixed cereal,1030,0.153945718,0
+PASTIS,AdaTAC,7,7,Maize,Maize,638590,95.444850815,1
+PASTIS,AdaTAC,7,8,Maize,Sorghum,3650,0.545535798,0
+PASTIS,AdaTAC,7,9,Maize,Rapeseed,225,0.033628919,0
+PASTIS,AdaTAC,7,10,Maize,Sunflower,573,0.085641647,0
+PASTIS,AdaTAC,7,11,Maize,Soybean,3079,0.460193075,0
+PASTIS,AdaTAC,7,12,Maize,Beet,493,0.073684698,0
+PASTIS,AdaTAC,7,13,Maize,Potato,94,0.014049415,0
+PASTIS,AdaTAC,7,14,Maize,Fodder legumes,284,0.042447169,0
+PASTIS,AdaTAC,7,15,Maize,Meadow,2012,0.300717267,0
+PASTIS,AdaTAC,7,16,Maize,Grapevine,101,0.015095648,0
+PASTIS,AdaTAC,7,17,Maize,Orchard,2,0.000298924,0
+PASTIS,AdaTAC,7,18,Maize,"Fruit, vegetables and flowers",1829,0.273365747,0
+PASTIS,AdaTAC,7,19,Maize,Background,14217,2.1248993,1
+PASTIS,AdaTAC,8,1,Sorghum,Winter wheat,64,0.259476992,0
+PASTIS,AdaTAC,8,2,Sorghum,Durum wheat,4,0.016217312,0
+PASTIS,AdaTAC,8,3,Sorghum,Winter barley,13,0.052706264,0
+PASTIS,AdaTAC,8,4,Sorghum,Spring barley,2,0.008108656,0
+PASTIS,AdaTAC,8,5,Sorghum,Winter triticale,13,0.052706264,0
+PASTIS,AdaTAC,8,6,Sorghum,Mixed cereal,370,1.500101358,0
+PASTIS,AdaTAC,8,7,Sorghum,Maize,4778,19.371579161,1
+PASTIS,AdaTAC,8,8,Sorghum,Sorghum,15129,61.337928238,1
+PASTIS,AdaTAC,8,9,Sorghum,Rapeseed,1,0.004054328,0
+PASTIS,AdaTAC,8,10,Sorghum,Sunflower,226,0.916278127,0
+PASTIS,AdaTAC,8,11,Sorghum,Soybean,143,0.579768903,0
+PASTIS,AdaTAC,8,12,Sorghum,Beet,0,0.0,0
+PASTIS,AdaTAC,8,13,Sorghum,Potato,0,0.0,0
+PASTIS,AdaTAC,8,14,Sorghum,Fodder legumes,251,1.017636327,0
+PASTIS,AdaTAC,8,15,Sorghum,Meadow,2025,8.21001419,1
+PASTIS,AdaTAC,8,16,Sorghum,Grapevine,35,0.14190148,0
+PASTIS,AdaTAC,8,17,Sorghum,Orchard,22,0.089195216,0
+PASTIS,AdaTAC,8,18,Sorghum,"Fruit, vegetables and flowers",273,1.106831543,0
+PASTIS,AdaTAC,8,19,Sorghum,Background,1316,5.335495642,1
+PASTIS,AdaTAC,9,1,Rapeseed,Winter wheat,323,0.259473181,0
+PASTIS,AdaTAC,9,2,Rapeseed,Durum wheat,0,0.0,0
+PASTIS,AdaTAC,9,3,Rapeseed,Winter barley,81,0.065069126,0
+PASTIS,AdaTAC,9,4,Rapeseed,Spring barley,3,0.002409968,0
+PASTIS,AdaTAC,9,5,Rapeseed,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,9,6,Rapeseed,Mixed cereal,89,0.071495706,0
+PASTIS,AdaTAC,9,7,Rapeseed,Maize,385,0.309279179,0
+PASTIS,AdaTAC,9,8,Rapeseed,Sorghum,11,0.008836548,0
+PASTIS,AdaTAC,9,9,Rapeseed,Rapeseed,120164,96.530449941,1
+PASTIS,AdaTAC,9,10,Rapeseed,Sunflower,19,0.015263128,0
+PASTIS,AdaTAC,9,11,Rapeseed,Soybean,63,0.05060932,0
+PASTIS,AdaTAC,9,12,Rapeseed,Beet,48,0.038559482,0
+PASTIS,AdaTAC,9,13,Rapeseed,Potato,34,0.027312966,0
+PASTIS,AdaTAC,9,14,Rapeseed,Fodder legumes,39,0.031329579,0
+PASTIS,AdaTAC,9,15,Rapeseed,Meadow,240,0.19279741,0
+PASTIS,AdaTAC,9,16,Rapeseed,Grapevine,1,0.000803323,0
+PASTIS,AdaTAC,9,17,Rapeseed,Orchard,0,0.0,0
+PASTIS,AdaTAC,9,18,Rapeseed,"Fruit, vegetables and flowers",1,0.000803323,0
+PASTIS,AdaTAC,9,19,Rapeseed,Background,2982,2.39550782,1
+PASTIS,AdaTAC,10,1,Sunflower,Winter wheat,53,0.079021917,0
+PASTIS,AdaTAC,10,2,Sunflower,Durum wheat,178,0.265394364,0
+PASTIS,AdaTAC,10,3,Sunflower,Winter barley,43,0.064112122,0
+PASTIS,AdaTAC,10,4,Sunflower,Spring barley,6,0.008945877,0
+PASTIS,AdaTAC,10,5,Sunflower,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,10,6,Sunflower,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC,10,7,Sunflower,Maize,597,0.890114805,0
+PASTIS,AdaTAC,10,8,Sunflower,Sorghum,545,0.812583868,0
+PASTIS,AdaTAC,10,9,Sunflower,Rapeseed,24,0.03578351,0
+PASTIS,AdaTAC,10,10,Sunflower,Sunflower,61022,90.982555539,1
+PASTIS,AdaTAC,10,11,Sunflower,Soybean,65,0.096913672,0
+PASTIS,AdaTAC,10,12,Sunflower,Beet,5,0.007454898,0
+PASTIS,AdaTAC,10,13,Sunflower,Potato,25,0.037274489,0
+PASTIS,AdaTAC,10,14,Sunflower,Fodder legumes,547,0.815565827,0
+PASTIS,AdaTAC,10,15,Sunflower,Meadow,500,0.745489787,0
+PASTIS,AdaTAC,10,16,Sunflower,Grapevine,213,0.317578649,0
+PASTIS,AdaTAC,10,17,Sunflower,Orchard,4,0.005963918,0
+PASTIS,AdaTAC,10,18,Sunflower,"Fruit, vegetables and flowers",892,1.32995378,0
+PASTIS,AdaTAC,10,19,Sunflower,Background,2351,3.505292977,1
+PASTIS,AdaTAC,11,1,Soybean,Winter wheat,54,0.059244306,0
+PASTIS,AdaTAC,11,2,Soybean,Durum wheat,0,0.0,0
+PASTIS,AdaTAC,11,3,Soybean,Winter barley,0,0.0,0
+PASTIS,AdaTAC,11,4,Soybean,Spring barley,0,0.0,0
+PASTIS,AdaTAC,11,5,Soybean,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,11,6,Soybean,Mixed cereal,396,0.434458244,0
+PASTIS,AdaTAC,11,7,Soybean,Maize,1700,1.865098521,0
+PASTIS,AdaTAC,11,8,Soybean,Sorghum,121,0.13275113,0
+PASTIS,AdaTAC,11,9,Soybean,Rapeseed,52,0.057050072,0
+PASTIS,AdaTAC,11,10,Soybean,Sunflower,709,0.777855795,0
+PASTIS,AdaTAC,11,11,Soybean,Soybean,84699,92.924693904,1
+PASTIS,AdaTAC,11,12,Soybean,Beet,29,0.031816387,0
+PASTIS,AdaTAC,11,13,Soybean,Potato,0,0.0,0
+PASTIS,AdaTAC,11,14,Soybean,Fodder legumes,85,0.093254926,0
+PASTIS,AdaTAC,11,15,Soybean,Meadow,1359,1.4909817,0
+PASTIS,AdaTAC,11,16,Soybean,Grapevine,22,0.024136569,0
+PASTIS,AdaTAC,11,17,Soybean,Orchard,0,0.0,0
+PASTIS,AdaTAC,11,18,Soybean,"Fruit, vegetables and flowers",59,0.06472989,0
+PASTIS,AdaTAC,11,19,Soybean,Background,1863,2.043928556,1
+PASTIS,AdaTAC,12,1,Beet,Winter wheat,145,0.278118766,0
+PASTIS,AdaTAC,12,2,Beet,Durum wheat,1,0.00191806,0
+PASTIS,AdaTAC,12,3,Beet,Winter barley,0,0.0,0
+PASTIS,AdaTAC,12,4,Beet,Spring barley,0,0.0,0
+PASTIS,AdaTAC,12,5,Beet,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,12,6,Beet,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC,12,7,Beet,Maize,347,0.665566979,0
+PASTIS,AdaTAC,12,8,Beet,Sorghum,0,0.0,0
+PASTIS,AdaTAC,12,9,Beet,Rapeseed,13,0.024934786,0
+PASTIS,AdaTAC,12,10,Beet,Sunflower,0,0.0,0
+PASTIS,AdaTAC,12,11,Beet,Soybean,24,0.046033451,0
+PASTIS,AdaTAC,12,12,Beet,Beet,50785,97.408700322,1
+PASTIS,AdaTAC,12,13,Beet,Potato,0,0.0,0
+PASTIS,AdaTAC,12,14,Beet,Fodder legumes,7,0.013426423,0
+PASTIS,AdaTAC,12,15,Beet,Meadow,0,0.0,0
+PASTIS,AdaTAC,12,16,Beet,Grapevine,0,0.0,0
+PASTIS,AdaTAC,12,17,Beet,Orchard,0,0.0,0
+PASTIS,AdaTAC,12,18,Beet,"Fruit, vegetables and flowers",45,0.086312721,0
+PASTIS,AdaTAC,12,19,Beet,Background,769,1.474988492,0
+PASTIS,AdaTAC,13,1,Potato,Winter wheat,38,0.174970071,0
+PASTIS,AdaTAC,13,2,Potato,Durum wheat,1,0.004604476,0
+PASTIS,AdaTAC,13,3,Potato,Winter barley,5,0.023022378,0
+PASTIS,AdaTAC,13,4,Potato,Spring barley,0,0.0,0
+PASTIS,AdaTAC,13,5,Potato,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,13,6,Potato,Mixed cereal,2,0.009208951,0
+PASTIS,AdaTAC,13,7,Potato,Maize,542,2.495625748,1
+PASTIS,AdaTAC,13,8,Potato,Sorghum,73,0.336126715,0
+PASTIS,AdaTAC,13,9,Potato,Rapeseed,40,0.184179022,0
+PASTIS,AdaTAC,13,10,Potato,Sunflower,258,1.187954692,0
+PASTIS,AdaTAC,13,11,Potato,Soybean,96,0.442029653,0
+PASTIS,AdaTAC,13,12,Potato,Beet,867,3.992080302,1
+PASTIS,AdaTAC,13,13,Potato,Potato,16708,76.931577493,1
+PASTIS,AdaTAC,13,14,Potato,Fodder legumes,94,0.432820702,0
+PASTIS,AdaTAC,13,15,Potato,Meadow,150,0.690671333,0
+PASTIS,AdaTAC,13,16,Potato,Grapevine,84,0.386775946,0
+PASTIS,AdaTAC,13,17,Potato,Orchard,4,0.018417902,0
+PASTIS,AdaTAC,13,18,Potato,"Fruit, vegetables and flowers",1485,6.837646192,1
+PASTIS,AdaTAC,13,19,Potato,Background,1271,5.852288424,1
+PASTIS,AdaTAC,14,1,Fodder legumes,Winter wheat,351,0.299230186,0
+PASTIS,AdaTAC,14,2,Fodder legumes,Durum wheat,1483,1.264268847,0
+PASTIS,AdaTAC,14,3,Fodder legumes,Winter barley,55,0.046887921,0
+PASTIS,AdaTAC,14,4,Fodder legumes,Spring barley,573,0.488486884,0
+PASTIS,AdaTAC,14,5,Fodder legumes,Winter triticale,43,0.036657829,0
+PASTIS,AdaTAC,14,6,Fodder legumes,Mixed cereal,2524,2.151729312,1
+PASTIS,AdaTAC,14,7,Fodder legumes,Maize,429,0.365725782,0
+PASTIS,AdaTAC,14,8,Fodder legumes,Sorghum,2073,1.767248361,0
+PASTIS,AdaTAC,14,9,Fodder legumes,Rapeseed,76,0.064790581,0
+PASTIS,AdaTAC,14,10,Fodder legumes,Sunflower,275,0.234439604,0
+PASTIS,AdaTAC,14,11,Fodder legumes,Soybean,0,0.0,0
+PASTIS,AdaTAC,14,12,Fodder legumes,Beet,31,0.026427737,0
+PASTIS,AdaTAC,14,13,Fodder legumes,Potato,7,0.005967554,0
+PASTIS,AdaTAC,14,14,Fodder legumes,Fodder legumes,73558,62.708757811,1
+PASTIS,AdaTAC,14,15,Fodder legumes,Meadow,21490,18.320389425,1
+PASTIS,AdaTAC,14,16,Fodder legumes,Grapevine,172,0.146631316,0
+PASTIS,AdaTAC,14,17,Fodder legumes,Orchard,192,0.163681469,0
+PASTIS,AdaTAC,14,18,Fodder legumes,"Fruit, vegetables and flowers",243,0.207159359,0
+PASTIS,AdaTAC,14,19,Fodder legumes,Background,13726,11.701520021,1
+PASTIS,AdaTAC,15,1,Meadow,Winter wheat,1514,0.117388183,0
+PASTIS,AdaTAC,15,2,Meadow,Durum wheat,1129,0.087537159,0
+PASTIS,AdaTAC,15,3,Meadow,Winter barley,1104,0.085598781,0
+PASTIS,AdaTAC,15,4,Meadow,Spring barley,1018,0.07893076,0
+PASTIS,AdaTAC,15,5,Meadow,Winter triticale,495,0.038379888,0
+PASTIS,AdaTAC,15,6,Meadow,Mixed cereal,1723,0.133593024,0
+PASTIS,AdaTAC,15,7,Meadow,Maize,5303,0.41116878,0
+PASTIS,AdaTAC,15,8,Meadow,Sorghum,2548,0.197559504,0
+PASTIS,AdaTAC,15,9,Meadow,Rapeseed,364,0.028222786,0
+PASTIS,AdaTAC,15,10,Meadow,Sunflower,1159,0.089863213,0
+PASTIS,AdaTAC,15,11,Meadow,Soybean,719,0.055747757,0
+PASTIS,AdaTAC,15,12,Meadow,Beet,39,0.00302387,0
+PASTIS,AdaTAC,15,13,Meadow,Potato,109,0.008451329,0
+PASTIS,AdaTAC,15,14,Meadow,Fodder legumes,17726,1.374387666,0
+PASTIS,AdaTAC,15,15,Meadow,Meadow,1022482,79.278272021,1
+PASTIS,AdaTAC,15,16,Meadow,Grapevine,2006,0.155535465,0
+PASTIS,AdaTAC,15,17,Meadow,Orchard,1195,0.092654477,0
+PASTIS,AdaTAC,15,18,Meadow,"Fruit, vegetables and flowers",1849,0.14336245,0
+PASTIS,AdaTAC,15,19,Meadow,Background,227256,17.620322887,1
+PASTIS,AdaTAC,16,1,Grapevine,Winter wheat,8,0.00362086,0
+PASTIS,AdaTAC,16,2,Grapevine,Durum wheat,98,0.044355532,0
+PASTIS,AdaTAC,16,3,Grapevine,Winter barley,7,0.003168252,0
+PASTIS,AdaTAC,16,4,Grapevine,Spring barley,143,0.064722868,0
+PASTIS,AdaTAC,16,5,Grapevine,Winter triticale,0,0.0,0
+PASTIS,AdaTAC,16,6,Grapevine,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC,16,7,Grapevine,Maize,75,0.03394556,0
+PASTIS,AdaTAC,16,8,Grapevine,Sorghum,0,0.0,0
+PASTIS,AdaTAC,16,9,Grapevine,Rapeseed,3,0.001357822,0
+PASTIS,AdaTAC,16,10,Grapevine,Sunflower,182,0.08237456,0
+PASTIS,AdaTAC,16,11,Grapevine,Soybean,14,0.006336505,0
+PASTIS,AdaTAC,16,12,Grapevine,Beet,0,0.0,0
+PASTIS,AdaTAC,16,13,Grapevine,Potato,0,0.0,0
+PASTIS,AdaTAC,16,14,Grapevine,Fodder legumes,1510,0.683437282,0
+PASTIS,AdaTAC,16,15,Grapevine,Meadow,837,0.378832454,0
+PASTIS,AdaTAC,16,16,Grapevine,Grapevine,174516,78.987245521,1
+PASTIS,AdaTAC,16,17,Grapevine,Orchard,2117,0.958170017,0
+PASTIS,AdaTAC,16,18,Grapevine,"Fruit, vegetables and flowers",1209,0.547202433,0
+PASTIS,AdaTAC,16,19,Grapevine,Background,40223,18.205230332,1
+PASTIS,AdaTAC,17,1,Orchard,Winter wheat,16,0.020488654,0
+PASTIS,AdaTAC,17,2,Orchard,Durum wheat,95,0.121651386,0
+PASTIS,AdaTAC,17,3,Orchard,Winter barley,5,0.006402705,0
+PASTIS,AdaTAC,17,4,Orchard,Spring barley,8,0.010244327,0
+PASTIS,AdaTAC,17,5,Orchard,Winter triticale,1,0.001280541,0
+PASTIS,AdaTAC,17,6,Orchard,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC,17,7,Orchard,Maize,76,0.097321108,0
+PASTIS,AdaTAC,17,8,Orchard,Sorghum,153,0.195922758,0
+PASTIS,AdaTAC,17,9,Orchard,Rapeseed,2,0.002561082,0
+PASTIS,AdaTAC,17,10,Orchard,Sunflower,18,0.023049736,0
+PASTIS,AdaTAC,17,11,Orchard,Soybean,0,0.0,0
+PASTIS,AdaTAC,17,12,Orchard,Beet,14,0.017927573,0
+PASTIS,AdaTAC,17,13,Orchard,Potato,0,0.0,0
+PASTIS,AdaTAC,17,14,Orchard,Fodder legumes,1277,1.63525073,0
+PASTIS,AdaTAC,17,15,Orchard,Meadow,1685,2.157711417,1
+PASTIS,AdaTAC,17,16,Orchard,Grapevine,1373,1.758182656,1
+PASTIS,AdaTAC,17,17,Orchard,Orchard,59437,76.111509502,1
+PASTIS,AdaTAC,17,18,Orchard,"Fruit, vegetables and flowers",1268,1.623725862,0
+PASTIS,AdaTAC,17,19,Orchard,Background,12664,16.216769964,1
+PASTIS,AdaTAC,18,1,"Fruit, vegetables and flowers",Winter wheat,479,0.583491692,0
+PASTIS,AdaTAC,18,2,"Fruit, vegetables and flowers",Durum wheat,156,0.190030697,0
+PASTIS,AdaTAC,18,3,"Fruit, vegetables and flowers",Winter barley,8,0.009745164,0
+PASTIS,AdaTAC,18,4,"Fruit, vegetables and flowers",Spring barley,116,0.141304877,0
+PASTIS,AdaTAC,18,5,"Fruit, vegetables and flowers",Winter triticale,1,0.001218145,0
+PASTIS,AdaTAC,18,6,"Fruit, vegetables and flowers",Mixed cereal,247,0.300881937,0
+PASTIS,AdaTAC,18,7,"Fruit, vegetables and flowers",Maize,1151,1.402085465,0
+PASTIS,AdaTAC,18,8,"Fruit, vegetables and flowers",Sorghum,1071,1.304633825,0
+PASTIS,AdaTAC,18,9,"Fruit, vegetables and flowers",Rapeseed,15,0.018272182,0
+PASTIS,AdaTAC,18,10,"Fruit, vegetables and flowers",Sunflower,983,1.197437022,0
+PASTIS,AdaTAC,18,11,"Fruit, vegetables and flowers",Soybean,8,0.009745164,0
+PASTIS,AdaTAC,18,12,"Fruit, vegetables and flowers",Beet,498,0.606636457,0
+PASTIS,AdaTAC,18,13,"Fruit, vegetables and flowers",Potato,1792,2.182916728,1
+PASTIS,AdaTAC,18,14,"Fruit, vegetables and flowers",Fodder legumes,631,0.768649808,0
+PASTIS,AdaTAC,18,15,"Fruit, vegetables and flowers",Meadow,699,0.851483701,0
+PASTIS,AdaTAC,18,16,"Fruit, vegetables and flowers",Grapevine,346,0.421478341,0
+PASTIS,AdaTAC,18,17,"Fruit, vegetables and flowers",Orchard,878,1.069531745,0
+PASTIS,AdaTAC,18,18,"Fruit, vegetables and flowers","Fruit, vegetables and flowers",60027,73.121619646,1
+PASTIS,AdaTAC,18,19,"Fruit, vegetables and flowers",Background,12986,15.818837402,1
+PASTIS,AdaTAC,19,1,Background,Winter wheat,17246,0.613294908,0
+PASTIS,AdaTAC,19,2,Background,Durum wheat,8358,0.297223637,0
+PASTIS,AdaTAC,19,3,Background,Winter barley,6354,0.225958242,0
+PASTIS,AdaTAC,19,4,Background,Spring barley,2219,0.078911133,0
+PASTIS,AdaTAC,19,5,Background,Winter triticale,2014,0.07162101,0
+PASTIS,AdaTAC,19,6,Background,Mixed cereal,1960,0.069700685,0
+PASTIS,AdaTAC,19,7,Background,Maize,38112,1.355322714,0
+PASTIS,AdaTAC,19,8,Background,Sorghum,3217,0.114401584,0
+PASTIS,AdaTAC,19,9,Background,Rapeseed,4183,0.148754065,0
+PASTIS,AdaTAC,19,10,Background,Sunflower,5266,0.187267249,0
+PASTIS,AdaTAC,19,11,Background,Soybean,3303,0.117459879,0
+PASTIS,AdaTAC,19,12,Background,Beet,2763,0.098256629,0
+PASTIS,AdaTAC,19,13,Background,Potato,968,0.034423604,0
+PASTIS,AdaTAC,19,14,Background,Fodder legumes,18212,0.647647389,0
+PASTIS,AdaTAC,19,15,Background,Meadow,190390,6.770568103,1
+PASTIS,AdaTAC,19,16,Background,Grapevine,78932,2.806946171,1
+PASTIS,AdaTAC,19,17,Background,Orchard,25590,0.910020683,0
+PASTIS,AdaTAC,19,18,Background,"Fruit, vegetables and flowers",23583,0.838648603,0
+PASTIS,AdaTAC,19,19,Background,Background,2379354,84.613573711,1
+PASTIS,AdaTAC (post-trained),1,1,Winter wheat,Winter wheat,466730,95.512021626,1
+PASTIS,AdaTAC (post-trained),1,2,Winter wheat,Durum wheat,3563,0.729135331,0
+PASTIS,AdaTAC (post-trained),1,3,Winter wheat,Winter barley,986,0.201775873,0
+PASTIS,AdaTAC (post-trained),1,4,Winter wheat,Spring barley,1202,0.245978296,0
+PASTIS,AdaTAC (post-trained),1,5,Winter wheat,Winter triticale,2061,0.421764782,0
+PASTIS,AdaTAC (post-trained),1,6,Winter wheat,Mixed cereal,2071,0.42381119,0
+PASTIS,AdaTAC (post-trained),1,7,Winter wheat,Maize,1242,0.25416393,0
+PASTIS,AdaTAC (post-trained),1,8,Winter wheat,Sorghum,32,0.006548507,0
+PASTIS,AdaTAC (post-trained),1,9,Winter wheat,Rapeseed,351,0.071828937,0
+PASTIS,AdaTAC (post-trained),1,10,Winter wheat,Sunflower,92,0.018826958,0
+PASTIS,AdaTAC (post-trained),1,11,Winter wheat,Soybean,73,0.014938782,0
+PASTIS,AdaTAC (post-trained),1,12,Winter wheat,Beet,141,0.028854359,0
+PASTIS,AdaTAC (post-trained),1,13,Winter wheat,Potato,99,0.020259444,0
+PASTIS,AdaTAC (post-trained),1,14,Winter wheat,Fodder legumes,65,0.013301655,0
+PASTIS,AdaTAC (post-trained),1,15,Winter wheat,Meadow,1474,0.301640606,0
+PASTIS,AdaTAC (post-trained),1,16,Winter wheat,Grapevine,15,0.003069613,0
+PASTIS,AdaTAC (post-trained),1,17,Winter wheat,Orchard,33,0.006753148,0
+PASTIS,AdaTAC (post-trained),1,18,Winter wheat,"Fruit, vegetables and flowers",129,0.026398669,0
+PASTIS,AdaTAC (post-trained),1,19,Winter wheat,Background,8302,1.698928296,1
+PASTIS,AdaTAC (post-trained),2,1,Durum wheat,Winter wheat,2616,2.962224839,1
+PASTIS,AdaTAC (post-trained),2,2,Durum wheat,Durum wheat,76494,86.617900172,1
+PASTIS,AdaTAC (post-trained),2,3,Durum wheat,Winter barley,862,0.97608479,0
+PASTIS,AdaTAC (post-trained),2,4,Durum wheat,Spring barley,822,0.930790833,0
+PASTIS,AdaTAC (post-trained),2,5,Durum wheat,Winter triticale,133,0.15060241,0
+PASTIS,AdaTAC (post-trained),2,6,Durum wheat,Mixed cereal,2,0.002264698,0
+PASTIS,AdaTAC (post-trained),2,7,Durum wheat,Maize,71,0.080396775,0
+PASTIS,AdaTAC (post-trained),2,8,Durum wheat,Sorghum,146,0.165322946,0
+PASTIS,AdaTAC (post-trained),2,9,Durum wheat,Rapeseed,0,0.0,0
+PASTIS,AdaTAC (post-trained),2,10,Durum wheat,Sunflower,77,0.087190869,0
+PASTIS,AdaTAC (post-trained),2,11,Durum wheat,Soybean,0,0.0,0
+PASTIS,AdaTAC (post-trained),2,12,Durum wheat,Beet,3,0.003397047,0
+PASTIS,AdaTAC (post-trained),2,13,Durum wheat,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),2,14,Durum wheat,Fodder legumes,298,0.337439986,0
+PASTIS,AdaTAC (post-trained),2,15,Durum wheat,Meadow,250,0.283087236,0
+PASTIS,AdaTAC (post-trained),2,16,Durum wheat,Grapevine,109,0.123426035,0
+PASTIS,AdaTAC (post-trained),2,17,Durum wheat,Orchard,14,0.015852885,0
+PASTIS,AdaTAC (post-trained),2,18,Durum wheat,"Fruit, vegetables and flowers",44,0.049823354,0
+PASTIS,AdaTAC (post-trained),2,19,Durum wheat,Background,6371,7.214195126,1
+PASTIS,AdaTAC (post-trained),3,1,Winter barley,Winter wheat,1353,0.936922214,0
+PASTIS,AdaTAC (post-trained),3,2,Winter barley,Durum wheat,1291,0.893988602,0
+PASTIS,AdaTAC (post-trained),3,3,Winter barley,Winter barley,134239,92.957502649,1
+PASTIS,AdaTAC (post-trained),3,4,Winter barley,Spring barley,866,0.599685615,0
+PASTIS,AdaTAC (post-trained),3,5,Winter barley,Winter triticale,148,0.102486687,0
+PASTIS,AdaTAC (post-trained),3,6,Winter barley,Mixed cereal,1389,0.961851408,0
+PASTIS,AdaTAC (post-trained),3,7,Winter barley,Maize,235,0.16273224,0
+PASTIS,AdaTAC (post-trained),3,8,Winter barley,Sorghum,2,0.001384955,0
+PASTIS,AdaTAC (post-trained),3,9,Winter barley,Rapeseed,220,0.152345075,0
+PASTIS,AdaTAC (post-trained),3,10,Winter barley,Sunflower,13,0.009002209,0
+PASTIS,AdaTAC (post-trained),3,11,Winter barley,Soybean,13,0.009002209,0
+PASTIS,AdaTAC (post-trained),3,12,Winter barley,Beet,18,0.012464597,0
+PASTIS,AdaTAC (post-trained),3,13,Winter barley,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),3,14,Winter barley,Fodder legumes,33,0.022851761,0
+PASTIS,AdaTAC (post-trained),3,15,Winter barley,Meadow,368,0.254831763,0
+PASTIS,AdaTAC (post-trained),3,16,Winter barley,Grapevine,110,0.076172538,0
+PASTIS,AdaTAC (post-trained),3,17,Winter barley,Orchard,1,0.000692478,0
+PASTIS,AdaTAC (post-trained),3,18,Winter barley,"Fruit, vegetables and flowers",12,0.008309731,0
+PASTIS,AdaTAC (post-trained),3,19,Winter barley,Background,4098,2.837773269,1
+PASTIS,AdaTAC (post-trained),4,1,Spring barley,Winter wheat,300,0.706830337,0
+PASTIS,AdaTAC (post-trained),4,2,Spring barley,Durum wheat,5017,11.820559338,1
+PASTIS,AdaTAC (post-trained),4,3,Spring barley,Winter barley,2909,6.853898169,1
+PASTIS,AdaTAC (post-trained),4,4,Spring barley,Spring barley,30350,71.507669109,1
+PASTIS,AdaTAC (post-trained),4,5,Spring barley,Winter triticale,34,0.080107438,0
+PASTIS,AdaTAC (post-trained),4,6,Spring barley,Mixed cereal,756,1.78121245,1
+PASTIS,AdaTAC (post-trained),4,7,Spring barley,Maize,18,0.04240982,0
+PASTIS,AdaTAC (post-trained),4,8,Spring barley,Sorghum,0,0.0,0
+PASTIS,AdaTAC (post-trained),4,9,Spring barley,Rapeseed,142,0.33456636,0
+PASTIS,AdaTAC (post-trained),4,10,Spring barley,Sunflower,23,0.054190326,0
+PASTIS,AdaTAC (post-trained),4,11,Spring barley,Soybean,0,0.0,0
+PASTIS,AdaTAC (post-trained),4,12,Spring barley,Beet,0,0.0,0
+PASTIS,AdaTAC (post-trained),4,13,Spring barley,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),4,14,Spring barley,Fodder legumes,58,0.136653865,0
+PASTIS,AdaTAC (post-trained),4,15,Spring barley,Meadow,248,0.584313079,0
+PASTIS,AdaTAC (post-trained),4,16,Spring barley,Grapevine,189,0.445303112,0
+PASTIS,AdaTAC (post-trained),4,17,Spring barley,Orchard,5,0.011780506,0
+PASTIS,AdaTAC (post-trained),4,18,Spring barley,"Fruit, vegetables and flowers",132,0.311005348,0
+PASTIS,AdaTAC (post-trained),4,19,Spring barley,Background,2262,5.329500742,1
+PASTIS,AdaTAC (post-trained),5,1,Winter triticale,Winter wheat,6882,14.675025589,1
+PASTIS,AdaTAC (post-trained),5,2,Winter triticale,Durum wheat,227,0.484049812,0
+PASTIS,AdaTAC (post-trained),5,3,Winter triticale,Winter barley,474,1.010747185,0
+PASTIS,AdaTAC (post-trained),5,4,Winter triticale,Spring barley,0,0.0,0
+PASTIS,AdaTAC (post-trained),5,5,Winter triticale,Winter triticale,35214,75.089559877,1
+PASTIS,AdaTAC (post-trained),5,6,Winter triticale,Mixed cereal,1895,4.040856363,1
+PASTIS,AdaTAC (post-trained),5,7,Winter triticale,Maize,139,0.296400546,0
+PASTIS,AdaTAC (post-trained),5,8,Winter triticale,Sorghum,1,0.002132378,0
+PASTIS,AdaTAC (post-trained),5,9,Winter triticale,Rapeseed,57,0.121545548,0
+PASTIS,AdaTAC (post-trained),5,10,Winter triticale,Sunflower,28,0.059706585,0
+PASTIS,AdaTAC (post-trained),5,11,Winter triticale,Soybean,3,0.006397134,0
+PASTIS,AdaTAC (post-trained),5,12,Winter triticale,Beet,0,0.0,0
+PASTIS,AdaTAC (post-trained),5,13,Winter triticale,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),5,14,Winter triticale,Fodder legumes,1,0.002132378,0
+PASTIS,AdaTAC (post-trained),5,15,Winter triticale,Meadow,464,0.989423405,0
+PASTIS,AdaTAC (post-trained),5,16,Winter triticale,Grapevine,0,0.0,0
+PASTIS,AdaTAC (post-trained),5,17,Winter triticale,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),5,18,Winter triticale,"Fruit, vegetables and flowers",1,0.002132378,0
+PASTIS,AdaTAC (post-trained),5,19,Winter triticale,Background,1510,3.219890822,1
+PASTIS,AdaTAC (post-trained),6,1,Mixed cereal,Winter wheat,3340,8.384375941,1
+PASTIS,AdaTAC (post-trained),6,2,Mixed cereal,Durum wheat,0,0.0,0
+PASTIS,AdaTAC (post-trained),6,3,Mixed cereal,Winter barley,1238,3.107741741,1
+PASTIS,AdaTAC (post-trained),6,4,Mixed cereal,Spring barley,2810,7.053921076,1
+PASTIS,AdaTAC (post-trained),6,5,Mixed cereal,Winter triticale,5335,13.392408876,1
+PASTIS,AdaTAC (post-trained),6,6,Mixed cereal,Mixed cereal,20719,52.010744051,1
+PASTIS,AdaTAC (post-trained),6,7,Mixed cereal,Maize,432,1.08444623,0
+PASTIS,AdaTAC (post-trained),6,8,Mixed cereal,Sorghum,152,0.381564414,0
+PASTIS,AdaTAC (post-trained),6,9,Mixed cereal,Rapeseed,85,0.213374837,0
+PASTIS,AdaTAC (post-trained),6,10,Mixed cereal,Sunflower,16,0.040164675,0
+PASTIS,AdaTAC (post-trained),6,11,Mixed cereal,Soybean,2,0.005020584,0
+PASTIS,AdaTAC (post-trained),6,12,Mixed cereal,Beet,67,0.168189577,0
+PASTIS,AdaTAC (post-trained),6,13,Mixed cereal,Potato,5,0.012551461,0
+PASTIS,AdaTAC (post-trained),6,14,Mixed cereal,Fodder legumes,22,0.055226428,0
+PASTIS,AdaTAC (post-trained),6,15,Mixed cereal,Meadow,2992,7.510794256,1
+PASTIS,AdaTAC (post-trained),6,16,Mixed cereal,Grapevine,98,0.246008635,0
+PASTIS,AdaTAC (post-trained),6,17,Mixed cereal,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),6,18,Mixed cereal,"Fruit, vegetables and flowers",123,0.30876594,0
+PASTIS,AdaTAC (post-trained),6,19,Mixed cereal,Background,2400,6.024701275,1
+PASTIS,AdaTAC (post-trained),7,1,Maize,Winter wheat,1950,0.291450632,0
+PASTIS,AdaTAC (post-trained),7,2,Maize,Durum wheat,175,0.026155826,0
+PASTIS,AdaTAC (post-trained),7,3,Maize,Winter barley,507,0.075777164,0
+PASTIS,AdaTAC (post-trained),7,4,Maize,Spring barley,102,0.01524511,0
+PASTIS,AdaTAC (post-trained),7,5,Maize,Winter triticale,55,0.008220402,0
+PASTIS,AdaTAC (post-trained),7,6,Maize,Mixed cereal,573,0.085641647,0
+PASTIS,AdaTAC (post-trained),7,7,Maize,Maize,642721,96.062277769,1
+PASTIS,AdaTAC (post-trained),7,8,Maize,Sorghum,1402,0.209545531,0
+PASTIS,AdaTAC (post-trained),7,9,Maize,Rapeseed,218,0.032582686,0
+PASTIS,AdaTAC (post-trained),7,10,Maize,Sunflower,349,0.05216219,0
+PASTIS,AdaTAC (post-trained),7,11,Maize,Soybean,596,0.08907927,0
+PASTIS,AdaTAC (post-trained),7,12,Maize,Beet,261,0.039009546,0
+PASTIS,AdaTAC (post-trained),7,13,Maize,Potato,105,0.015693496,0
+PASTIS,AdaTAC (post-trained),7,14,Maize,Fodder legumes,361,0.053955732,0
+PASTIS,AdaTAC (post-trained),7,15,Maize,Meadow,2917,0.435980253,0
+PASTIS,AdaTAC (post-trained),7,16,Maize,Grapevine,3,0.000448386,0
+PASTIS,AdaTAC (post-trained),7,17,Maize,Orchard,4,0.000597847,0
+PASTIS,AdaTAC (post-trained),7,18,Maize,"Fruit, vegetables and flowers",1522,0.227480955,0
+PASTIS,AdaTAC (post-trained),7,19,Maize,Background,15246,2.278695557,1
+PASTIS,AdaTAC (post-trained),8,1,Sorghum,Winter wheat,9,0.036488952,0
+PASTIS,AdaTAC (post-trained),8,2,Sorghum,Durum wheat,1,0.004054328,0
+PASTIS,AdaTAC (post-trained),8,3,Sorghum,Winter barley,8,0.032434624,0
+PASTIS,AdaTAC (post-trained),8,4,Sorghum,Spring barley,1,0.004054328,0
+PASTIS,AdaTAC (post-trained),8,5,Sorghum,Winter triticale,10,0.04054328,0
+PASTIS,AdaTAC (post-trained),8,6,Sorghum,Mixed cereal,183,0.741942023,0
+PASTIS,AdaTAC (post-trained),8,7,Sorghum,Maize,3643,14.769916886,1
+PASTIS,AdaTAC (post-trained),8,8,Sorghum,Sorghum,16433,66.624771944,1
+PASTIS,AdaTAC (post-trained),8,9,Sorghum,Rapeseed,4,0.016217312,0
+PASTIS,AdaTAC (post-trained),8,10,Sorghum,Sunflower,131,0.531116967,0
+PASTIS,AdaTAC (post-trained),8,11,Sorghum,Soybean,7,0.028380296,0
+PASTIS,AdaTAC (post-trained),8,12,Sorghum,Beet,0,0.0,0
+PASTIS,AdaTAC (post-trained),8,13,Sorghum,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),8,14,Sorghum,Fodder legumes,198,0.802756943,0
+PASTIS,AdaTAC (post-trained),8,15,Sorghum,Meadow,2180,8.838435029,1
+PASTIS,AdaTAC (post-trained),8,16,Sorghum,Grapevine,14,0.056760592,0
+PASTIS,AdaTAC (post-trained),8,17,Sorghum,Orchard,23,0.093249544,0
+PASTIS,AdaTAC (post-trained),8,18,Sorghum,"Fruit, vegetables and flowers",181,0.733833367,0
+PASTIS,AdaTAC (post-trained),8,19,Sorghum,Background,1639,6.645043584,1
+PASTIS,AdaTAC (post-trained),9,1,Rapeseed,Winter wheat,256,0.205650571,0
+PASTIS,AdaTAC (post-trained),9,2,Rapeseed,Durum wheat,0,0.0,0
+PASTIS,AdaTAC (post-trained),9,3,Rapeseed,Winter barley,101,0.081135577,0
+PASTIS,AdaTAC (post-trained),9,4,Rapeseed,Spring barley,4,0.00321329,0
+PASTIS,AdaTAC (post-trained),9,5,Rapeseed,Winter triticale,8,0.00642658,0
+PASTIS,AdaTAC (post-trained),9,6,Rapeseed,Mixed cereal,6,0.004819935,0
+PASTIS,AdaTAC (post-trained),9,7,Rapeseed,Maize,345,0.277146277,0
+PASTIS,AdaTAC (post-trained),9,8,Rapeseed,Sorghum,7,0.005623258,0
+PASTIS,AdaTAC (post-trained),9,9,Rapeseed,Rapeseed,120095,96.475020686,1
+PASTIS,AdaTAC (post-trained),9,10,Rapeseed,Sunflower,17,0.013656483,0
+PASTIS,AdaTAC (post-trained),9,11,Rapeseed,Soybean,46,0.036952837,0
+PASTIS,AdaTAC (post-trained),9,12,Rapeseed,Beet,39,0.031329579,0
+PASTIS,AdaTAC (post-trained),9,13,Rapeseed,Potato,40,0.032132902,0
+PASTIS,AdaTAC (post-trained),9,14,Rapeseed,Fodder legumes,121,0.097202028,0
+PASTIS,AdaTAC (post-trained),9,15,Rapeseed,Meadow,197,0.158254541,0
+PASTIS,AdaTAC (post-trained),9,16,Rapeseed,Grapevine,0,0.0,0
+PASTIS,AdaTAC (post-trained),9,17,Rapeseed,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),9,18,Rapeseed,"Fruit, vegetables and flowers",0,0.0,0
+PASTIS,AdaTAC (post-trained),9,19,Rapeseed,Background,3201,2.571435457,1
+PASTIS,AdaTAC (post-trained),10,1,Sunflower,Winter wheat,34,0.050693306,0
+PASTIS,AdaTAC (post-trained),10,2,Sunflower,Durum wheat,160,0.238556732,0
+PASTIS,AdaTAC (post-trained),10,3,Sunflower,Winter barley,40,0.059639183,0
+PASTIS,AdaTAC (post-trained),10,4,Sunflower,Spring barley,7,0.010436857,0
+PASTIS,AdaTAC (post-trained),10,5,Sunflower,Winter triticale,0,0.0,0
+PASTIS,AdaTAC (post-trained),10,6,Sunflower,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC (post-trained),10,7,Sunflower,Maize,305,0.45474877,0
+PASTIS,AdaTAC (post-trained),10,8,Sunflower,Sorghum,357,0.532279708,0
+PASTIS,AdaTAC (post-trained),10,9,Sunflower,Rapeseed,14,0.020873714,0
+PASTIS,AdaTAC (post-trained),10,10,Sunflower,Sunflower,62276,92.852243924,1
+PASTIS,AdaTAC (post-trained),10,11,Sunflower,Soybean,0,0.0,0
+PASTIS,AdaTAC (post-trained),10,12,Sunflower,Beet,6,0.008945877,0
+PASTIS,AdaTAC (post-trained),10,13,Sunflower,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),10,14,Sunflower,Fodder legumes,66,0.098404652,0
+PASTIS,AdaTAC (post-trained),10,15,Sunflower,Meadow,523,0.779782317,0
+PASTIS,AdaTAC (post-trained),10,16,Sunflower,Grapevine,239,0.356344118,0
+PASTIS,AdaTAC (post-trained),10,17,Sunflower,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),10,18,Sunflower,"Fruit, vegetables and flowers",396,0.590427911,0
+PASTIS,AdaTAC (post-trained),10,19,Sunflower,Background,2647,3.946622931,1
+PASTIS,AdaTAC (post-trained),11,1,Soybean,Winter wheat,85,0.093254926,0
+PASTIS,AdaTAC (post-trained),11,2,Soybean,Durum wheat,0,0.0,0
+PASTIS,AdaTAC (post-trained),11,3,Soybean,Winter barley,5,0.005485584,0
+PASTIS,AdaTAC (post-trained),11,4,Soybean,Spring barley,0,0.0,0
+PASTIS,AdaTAC (post-trained),11,5,Soybean,Winter triticale,1,0.001097117,0
+PASTIS,AdaTAC (post-trained),11,6,Soybean,Mixed cereal,346,0.379602405,0
+PASTIS,AdaTAC (post-trained),11,7,Soybean,Maize,1698,1.862904288,0
+PASTIS,AdaTAC (post-trained),11,8,Soybean,Sorghum,36,0.039496204,0
+PASTIS,AdaTAC (post-trained),11,9,Soybean,Rapeseed,14,0.015359635,0
+PASTIS,AdaTAC (post-trained),11,10,Soybean,Sunflower,17,0.018650985,0
+PASTIS,AdaTAC (post-trained),11,11,Soybean,Soybean,84745,92.975161276,1
+PASTIS,AdaTAC (post-trained),11,12,Soybean,Beet,17,0.018650985,0
+PASTIS,AdaTAC (post-trained),11,13,Soybean,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),11,14,Soybean,Fodder legumes,274,0.300609997,0
+PASTIS,AdaTAC (post-trained),11,15,Soybean,Meadow,1256,1.377978672,0
+PASTIS,AdaTAC (post-trained),11,16,Soybean,Grapevine,0,0.0,0
+PASTIS,AdaTAC (post-trained),11,17,Soybean,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),11,18,Soybean,"Fruit, vegetables and flowers",651,0.714223022,0
+PASTIS,AdaTAC (post-trained),11,19,Soybean,Background,2003,2.197524905,1
+PASTIS,AdaTAC (post-trained),12,1,Beet,Winter wheat,149,0.285791008,0
+PASTIS,AdaTAC (post-trained),12,2,Beet,Durum wheat,1,0.00191806,0
+PASTIS,AdaTAC (post-trained),12,3,Beet,Winter barley,1,0.00191806,0
+PASTIS,AdaTAC (post-trained),12,4,Beet,Spring barley,7,0.013426423,0
+PASTIS,AdaTAC (post-trained),12,5,Beet,Winter triticale,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,6,Beet,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,7,Beet,Maize,276,0.529384686,0
+PASTIS,AdaTAC (post-trained),12,8,Beet,Sorghum,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,9,Beet,Rapeseed,14,0.026852846,0
+PASTIS,AdaTAC (post-trained),12,10,Beet,Sunflower,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,11,Beet,Soybean,4,0.007672242,0
+PASTIS,AdaTAC (post-trained),12,12,Beet,Beet,50797,97.431717048,1
+PASTIS,AdaTAC (post-trained),12,13,Beet,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,14,Beet,Fodder legumes,3,0.005754181,0
+PASTIS,AdaTAC (post-trained),12,15,Beet,Meadow,5,0.009590302,0
+PASTIS,AdaTAC (post-trained),12,16,Beet,Grapevine,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,17,Beet,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),12,18,Beet,"Fruit, vegetables and flowers",51,0.097821083,0
+PASTIS,AdaTAC (post-trained),12,19,Beet,Background,828,1.588154059,0
+PASTIS,AdaTAC (post-trained),13,1,Potato,Winter wheat,36,0.16576112,0
+PASTIS,AdaTAC (post-trained),13,2,Potato,Durum wheat,1,0.004604476,0
+PASTIS,AdaTAC (post-trained),13,3,Potato,Winter barley,8,0.036835804,0
+PASTIS,AdaTAC (post-trained),13,4,Potato,Spring barley,0,0.0,0
+PASTIS,AdaTAC (post-trained),13,5,Potato,Winter triticale,0,0.0,0
+PASTIS,AdaTAC (post-trained),13,6,Potato,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC (post-trained),13,7,Potato,Maize,172,0.791969795,1
+PASTIS,AdaTAC (post-trained),13,8,Potato,Sorghum,0,0.0,0
+PASTIS,AdaTAC (post-trained),13,9,Potato,Rapeseed,29,0.133529791,0
+PASTIS,AdaTAC (post-trained),13,10,Potato,Sunflower,416,1.915461829,0
+PASTIS,AdaTAC (post-trained),13,11,Potato,Soybean,7,0.032231329,0
+PASTIS,AdaTAC (post-trained),13,12,Potato,Beet,182,0.83801455,1
+PASTIS,AdaTAC (post-trained),13,13,Potato,Potato,18164,83.635693894,1
+PASTIS,AdaTAC (post-trained),13,14,Potato,Fodder legumes,36,0.16576112,0
+PASTIS,AdaTAC (post-trained),13,15,Potato,Meadow,249,1.146514412,0
+PASTIS,AdaTAC (post-trained),13,16,Potato,Grapevine,75,0.345335666,0
+PASTIS,AdaTAC (post-trained),13,17,Potato,Orchard,0,0.0,0
+PASTIS,AdaTAC (post-trained),13,18,Potato,"Fruit, vegetables and flowers",1123,5.170826043,1
+PASTIS,AdaTAC (post-trained),13,19,Potato,Background,1220,5.617460171,1
+PASTIS,AdaTAC (post-trained),14,1,Fodder legumes,Winter wheat,188,0.160271438,0
+PASTIS,AdaTAC (post-trained),14,2,Fodder legumes,Durum wheat,648,0.552424958,0
+PASTIS,AdaTAC (post-trained),14,3,Fodder legumes,Winter barley,30,0.02557523,0
+PASTIS,AdaTAC (post-trained),14,4,Fodder legumes,Spring barley,816,0.695646243,0
+PASTIS,AdaTAC (post-trained),14,5,Fodder legumes,Winter triticale,46,0.039215352,0
+PASTIS,AdaTAC (post-trained),14,6,Fodder legumes,Mixed cereal,1654,1.410047655,1
+PASTIS,AdaTAC (post-trained),14,7,Fodder legumes,Maize,146,0.124466117,0
+PASTIS,AdaTAC (post-trained),14,8,Fodder legumes,Sorghum,624,0.531964774,0
+PASTIS,AdaTAC (post-trained),14,9,Fodder legumes,Rapeseed,44,0.037510337,0
+PASTIS,AdaTAC (post-trained),14,10,Fodder legumes,Sunflower,142,0.121056086,0
+PASTIS,AdaTAC (post-trained),14,11,Fodder legumes,Soybean,1,0.000852508,0
+PASTIS,AdaTAC (post-trained),14,12,Fodder legumes,Beet,4,0.003410031,0
+PASTIS,AdaTAC (post-trained),14,13,Fodder legumes,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),14,14,Fodder legumes,Fodder legumes,79485,67.76157066,1
+PASTIS,AdaTAC (post-trained),14,15,Fodder legumes,Meadow,21744,18.536926369,1
+PASTIS,AdaTAC (post-trained),14,16,Fodder legumes,Grapevine,139,0.118498564,0
+PASTIS,AdaTAC (post-trained),14,17,Fodder legumes,Orchard,54,0.046035413,0
+PASTIS,AdaTAC (post-trained),14,18,Fodder legumes,"Fruit, vegetables and flowers",296,0.252342265,0
+PASTIS,AdaTAC (post-trained),14,19,Fodder legumes,Background,11240,9.582186,1
+PASTIS,AdaTAC (post-trained),15,1,Meadow,Winter wheat,1466,0.113666497,0
+PASTIS,AdaTAC (post-trained),15,2,Meadow,Durum wheat,300,0.023260538,0
+PASTIS,AdaTAC (post-trained),15,3,Meadow,Winter barley,733,0.056833248,0
+PASTIS,AdaTAC (post-trained),15,4,Meadow,Spring barley,884,0.068541053,0
+PASTIS,AdaTAC (post-trained),15,5,Meadow,Winter triticale,460,0.035666159,0
+PASTIS,AdaTAC (post-trained),15,6,Meadow,Mixed cereal,993,0.076992381,0
+PASTIS,AdaTAC (post-trained),15,7,Meadow,Maize,4077,0.316110714,0
+PASTIS,AdaTAC (post-trained),15,8,Meadow,Sorghum,1201,0.093119688,0
+PASTIS,AdaTAC (post-trained),15,9,Meadow,Rapeseed,317,0.024578635,0
+PASTIS,AdaTAC (post-trained),15,10,Meadow,Sunflower,1128,0.087459624,0
+PASTIS,AdaTAC (post-trained),15,11,Meadow,Soybean,254,0.019693922,0
+PASTIS,AdaTAC (post-trained),15,12,Meadow,Beet,15,0.001163027,0
+PASTIS,AdaTAC (post-trained),15,13,Meadow,Potato,306,0.023725749,0
+PASTIS,AdaTAC (post-trained),15,14,Meadow,Fodder legumes,16812,1.30352056,0
+PASTIS,AdaTAC (post-trained),15,15,Meadow,Meadow,1056946,81.950442648,1
+PASTIS,AdaTAC (post-trained),15,16,Meadow,Grapevine,2079,0.16119553,0
+PASTIS,AdaTAC (post-trained),15,17,Meadow,Orchard,1464,0.113511426,0
+PASTIS,AdaTAC (post-trained),15,18,Meadow,"Fruit, vegetables and flowers",1371,0.10630066,0
+PASTIS,AdaTAC (post-trained),15,19,Meadow,Background,198932,15.424217942,1
+PASTIS,AdaTAC (post-trained),16,1,Grapevine,Winter wheat,6,0.002715645,0
+PASTIS,AdaTAC (post-trained),16,2,Grapevine,Durum wheat,96,0.043450317,0
+PASTIS,AdaTAC (post-trained),16,3,Grapevine,Winter barley,2,0.000905215,0
+PASTIS,AdaTAC (post-trained),16,4,Grapevine,Spring barley,149,0.067438513,0
+PASTIS,AdaTAC (post-trained),16,5,Grapevine,Winter triticale,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,6,Grapevine,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,7,Grapevine,Maize,14,0.006336505,0
+PASTIS,AdaTAC (post-trained),16,8,Grapevine,Sorghum,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,9,Grapevine,Rapeseed,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,10,Grapevine,Sunflower,71,0.03213513,0
+PASTIS,AdaTAC (post-trained),16,11,Grapevine,Soybean,7,0.003168252,0
+PASTIS,AdaTAC (post-trained),16,12,Grapevine,Beet,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,13,Grapevine,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),16,14,Grapevine,Fodder legumes,1166,0.527740312,0
+PASTIS,AdaTAC (post-trained),16,15,Grapevine,Meadow,1108,0.501489079,0
+PASTIS,AdaTAC (post-trained),16,16,Grapevine,Grapevine,182101,82.420273194,1
+PASTIS,AdaTAC (post-trained),16,17,Grapevine,Orchard,811,0.36706466,0
+PASTIS,AdaTAC (post-trained),16,18,Grapevine,"Fruit, vegetables and flowers",328,0.148455251,0
+PASTIS,AdaTAC (post-trained),16,19,Grapevine,Background,35083,15.878827928,1
+PASTIS,AdaTAC (post-trained),17,1,Orchard,Winter wheat,17,0.021769195,0
+PASTIS,AdaTAC (post-trained),17,2,Orchard,Durum wheat,64,0.081954618,0
+PASTIS,AdaTAC (post-trained),17,3,Orchard,Winter barley,2,0.002561082,0
+PASTIS,AdaTAC (post-trained),17,4,Orchard,Spring barley,8,0.010244327,0
+PASTIS,AdaTAC (post-trained),17,5,Orchard,Winter triticale,2,0.002561082,0
+PASTIS,AdaTAC (post-trained),17,6,Orchard,Mixed cereal,0,0.0,0
+PASTIS,AdaTAC (post-trained),17,7,Orchard,Maize,60,0.076832454,0
+PASTIS,AdaTAC (post-trained),17,8,Orchard,Sorghum,15,0.019208114,0
+PASTIS,AdaTAC (post-trained),17,9,Orchard,Rapeseed,2,0.002561082,0
+PASTIS,AdaTAC (post-trained),17,10,Orchard,Sunflower,6,0.007683245,0
+PASTIS,AdaTAC (post-trained),17,11,Orchard,Soybean,0,0.0,0
+PASTIS,AdaTAC (post-trained),17,12,Orchard,Beet,0,0.0,0
+PASTIS,AdaTAC (post-trained),17,13,Orchard,Potato,0,0.0,0
+PASTIS,AdaTAC (post-trained),17,14,Orchard,Fodder legumes,841,1.076934897,0
+PASTIS,AdaTAC (post-trained),17,15,Orchard,Meadow,1949,2.495774215,1
+PASTIS,AdaTAC (post-trained),17,16,Orchard,Grapevine,2090,2.676330482,1
+PASTIS,AdaTAC (post-trained),17,17,Orchard,Orchard,59851,76.641653434,1
+PASTIS,AdaTAC (post-trained),17,18,Orchard,"Fruit, vegetables and flowers",843,1.079495979,0
+PASTIS,AdaTAC (post-trained),17,19,Orchard,Background,12342,15.804435794,1
+PASTIS,AdaTAC (post-trained),18,1,"Fruit, vegetables and flowers",Winter wheat,467,0.568873946,0
+PASTIS,AdaTAC (post-trained),18,2,"Fruit, vegetables and flowers",Durum wheat,92,0.112069386,0
+PASTIS,AdaTAC (post-trained),18,3,"Fruit, vegetables and flowers",Winter barley,7,0.008527018,0
+PASTIS,AdaTAC (post-trained),18,4,"Fruit, vegetables and flowers",Spring barley,34,0.041416947,0
+PASTIS,AdaTAC (post-trained),18,5,"Fruit, vegetables and flowers",Winter triticale,0,0.0,0
+PASTIS,AdaTAC (post-trained),18,6,"Fruit, vegetables and flowers",Mixed cereal,81,0.098669785,0
+PASTIS,AdaTAC (post-trained),18,7,"Fruit, vegetables and flowers",Maize,496,0.604200166,0
+PASTIS,AdaTAC (post-trained),18,8,"Fruit, vegetables and flowers",Sorghum,150,0.182721824,0
+PASTIS,AdaTAC (post-trained),18,9,"Fruit, vegetables and flowers",Rapeseed,5,0.006090727,0
+PASTIS,AdaTAC (post-trained),18,10,"Fruit, vegetables and flowers",Sunflower,1319,1.606733908,0
+PASTIS,AdaTAC (post-trained),18,11,"Fruit, vegetables and flowers",Soybean,8,0.009745164,0
+PASTIS,AdaTAC (post-trained),18,12,"Fruit, vegetables and flowers",Beet,1,0.001218145,0
+PASTIS,AdaTAC (post-trained),18,13,"Fruit, vegetables and flowers",Potato,2123,2.586122887,1
+PASTIS,AdaTAC (post-trained),18,14,"Fruit, vegetables and flowers",Fodder legumes,294,0.358134776,0
+PASTIS,AdaTAC (post-trained),18,15,"Fruit, vegetables and flowers",Meadow,991,1.207182186,0
+PASTIS,AdaTAC (post-trained),18,16,"Fruit, vegetables and flowers",Grapevine,389,0.473858598,0
+PASTIS,AdaTAC (post-trained),18,17,"Fruit, vegetables and flowers",Orchard,948,1.15480193,0
+PASTIS,AdaTAC (post-trained),18,18,"Fruit, vegetables and flowers","Fruit, vegetables and flowers",59480,72.45529406,1
+PASTIS,AdaTAC (post-trained),18,19,"Fruit, vegetables and flowers",Background,15207,18.524338547,1
+PASTIS,AdaTAC (post-trained),19,1,Background,Winter wheat,19259,0.684880357,0
+PASTIS,AdaTAC (post-trained),19,2,Background,Durum wheat,5489,0.195197481,0
+PASTIS,AdaTAC (post-trained),19,3,Background,Winter barley,6382,0.226953966,0
+PASTIS,AdaTAC (post-trained),19,4,Background,Spring barley,2206,0.078448833,0
+PASTIS,AdaTAC (post-trained),19,5,Background,Winter triticale,1675,0.059565637,0
+PASTIS,AdaTAC (post-trained),19,6,Background,Mixed cereal,1611,0.057289696,0
+PASTIS,AdaTAC (post-trained),19,7,Background,Maize,33510,1.19166835,0
+PASTIS,AdaTAC (post-trained),19,8,Background,Sorghum,1330,0.047296894,0
+PASTIS,AdaTAC (post-trained),19,9,Background,Rapeseed,3246,0.11543287,0
+PASTIS,AdaTAC (post-trained),19,10,Background,Sunflower,3273,0.116393032,0
+PASTIS,AdaTAC (post-trained),19,11,Background,Soybean,2544,0.090468645,0
+PASTIS,AdaTAC (post-trained),19,12,Background,Beet,2207,0.078484394,0
+PASTIS,AdaTAC (post-trained),19,13,Background,Potato,905,0.032183225,0
+PASTIS,AdaTAC (post-trained),19,14,Background,Fodder legumes,17367,0.617597858,0
+PASTIS,AdaTAC (post-trained),19,15,Background,Meadow,197885,7.037102102,1
+PASTIS,AdaTAC (post-trained),19,16,Background,Grapevine,82005,2.916226889,1
+PASTIS,AdaTAC (post-trained),19,17,Background,Orchard,22744,0.808812443,0
+PASTIS,AdaTAC (post-trained),19,18,Background,"Fruit, vegetables and flowers",17035,0.605791416,0
+PASTIS,AdaTAC (post-trained),19,19,Background,Background,2391351,85.040205916,1
+MTLCC,AdaTAC,1,1,Winter wheat,Winter wheat,742557,97.579812188,1
+MTLCC,AdaTAC,1,2,Winter wheat,Winter spelt,3270,0.429712447,0
+MTLCC,AdaTAC,1,3,Winter wheat,Winter barley,1406,0.184763211,0
+MTLCC,AdaTAC,1,4,Winter wheat,Summer barley,435,0.057163582,0
+MTLCC,AdaTAC,1,5,Winter wheat,Winter triticale,5343,0.702126485,0
+MTLCC,AdaTAC,1,6,Winter wheat,Winter rye,256,0.033641097,0
+MTLCC,AdaTAC,1,7,Winter wheat,Summer oat,345,0.045336634,0
+MTLCC,AdaTAC,1,8,Winter wheat,Maize,3555,0.46716445,0
+MTLCC,AdaTAC,1,9,Winter wheat,Rape,568,0.074641184,0
+MTLCC,AdaTAC,1,10,Winter wheat,Soybeans,48,0.006307706,0
+MTLCC,AdaTAC,1,11,Winter wheat,Beans,44,0.005782064,0
+MTLCC,AdaTAC,1,12,Winter wheat,Peas,24,0.003153853,0
+MTLCC,AdaTAC,1,13,Winter wheat,Sugar beet,126,0.016557727,0
+MTLCC,AdaTAC,1,14,Winter wheat,Potato,510,0.067019373,0
+MTLCC,AdaTAC,1,15,Winter wheat,Meadow,2358,0.30986604,0
+MTLCC,AdaTAC,1,16,Winter wheat,Hop,75,0.00985579,0
+MTLCC,AdaTAC,1,17,Winter wheat,Asparagus,54,0.007096169,0
+MTLCC,AdaTAC,2,1,Winter spelt,Winter wheat,2670,7.477106612,1
+MTLCC,AdaTAC,2,2,Winter spelt,Winter spelt,32252,90.318967207,1
+MTLCC,AdaTAC,2,3,Winter spelt,Winter barley,18,0.05040746,0
+MTLCC,AdaTAC,2,4,Winter spelt,Summer barley,41,0.114816993,0
+MTLCC,AdaTAC,2,5,Winter spelt,Winter triticale,240,0.672099471,0
+MTLCC,AdaTAC,2,6,Winter spelt,Winter rye,204,0.57128455,0
+MTLCC,AdaTAC,2,7,Winter spelt,Summer oat,12,0.033604974,0
+MTLCC,AdaTAC,2,8,Winter spelt,Maize,81,0.226833571,0
+MTLCC,AdaTAC,2,9,Winter spelt,Rape,7,0.019602901,0
+MTLCC,AdaTAC,2,10,Winter spelt,Soybeans,2,0.005600829,0
+MTLCC,AdaTAC,2,11,Winter spelt,Beans,6,0.016802487,0
+MTLCC,AdaTAC,2,12,Winter spelt,Peas,1,0.002800414,0
+MTLCC,AdaTAC,2,13,Winter spelt,Sugar beet,10,0.028004145,0
+MTLCC,AdaTAC,2,14,Winter spelt,Potato,18,0.05040746,0
+MTLCC,AdaTAC,2,15,Winter spelt,Meadow,147,0.411660926,0
+MTLCC,AdaTAC,2,16,Winter spelt,Hop,0,0.0,0
+MTLCC,AdaTAC,2,17,Winter spelt,Asparagus,0,0.0,0
+MTLCC,AdaTAC,3,1,Winter barley,Winter wheat,1671,0.689291033,0
+MTLCC,AdaTAC,3,2,Winter barley,Winter spelt,157,0.064762832,0
+MTLCC,AdaTAC,3,3,Winter barley,Winter barley,237499,97.96883959,1
+MTLCC,AdaTAC,3,4,Winter barley,Summer barley,132,0.054450279,0
+MTLCC,AdaTAC,3,5,Winter barley,Winter triticale,187,0.077137895,0
+MTLCC,AdaTAC,3,6,Winter barley,Winter rye,38,0.01567508,0
+MTLCC,AdaTAC,3,7,Winter barley,Summer oat,84,0.034650178,0
+MTLCC,AdaTAC,3,8,Winter barley,Maize,1260,0.519752664,0
+MTLCC,AdaTAC,3,9,Winter barley,Rape,239,0.098588005,0
+MTLCC,AdaTAC,3,10,Winter barley,Soybeans,35,0.014437574,0
+MTLCC,AdaTAC,3,11,Winter barley,Beans,12,0.004950025,0
+MTLCC,AdaTAC,3,12,Winter barley,Peas,18,0.007425038,0
+MTLCC,AdaTAC,3,13,Winter barley,Sugar beet,39,0.016087582,0
+MTLCC,AdaTAC,3,14,Winter barley,Potato,163,0.067237845,0
+MTLCC,AdaTAC,3,15,Winter barley,Meadow,766,0.315976619,0
+MTLCC,AdaTAC,3,16,Winter barley,Hop,83,0.034237675,0
+MTLCC,AdaTAC,3,17,Winter barley,Asparagus,40,0.016500085,0
+MTLCC,AdaTAC,4,1,Summer barley,Winter wheat,442,0.662460095,0
+MTLCC,AdaTAC,4,2,Summer barley,Winter spelt,4,0.005995114,0
+MTLCC,AdaTAC,4,3,Summer barley,Winter barley,133,0.19933754,0
+MTLCC,AdaTAC,4,4,Summer barley,Summer barley,64402,96.524332669,1
+MTLCC,AdaTAC,4,5,Summer barley,Winter triticale,11,0.016486563,0
+MTLCC,AdaTAC,4,6,Summer barley,Winter rye,14,0.020982899,0
+MTLCC,AdaTAC,4,7,Summer barley,Summer oat,447,0.669953988,0
+MTLCC,AdaTAC,4,8,Summer barley,Maize,305,0.457127441,0
+MTLCC,AdaTAC,4,9,Summer barley,Rape,23,0.034471905,0
+MTLCC,AdaTAC,4,10,Summer barley,Soybeans,9,0.013489006,0
+MTLCC,AdaTAC,4,11,Summer barley,Beans,3,0.004496335,0
+MTLCC,AdaTAC,4,12,Summer barley,Peas,78,0.116904723,0
+MTLCC,AdaTAC,4,13,Summer barley,Sugar beet,7,0.010491449,0
+MTLCC,AdaTAC,4,14,Summer barley,Potato,291,0.436144542,0
+MTLCC,AdaTAC,4,15,Summer barley,Meadow,527,0.789856267,0
+MTLCC,AdaTAC,4,16,Summer barley,Hop,6,0.008992671,0
+MTLCC,AdaTAC,4,17,Summer barley,Asparagus,19,0.028476791,0
+MTLCC,AdaTAC,5,1,Winter triticale,Winter wheat,8842,14.43638976,1
+MTLCC,AdaTAC,5,2,Winter triticale,Winter spelt,205,0.334704807,0
+MTLCC,AdaTAC,5,3,Winter triticale,Winter barley,806,1.315961338,0
+MTLCC,AdaTAC,5,4,Winter triticale,Summer barley,16,0.026123302,0
+MTLCC,AdaTAC,5,5,Winter triticale,Winter triticale,48277,78.822165622,1
+MTLCC,AdaTAC,5,6,Winter triticale,Winter rye,1872,3.056426332,1
+MTLCC,AdaTAC,5,7,Winter triticale,Summer oat,29,0.047348485,0
+MTLCC,AdaTAC,5,8,Winter triticale,Maize,457,0.746146813,0
+MTLCC,AdaTAC,5,9,Winter triticale,Rape,28,0.045715778,0
+MTLCC,AdaTAC,5,10,Winter triticale,Soybeans,3,0.004898119,0
+MTLCC,AdaTAC,5,11,Winter triticale,Beans,11,0.01795977,0
+MTLCC,AdaTAC,5,12,Winter triticale,Peas,4,0.006530825,0
+MTLCC,AdaTAC,5,13,Winter triticale,Sugar beet,2,0.003265413,0
+MTLCC,AdaTAC,5,14,Winter triticale,Potato,129,0.210619122,0
+MTLCC,AdaTAC,5,15,Winter triticale,Meadow,477,0.77880094,0
+MTLCC,AdaTAC,5,16,Winter triticale,Hop,81,0.132249216,0
+MTLCC,AdaTAC,5,17,Winter triticale,Asparagus,9,0.014694357,0
+MTLCC,AdaTAC,6,1,Winter rye,Winter wheat,2765,6.826654816,1
+MTLCC,AdaTAC,6,2,Winter rye,Winter spelt,685,1.691232748,0
+MTLCC,AdaTAC,6,3,Winter rye,Winter barley,90,0.222205763,0
+MTLCC,AdaTAC,6,4,Winter rye,Summer barley,28,0.069130682,0
+MTLCC,AdaTAC,6,5,Winter rye,Winter triticale,3389,8.367281436,1
+MTLCC,AdaTAC,6,6,Winter rye,Winter rye,32847,81.097696467,1
+MTLCC,AdaTAC,6,7,Winter rye,Summer oat,14,0.034565341,0
+MTLCC,AdaTAC,6,8,Winter rye,Maize,225,0.555514406,0
+MTLCC,AdaTAC,6,9,Winter rye,Rape,26,0.064192776,0
+MTLCC,AdaTAC,6,10,Winter rye,Soybeans,0,0.0,0
+MTLCC,AdaTAC,6,11,Winter rye,Beans,0,0.0,0
+MTLCC,AdaTAC,6,12,Winter rye,Peas,21,0.051848011,0
+MTLCC,AdaTAC,6,13,Winter rye,Sugar beet,1,0.002468953,0
+MTLCC,AdaTAC,6,14,Winter rye,Potato,62,0.153075081,0
+MTLCC,AdaTAC,6,15,Winter rye,Meadow,340,0.839443992,0
+MTLCC,AdaTAC,6,16,Winter rye,Hop,6,0.014813718,0
+MTLCC,AdaTAC,6,17,Winter rye,Asparagus,4,0.009875812,0
+MTLCC,AdaTAC,7,1,Summer oat,Winter wheat,452,1.293165107,0
+MTLCC,AdaTAC,7,2,Summer oat,Winter spelt,6,0.017165909,0
+MTLCC,AdaTAC,7,3,Summer oat,Winter barley,160,0.45775756,0
+MTLCC,AdaTAC,7,4,Summer oat,Summer barley,1484,4.24570137,1
+MTLCC,AdaTAC,7,5,Summer oat,Winter triticale,27,0.077246588,0
+MTLCC,AdaTAC,7,6,Summer oat,Winter rye,4,0.011443939,0
+MTLCC,AdaTAC,7,7,Summer oat,Summer oat,31132,89.068177267,1
+MTLCC,AdaTAC,7,8,Summer oat,Maize,912,2.609218093,1
+MTLCC,AdaTAC,7,9,Summer oat,Rape,30,0.085829543,0
+MTLCC,AdaTAC,7,10,Summer oat,Soybeans,3,0.008582954,0
+MTLCC,AdaTAC,7,11,Summer oat,Beans,39,0.111578405,0
+MTLCC,AdaTAC,7,12,Summer oat,Peas,42,0.12016136,0
+MTLCC,AdaTAC,7,13,Summer oat,Sugar beet,37,0.105856436,0
+MTLCC,AdaTAC,7,14,Summer oat,Potato,36,0.102995451,0
+MTLCC,AdaTAC,7,15,Summer oat,Meadow,551,1.576402598,0
+MTLCC,AdaTAC,7,16,Summer oat,Hop,33,0.094412497,0
+MTLCC,AdaTAC,7,17,Summer oat,Asparagus,5,0.014304924,0
+MTLCC,AdaTAC,8,1,Maize,Winter wheat,2553,0.296250052,0
+MTLCC,AdaTAC,8,2,Maize,Winter spelt,26,0.003017039,0
+MTLCC,AdaTAC,8,3,Maize,Winter barley,1214,0.140872528,0
+MTLCC,AdaTAC,8,4,Maize,Summer barley,214,0.024832554,0
+MTLCC,AdaTAC,8,5,Maize,Winter triticale,359,0.04165835,0
+MTLCC,AdaTAC,8,6,Maize,Winter rye,88,0.010211518,0
+MTLCC,AdaTAC,8,7,Maize,Summer oat,589,0.068347544,0
+MTLCC,AdaTAC,8,8,Maize,Maize,849399,98.564237409,1
+MTLCC,AdaTAC,8,9,Maize,Rape,399,0.046299949,0
+MTLCC,AdaTAC,8,10,Maize,Soybeans,131,0.015201237,0
+MTLCC,AdaTAC,8,11,Maize,Beans,82,0.009515278,0
+MTLCC,AdaTAC,8,12,Maize,Peas,51,0.005918039,0
+MTLCC,AdaTAC,8,13,Maize,Sugar beet,262,0.030402473,0
+MTLCC,AdaTAC,8,14,Maize,Potato,1408,0.163384283,0
+MTLCC,AdaTAC,8,15,Maize,Meadow,4693,0.544575595,0
+MTLCC,AdaTAC,8,16,Maize,Hop,168,0.019494716,0
+MTLCC,AdaTAC,8,17,Maize,Asparagus,136,0.015781436,0
+MTLCC,AdaTAC,9,1,Rape,Winter wheat,532,0.460582134,0
+MTLCC,AdaTAC,9,2,Rape,Winter spelt,9,0.007791803,0
+MTLCC,AdaTAC,9,3,Rape,Winter barley,87,0.075320763,0
+MTLCC,AdaTAC,9,4,Rape,Summer barley,30,0.025972677,0
+MTLCC,AdaTAC,9,5,Rape,Winter triticale,20,0.017315118,0
+MTLCC,AdaTAC,9,6,Rape,Winter rye,8,0.006926047,0
+MTLCC,AdaTAC,9,7,Rape,Summer oat,12,0.010389071,0
+MTLCC,AdaTAC,9,8,Rape,Maize,400,0.346302357,0
+MTLCC,AdaTAC,9,9,Rape,Rape,113722,98.45549149,1
+MTLCC,AdaTAC,9,10,Rape,Soybeans,4,0.003463024,0
+MTLCC,AdaTAC,9,11,Rape,Beans,1,0.000865756,0
+MTLCC,AdaTAC,9,12,Rape,Peas,8,0.006926047,0
+MTLCC,AdaTAC,9,13,Rape,Sugar beet,9,0.007791803,0
+MTLCC,AdaTAC,9,14,Rape,Potato,20,0.017315118,0
+MTLCC,AdaTAC,9,15,Rape,Meadow,602,0.521185047,0
+MTLCC,AdaTAC,9,16,Rape,Hop,42,0.036361747,0
+MTLCC,AdaTAC,9,17,Rape,Asparagus,0,0.0,0
+MTLCC,AdaTAC,10,1,Soybeans,Winter wheat,342,1.728494895,0
+MTLCC,AdaTAC,10,2,Soybeans,Winter spelt,1,0.005054079,0
+MTLCC,AdaTAC,10,3,Soybeans,Winter barley,97,0.490245628,0
+MTLCC,AdaTAC,10,4,Soybeans,Summer barley,8,0.040432629,0
+MTLCC,AdaTAC,10,5,Soybeans,Winter triticale,1,0.005054079,0
+MTLCC,AdaTAC,10,6,Soybeans,Winter rye,1,0.005054079,0
+MTLCC,AdaTAC,10,7,Soybeans,Summer oat,6,0.030324472,0
+MTLCC,AdaTAC,10,8,Soybeans,Maize,230,1.162438088,0
+MTLCC,AdaTAC,10,9,Soybeans,Rape,3,0.015162236,0
+MTLCC,AdaTAC,10,10,Soybeans,Soybeans,18787,94.950975437,1
+MTLCC,AdaTAC,10,11,Soybeans,Beans,6,0.030324472,0
+MTLCC,AdaTAC,10,12,Soybeans,Peas,6,0.030324472,0
+MTLCC,AdaTAC,10,13,Soybeans,Sugar beet,32,0.161730517,0
+MTLCC,AdaTAC,10,14,Soybeans,Potato,156,0.788436268,0
+MTLCC,AdaTAC,10,15,Soybeans,Meadow,109,0.550894572,0
+MTLCC,AdaTAC,10,16,Soybeans,Hop,0,0.0,0
+MTLCC,AdaTAC,10,17,Soybeans,Asparagus,1,0.005054079,0
+MTLCC,AdaTAC,11,1,Beans,Winter wheat,132,0.512243393,0
+MTLCC,AdaTAC,11,2,Beans,Winter spelt,0,0.0,0
+MTLCC,AdaTAC,11,3,Beans,Winter barley,80,0.310450541,0
+MTLCC,AdaTAC,11,4,Beans,Summer barley,5,0.019403159,0
+MTLCC,AdaTAC,11,5,Beans,Winter triticale,299,1.160308898,0
+MTLCC,AdaTAC,11,6,Beans,Winter rye,12,0.046567581,0
+MTLCC,AdaTAC,11,7,Beans,Summer oat,72,0.279405487,0
+MTLCC,AdaTAC,11,8,Beans,Maize,89,0.345376227,0
+MTLCC,AdaTAC,11,9,Beans,Rape,7,0.027164422,0
+MTLCC,AdaTAC,11,10,Beans,Soybeans,10,0.038806318,0
+MTLCC,AdaTAC,11,11,Beans,Beans,24776,96.146532656,1
+MTLCC,AdaTAC,11,12,Beans,Peas,183,0.710155613,0
+MTLCC,AdaTAC,11,13,Beans,Sugar beet,0,0.0,0
+MTLCC,AdaTAC,11,14,Beans,Potato,8,0.031045054,0
+MTLCC,AdaTAC,11,15,Beans,Meadow,92,0.357018123,0
+MTLCC,AdaTAC,11,16,Beans,Hop,4,0.015522527,0
+MTLCC,AdaTAC,11,17,Beans,Asparagus,0,0.0,0
+MTLCC,AdaTAC,12,1,Peas,Winter wheat,50,0.507202272,0
+MTLCC,AdaTAC,12,2,Peas,Winter spelt,0,0.0,0
+MTLCC,AdaTAC,12,3,Peas,Winter barley,2,0.020288091,0
+MTLCC,AdaTAC,12,4,Peas,Summer barley,68,0.68979509,0
+MTLCC,AdaTAC,12,5,Peas,Winter triticale,7,0.071008318,0
+MTLCC,AdaTAC,12,6,Peas,Winter rye,0,0.0,0
+MTLCC,AdaTAC,12,7,Peas,Summer oat,25,0.253601136,0
+MTLCC,AdaTAC,12,8,Peas,Maize,79,0.80137959,0
+MTLCC,AdaTAC,12,9,Peas,Rape,9,0.091296409,0
+MTLCC,AdaTAC,12,10,Peas,Soybeans,7,0.071008318,0
+MTLCC,AdaTAC,12,11,Peas,Beans,70,0.710083181,0
+MTLCC,AdaTAC,12,12,Peas,Peas,9330,94.643944005,1
+MTLCC,AdaTAC,12,13,Peas,Sugar beet,0,0.0,0
+MTLCC,AdaTAC,12,14,Peas,Potato,47,0.476770136,0
+MTLCC,AdaTAC,12,15,Peas,Meadow,127,1.288293772,0
+MTLCC,AdaTAC,12,16,Peas,Hop,37,0.375329681,0
+MTLCC,AdaTAC,12,17,Peas,Asparagus,0,0.0,0
+MTLCC,AdaTAC,13,1,Sugar beet,Winter wheat,151,0.275291244,0
+MTLCC,AdaTAC,13,2,Sugar beet,Winter spelt,1,0.001823121,0
+MTLCC,AdaTAC,13,3,Sugar beet,Winter barley,131,0.238828827,0
+MTLCC,AdaTAC,13,4,Sugar beet,Summer barley,7,0.012761846,0
+MTLCC,AdaTAC,13,5,Sugar beet,Winter triticale,0,0.0,0
+MTLCC,AdaTAC,13,6,Sugar beet,Winter rye,0,0.0,0
+MTLCC,AdaTAC,13,7,Sugar beet,Summer oat,4,0.007292483,0
+MTLCC,AdaTAC,13,8,Sugar beet,Maize,567,1.033709504,0
+MTLCC,AdaTAC,13,9,Sugar beet,Rape,35,0.063809229,0
+MTLCC,AdaTAC,13,10,Sugar beet,Soybeans,11,0.020054329,0
+MTLCC,AdaTAC,13,11,Sugar beet,Beans,6,0.010938725,0
+MTLCC,AdaTAC,13,12,Sugar beet,Peas,0,0.0,0
+MTLCC,AdaTAC,13,13,Sugar beet,Sugar beet,53497,97.531494412,1
+MTLCC,AdaTAC,13,14,Sugar beet,Potato,92,0.167727115,0
+MTLCC,AdaTAC,13,15,Sugar beet,Meadow,280,0.510473829,0
+MTLCC,AdaTAC,13,16,Sugar beet,Hop,69,0.125795336,0
+MTLCC,AdaTAC,13,17,Sugar beet,Asparagus,0,0.0,0
+MTLCC,AdaTAC,14,1,Potato,Winter wheat,464,0.402051851,0
+MTLCC,AdaTAC,14,2,Potato,Winter spelt,19,0.01646333,0
+MTLCC,AdaTAC,14,3,Potato,Winter barley,102,0.088382088,0
+MTLCC,AdaTAC,14,4,Potato,Summer barley,117,0.101379454,0
+MTLCC,AdaTAC,14,5,Potato,Winter triticale,52,0.045057535,0
+MTLCC,AdaTAC,14,6,Potato,Winter rye,80,0.069319285,0
+MTLCC,AdaTAC,14,7,Potato,Summer oat,60,0.051989463,0
+MTLCC,AdaTAC,14,8,Potato,Maize,1132,0.980867877,0
+MTLCC,AdaTAC,14,9,Potato,Rape,32,0.027727714,0
+MTLCC,AdaTAC,14,10,Potato,Soybeans,34,0.029460696,0
+MTLCC,AdaTAC,14,11,Potato,Beans,11,0.009531402,0
+MTLCC,AdaTAC,14,12,Potato,Peas,20,0.017329821,0
+MTLCC,AdaTAC,14,13,Potato,Sugar beet,59,0.051122972,0
+MTLCC,AdaTAC,14,14,Potato,Potato,112371,97.368466657,1
+MTLCC,AdaTAC,14,15,Potato,Meadow,737,0.63860391,0
+MTLCC,AdaTAC,14,16,Potato,Hop,24,0.020795785,0
+MTLCC,AdaTAC,14,17,Potato,Asparagus,94,0.081450159,0
+MTLCC,AdaTAC,15,1,Meadow,Winter wheat,2078,0.953197892,0
+MTLCC,AdaTAC,15,2,Meadow,Winter spelt,526,0.241281083,0
+MTLCC,AdaTAC,15,3,Meadow,Winter barley,716,0.328435847,0
+MTLCC,AdaTAC,15,4,Meadow,Summer barley,201,0.092200566,0
+MTLCC,AdaTAC,15,5,Meadow,Winter triticale,2368,1.086223584,0
+MTLCC,AdaTAC,15,6,Meadow,Winter rye,123,0.056421242,0
+MTLCC,AdaTAC,15,7,Meadow,Summer oat,201,0.092200566,0
+MTLCC,AdaTAC,15,8,Meadow,Maize,3658,1.67795856,0
+MTLCC,AdaTAC,15,9,Meadow,Rape,172,0.078897997,0
+MTLCC,AdaTAC,15,10,Meadow,Soybeans,218,0.099998624,0
+MTLCC,AdaTAC,15,11,Meadow,Beans,312,0.143117297,0
+MTLCC,AdaTAC,15,12,Meadow,Peas,118,0.054127695,0
+MTLCC,AdaTAC,15,13,Meadow,Sugar beet,593,0.272014605,0
+MTLCC,AdaTAC,15,14,Meadow,Potato,1134,0.520176328,0
+MTLCC,AdaTAC,15,15,Meadow,Meadow,205149,94.103750866,1
+MTLCC,AdaTAC,15,16,Meadow,Hop,266,0.122016669,0
+MTLCC,AdaTAC,15,17,Meadow,Asparagus,170,0.077980578,0
+MTLCC,AdaTAC,16,1,Hop,Winter wheat,98,0.20434973,0
+MTLCC,AdaTAC,16,2,Hop,Winter spelt,0,0.0,0
+MTLCC,AdaTAC,16,3,Hop,Winter barley,74,0.154304898,0
+MTLCC,AdaTAC,16,4,Hop,Summer barley,5,0.010426007,0
+MTLCC,AdaTAC,16,5,Hop,Winter triticale,30,0.06255604,0
+MTLCC,AdaTAC,16,6,Hop,Winter rye,12,0.025022416,0
+MTLCC,AdaTAC,16,7,Hop,Summer oat,8,0.016681611,0
+MTLCC,AdaTAC,16,8,Hop,Maize,169,0.352399024,0
+MTLCC,AdaTAC,16,9,Hop,Rape,50,0.104260066,0
+MTLCC,AdaTAC,16,10,Hop,Soybeans,0,0.0,0
+MTLCC,AdaTAC,16,11,Hop,Beans,2,0.004170403,0
+MTLCC,AdaTAC,16,12,Hop,Peas,0,0.0,0
+MTLCC,AdaTAC,16,13,Hop,Sugar beet,0,0.0,0
+MTLCC,AdaTAC,16,14,Hop,Potato,1,0.002085201,0
+MTLCC,AdaTAC,16,15,Hop,Meadow,701,1.46172613,0
+MTLCC,AdaTAC,16,16,Hop,Hop,46763,97.510269617,1
+MTLCC,AdaTAC,16,17,Hop,Asparagus,44,0.091748858,0
+MTLCC,AdaTAC,17,1,Asparagus,Winter wheat,20,0.109950522,0
+MTLCC,AdaTAC,17,2,Asparagus,Winter spelt,1,0.005497526,0
+MTLCC,AdaTAC,17,3,Asparagus,Winter barley,12,0.065970313,0
+MTLCC,AdaTAC,17,4,Asparagus,Summer barley,7,0.038482683,0
+MTLCC,AdaTAC,17,5,Asparagus,Winter triticale,14,0.076965366,0
+MTLCC,AdaTAC,17,6,Asparagus,Winter rye,10,0.054975261,0
+MTLCC,AdaTAC,17,7,Asparagus,Summer oat,4,0.021990104,0
+MTLCC,AdaTAC,17,8,Asparagus,Maize,304,1.671247938,0
+MTLCC,AdaTAC,17,9,Asparagus,Rape,1,0.005497526,0
+MTLCC,AdaTAC,17,10,Asparagus,Soybeans,0,0.0,0
+MTLCC,AdaTAC,17,11,Asparagus,Beans,3,0.016492578,0
+MTLCC,AdaTAC,17,12,Asparagus,Peas,7,0.038482683,0
+MTLCC,AdaTAC,17,13,Asparagus,Sugar beet,12,0.065970313,0
+MTLCC,AdaTAC,17,14,Asparagus,Potato,241,1.324903793,0
+MTLCC,AdaTAC,17,15,Asparagus,Meadow,166,0.912589335,0
+MTLCC,AdaTAC,17,16,Asparagus,Hop,59,0.324354041,0
+MTLCC,AdaTAC,17,17,Asparagus,Asparagus,17329,95.266630016,1
+MTLCC,AdaTAC (post-trained),1,1,Winter wheat,Winter wheat,743021,97.640786676,1
+MTLCC,AdaTAC (post-trained),1,2,Winter wheat,Winter spelt,3260,0.428398342,0
+MTLCC,AdaTAC (post-trained),1,3,Winter wheat,Winter barley,1302,0.171096516,0
+MTLCC,AdaTAC (post-trained),1,4,Winter wheat,Summer barley,296,0.038897518,0
+MTLCC,AdaTAC (post-trained),1,5,Winter wheat,Winter triticale,6132,0.805809397,0
+MTLCC,AdaTAC (post-trained),1,6,Winter wheat,Winter rye,281,0.03692636,0
+MTLCC,AdaTAC (post-trained),1,7,Winter wheat,Summer oat,300,0.03942316,0
+MTLCC,AdaTAC (post-trained),1,8,Winter wheat,Maize,3370,0.442853501,0
+MTLCC,AdaTAC (post-trained),1,9,Winter wheat,Rape,507,0.066625141,0
+MTLCC,AdaTAC (post-trained),1,10,Winter wheat,Soybeans,46,0.006044885,0
+MTLCC,AdaTAC (post-trained),1,11,Winter wheat,Beans,38,0.0049936,0
+MTLCC,AdaTAC (post-trained),1,12,Winter wheat,Peas,19,0.0024968,0
+MTLCC,AdaTAC (post-trained),1,13,Winter wheat,Sugar beet,114,0.014980801,0
+MTLCC,AdaTAC (post-trained),1,14,Winter wheat,Potato,450,0.05913474,0
+MTLCC,AdaTAC (post-trained),1,15,Winter wheat,Meadow,1754,0.230494077,0
+MTLCC,AdaTAC (post-trained),1,16,Winter wheat,Hop,66,0.008673095,0
+MTLCC,AdaTAC (post-trained),1,17,Winter wheat,Asparagus,18,0.00236539,0
+MTLCC,AdaTAC (post-trained),2,1,Winter spelt,Winter wheat,2119,5.934078244,1
+MTLCC,AdaTAC (post-trained),2,2,Winter spelt,Winter spelt,32963,92.310061889,1
+MTLCC,AdaTAC (post-trained),2,3,Winter spelt,Winter barley,30,0.084012434,0
+MTLCC,AdaTAC (post-trained),2,4,Winter spelt,Summer barley,51,0.142821138,0
+MTLCC,AdaTAC (post-trained),2,5,Winter spelt,Winter triticale,109,0.305245176,0
+MTLCC,AdaTAC (post-trained),2,6,Winter spelt,Winter rye,198,0.554482063,0
+MTLCC,AdaTAC (post-trained),2,7,Winter spelt,Summer oat,8,0.022403316,0
+MTLCC,AdaTAC (post-trained),2,8,Winter spelt,Maize,82,0.229633986,0
+MTLCC,AdaTAC (post-trained),2,9,Winter spelt,Rape,5,0.014002072,0
+MTLCC,AdaTAC (post-trained),2,10,Winter spelt,Soybeans,1,0.002800414,0
+MTLCC,AdaTAC (post-trained),2,11,Winter spelt,Beans,4,0.011201658,0
+MTLCC,AdaTAC (post-trained),2,12,Winter spelt,Peas,2,0.005600829,0
+MTLCC,AdaTAC (post-trained),2,13,Winter spelt,Sugar beet,6,0.016802487,0
+MTLCC,AdaTAC (post-trained),2,14,Winter spelt,Potato,20,0.056008289,0
+MTLCC,AdaTAC (post-trained),2,15,Winter spelt,Meadow,111,0.310846005,0
+MTLCC,AdaTAC (post-trained),2,16,Winter spelt,Hop,0,0.0,0
+MTLCC,AdaTAC (post-trained),2,17,Winter spelt,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),3,1,Winter barley,Winter wheat,1473,0.607615614,0
+MTLCC,AdaTAC (post-trained),3,2,Winter barley,Winter spelt,167,0.068887853,0
+MTLCC,AdaTAC (post-trained),3,3,Winter barley,Winter barley,237879,98.125590394,1
+MTLCC,AdaTAC (post-trained),3,4,Winter barley,Summer barley,63,0.025987633,0
+MTLCC,AdaTAC (post-trained),3,5,Winter barley,Winter triticale,266,0.109725562,0
+MTLCC,AdaTAC (post-trained),3,6,Winter barley,Winter rye,31,0.012787566,0
+MTLCC,AdaTAC (post-trained),3,7,Winter barley,Summer oat,83,0.034237675,0
+MTLCC,AdaTAC (post-trained),3,8,Winter barley,Maize,1364,0.562652884,0
+MTLCC,AdaTAC (post-trained),3,9,Winter barley,Rape,212,0.087450448,0
+MTLCC,AdaTAC (post-trained),3,10,Winter barley,Soybeans,43,0.017737591,0
+MTLCC,AdaTAC (post-trained),3,11,Winter barley,Beans,16,0.006600034,0
+MTLCC,AdaTAC (post-trained),3,12,Winter barley,Peas,21,0.008662544,0
+MTLCC,AdaTAC (post-trained),3,13,Winter barley,Sugar beet,43,0.017737591,0
+MTLCC,AdaTAC (post-trained),3,14,Winter barley,Potato,157,0.064762832,0
+MTLCC,AdaTAC (post-trained),3,15,Winter barley,Meadow,511,0.21078858,0
+MTLCC,AdaTAC (post-trained),3,16,Winter barley,Hop,63,0.025987633,0
+MTLCC,AdaTAC (post-trained),3,17,Winter barley,Asparagus,31,0.012787566,0
+MTLCC,AdaTAC (post-trained),4,1,Summer barley,Winter wheat,369,0.553049265,0
+MTLCC,AdaTAC (post-trained),4,2,Summer barley,Winter spelt,8,0.011990228,0
+MTLCC,AdaTAC (post-trained),4,3,Summer barley,Winter barley,142,0.212826546,0
+MTLCC,AdaTAC (post-trained),4,4,Summer barley,Summer barley,64578,96.788117684,1
+MTLCC,AdaTAC (post-trained),4,5,Summer barley,Winter triticale,14,0.020982899,0
+MTLCC,AdaTAC (post-trained),4,6,Summer barley,Winter rye,30,0.044963355,0
+MTLCC,AdaTAC (post-trained),4,7,Summer barley,Summer oat,545,0.81683428,0
+MTLCC,AdaTAC (post-trained),4,8,Summer barley,Maize,290,0.434645764,0
+MTLCC,AdaTAC (post-trained),4,9,Summer barley,Rape,21,0.031474348,0
+MTLCC,AdaTAC (post-trained),4,10,Summer barley,Soybeans,9,0.013489006,0
+MTLCC,AdaTAC (post-trained),4,11,Summer barley,Beans,4,0.005995114,0
+MTLCC,AdaTAC (post-trained),4,12,Summer barley,Peas,64,0.095921824,0
+MTLCC,AdaTAC (post-trained),4,13,Summer barley,Sugar beet,5,0.007493892,0
+MTLCC,AdaTAC (post-trained),4,14,Summer barley,Potato,349,0.523073695,0
+MTLCC,AdaTAC (post-trained),4,15,Summer barley,Meadow,264,0.395677523,0
+MTLCC,AdaTAC (post-trained),4,16,Summer barley,Hop,7,0.010491449,0
+MTLCC,AdaTAC (post-trained),4,17,Summer barley,Asparagus,22,0.032973127,0
+MTLCC,AdaTAC (post-trained),5,1,Winter triticale,Winter wheat,7624,12.447753396,1
+MTLCC,AdaTAC (post-trained),5,2,Winter triticale,Winter spelt,47,0.0767372,0
+MTLCC,AdaTAC (post-trained),5,3,Winter triticale,Winter barley,1144,1.867816092,0
+MTLCC,AdaTAC (post-trained),5,4,Winter triticale,Summer barley,52,0.084900731,0
+MTLCC,AdaTAC (post-trained),5,5,Winter triticale,Winter triticale,50221,81.996146813,1
+MTLCC,AdaTAC (post-trained),5,6,Winter triticale,Winter rye,1120,1.828631139,1
+MTLCC,AdaTAC (post-trained),5,7,Winter triticale,Summer oat,26,0.042450366,0
+MTLCC,AdaTAC (post-trained),5,8,Winter triticale,Maize,450,0.734717868,0
+MTLCC,AdaTAC (post-trained),5,9,Winter triticale,Rape,27,0.044083072,0
+MTLCC,AdaTAC (post-trained),5,10,Winter triticale,Soybeans,0,0.0,0
+MTLCC,AdaTAC (post-trained),5,11,Winter triticale,Beans,13,0.021225183,0
+MTLCC,AdaTAC (post-trained),5,12,Winter triticale,Peas,3,0.004898119,0
+MTLCC,AdaTAC (post-trained),5,13,Winter triticale,Sugar beet,0,0.0,0
+MTLCC,AdaTAC (post-trained),5,14,Winter triticale,Potato,114,0.186128527,0
+MTLCC,AdaTAC (post-trained),5,15,Winter triticale,Meadow,335,0.546956635,0
+MTLCC,AdaTAC (post-trained),5,16,Winter triticale,Hop,62,0.101227795,0
+MTLCC,AdaTAC (post-trained),5,17,Winter triticale,Asparagus,10,0.016327064,0
+MTLCC,AdaTAC (post-trained),6,1,Winter rye,Winter wheat,2857,7.053798484,1
+MTLCC,AdaTAC (post-trained),6,2,Winter rye,Winter spelt,725,1.789990865,0
+MTLCC,AdaTAC (post-trained),6,3,Winter rye,Winter barley,55,0.13579241,0
+MTLCC,AdaTAC (post-trained),6,4,Winter rye,Summer barley,23,0.056785917,0
+MTLCC,AdaTAC (post-trained),6,5,Winter rye,Winter triticale,2273,5.61192998,1
+MTLCC,AdaTAC (post-trained),6,6,Winter rye,Winter rye,34026,84.008591956,1
+MTLCC,AdaTAC (post-trained),6,7,Winter rye,Summer oat,13,0.032096388,0
+MTLCC,AdaTAC (post-trained),6,8,Winter rye,Maize,207,0.511073254,0
+MTLCC,AdaTAC (post-trained),6,9,Winter rye,Rape,20,0.049379058,0
+MTLCC,AdaTAC (post-trained),6,10,Winter rye,Soybeans,0,0.0,0
+MTLCC,AdaTAC (post-trained),6,11,Winter rye,Beans,0,0.0,0
+MTLCC,AdaTAC (post-trained),6,12,Winter rye,Peas,0,0.0,0
+MTLCC,AdaTAC (post-trained),6,13,Winter rye,Sugar beet,0,0.0,0
+MTLCC,AdaTAC (post-trained),6,14,Winter rye,Potato,52,0.128385552,0
+MTLCC,AdaTAC (post-trained),6,15,Winter rye,Meadow,241,0.595017653,0
+MTLCC,AdaTAC (post-trained),6,16,Winter rye,Hop,7,0.01728267,0
+MTLCC,AdaTAC (post-trained),6,17,Winter rye,Asparagus,4,0.009875812,0
+MTLCC,AdaTAC (post-trained),7,1,Summer oat,Winter wheat,328,0.938402998,0
+MTLCC,AdaTAC (post-trained),7,2,Summer oat,Winter spelt,17,0.048636741,0
+MTLCC,AdaTAC (post-trained),7,3,Summer oat,Winter barley,156,0.446313621,0
+MTLCC,AdaTAC (post-trained),7,4,Summer oat,Summer barley,664,1.899693875,1
+MTLCC,AdaTAC (post-trained),7,5,Summer oat,Winter triticale,26,0.074385604,0
+MTLCC,AdaTAC (post-trained),7,6,Summer oat,Winter rye,3,0.008582954,0
+MTLCC,AdaTAC (post-trained),7,7,Summer oat,Summer oat,32221,92.18378966,1
+MTLCC,AdaTAC (post-trained),7,8,Summer oat,Maize,914,2.614940062,1
+MTLCC,AdaTAC (post-trained),7,9,Summer oat,Rape,27,0.077246588,0
+MTLCC,AdaTAC (post-trained),7,10,Summer oat,Soybeans,3,0.008582954,0
+MTLCC,AdaTAC (post-trained),7,11,Summer oat,Beans,4,0.011443939,0
+MTLCC,AdaTAC (post-trained),7,12,Summer oat,Peas,23,0.065802649,0
+MTLCC,AdaTAC (post-trained),7,13,Summer oat,Sugar beet,39,0.111578405,0
+MTLCC,AdaTAC (post-trained),7,14,Summer oat,Potato,39,0.111578405,0
+MTLCC,AdaTAC (post-trained),7,15,Summer oat,Meadow,466,1.333218894,0
+MTLCC,AdaTAC (post-trained),7,16,Summer oat,Hop,17,0.048636741,0
+MTLCC,AdaTAC (post-trained),7,17,Summer oat,Asparagus,6,0.017165909,0
+MTLCC,AdaTAC (post-trained),8,1,Maize,Winter wheat,2430,0.281977135,0
+MTLCC,AdaTAC (post-trained),8,2,Maize,Winter spelt,30,0.003481199,0
+MTLCC,AdaTAC (post-trained),8,3,Maize,Winter barley,1153,0.133794089,0
+MTLCC,AdaTAC (post-trained),8,4,Maize,Summer barley,188,0.021815515,0
+MTLCC,AdaTAC (post-trained),8,5,Maize,Winter triticale,348,0.040381911,0
+MTLCC,AdaTAC (post-trained),8,6,Maize,Winter rye,81,0.009399238,0
+MTLCC,AdaTAC (post-trained),8,7,Maize,Summer oat,591,0.068579624,0
+MTLCC,AdaTAC (post-trained),8,8,Maize,Maize,851294,98.784133158,1
+MTLCC,AdaTAC (post-trained),8,9,Maize,Rape,361,0.04189043,0
+MTLCC,AdaTAC (post-trained),8,10,Maize,Soybeans,129,0.014969157,0
+MTLCC,AdaTAC (post-trained),8,11,Maize,Beans,83,0.009631318,0
+MTLCC,AdaTAC (post-trained),8,12,Maize,Peas,57,0.006614278,0
+MTLCC,AdaTAC (post-trained),8,13,Maize,Sugar beet,222,0.025760874,0
+MTLCC,AdaTAC (post-trained),8,14,Maize,Potato,1066,0.123698612,0
+MTLCC,AdaTAC (post-trained),8,15,Maize,Meadow,3458,0.401266228,0
+MTLCC,AdaTAC (post-trained),8,16,Maize,Hop,139,0.016129556,0
+MTLCC,AdaTAC (post-trained),8,17,Maize,Asparagus,142,0.016477676,0
+MTLCC,AdaTAC (post-trained),9,1,Rape,Winter wheat,522,0.451924575,0
+MTLCC,AdaTAC (post-trained),9,2,Rape,Winter spelt,14,0.012120582,0
+MTLCC,AdaTAC (post-trained),9,3,Rape,Winter barley,79,0.068394715,0
+MTLCC,AdaTAC (post-trained),9,4,Rape,Summer barley,31,0.026838433,0
+MTLCC,AdaTAC (post-trained),9,5,Rape,Winter triticale,5,0.004328779,0
+MTLCC,AdaTAC (post-trained),9,6,Rape,Winter rye,7,0.006060291,0
+MTLCC,AdaTAC (post-trained),9,7,Rape,Summer oat,16,0.013852094,0
+MTLCC,AdaTAC (post-trained),9,8,Rape,Maize,394,0.341107821,0
+MTLCC,AdaTAC (post-trained),9,9,Rape,Rape,113919,98.6260454,1
+MTLCC,AdaTAC (post-trained),9,10,Rape,Soybeans,7,0.006060291,0
+MTLCC,AdaTAC (post-trained),9,11,Rape,Beans,4,0.003463024,0
+MTLCC,AdaTAC (post-trained),9,12,Rape,Peas,9,0.007791803,0
+MTLCC,AdaTAC (post-trained),9,13,Rape,Sugar beet,8,0.006926047,0
+MTLCC,AdaTAC (post-trained),9,14,Rape,Potato,19,0.016449362,0
+MTLCC,AdaTAC (post-trained),9,15,Rape,Meadow,449,0.388724395,0
+MTLCC,AdaTAC (post-trained),9,16,Rape,Hop,23,0.019912386,0
+MTLCC,AdaTAC (post-trained),9,17,Rape,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),10,1,Soybeans,Winter wheat,337,1.703224502,0
+MTLCC,AdaTAC (post-trained),10,2,Soybeans,Winter spelt,1,0.005054079,0
+MTLCC,AdaTAC (post-trained),10,3,Soybeans,Winter barley,99,0.500353786,0
+MTLCC,AdaTAC (post-trained),10,4,Soybeans,Summer barley,2,0.010108157,0
+MTLCC,AdaTAC (post-trained),10,5,Soybeans,Winter triticale,0,0.0,0
+MTLCC,AdaTAC (post-trained),10,6,Soybeans,Winter rye,0,0.0,0
+MTLCC,AdaTAC (post-trained),10,7,Soybeans,Summer oat,3,0.015162236,0
+MTLCC,AdaTAC (post-trained),10,8,Soybeans,Maize,162,0.81876074,0
+MTLCC,AdaTAC (post-trained),10,9,Soybeans,Rape,5,0.025270393,0
+MTLCC,AdaTAC (post-trained),10,10,Soybeans,Soybeans,19038,96.219549176,1
+MTLCC,AdaTAC (post-trained),10,11,Soybeans,Beans,7,0.03537855,0
+MTLCC,AdaTAC (post-trained),10,12,Soybeans,Peas,3,0.015162236,0
+MTLCC,AdaTAC (post-trained),10,13,Soybeans,Sugar beet,22,0.11118973,0
+MTLCC,AdaTAC (post-trained),10,14,Soybeans,Potato,71,0.358839584,0
+MTLCC,AdaTAC (post-trained),10,15,Soybeans,Meadow,36,0.181946831,0
+MTLCC,AdaTAC (post-trained),10,16,Soybeans,Hop,0,0.0,0
+MTLCC,AdaTAC (post-trained),10,17,Soybeans,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),11,1,Beans,Winter wheat,69,0.267763592,0
+MTLCC,AdaTAC (post-trained),11,2,Beans,Winter spelt,0,0.0,0
+MTLCC,AdaTAC (post-trained),11,3,Beans,Winter barley,27,0.104777058,0
+MTLCC,AdaTAC (post-trained),11,4,Beans,Summer barley,6,0.023283791,0
+MTLCC,AdaTAC (post-trained),11,5,Beans,Winter triticale,395,1.532849548,0
+MTLCC,AdaTAC (post-trained),11,6,Beans,Winter rye,10,0.038806318,0
+MTLCC,AdaTAC (post-trained),11,7,Beans,Summer oat,48,0.186270325,0
+MTLCC,AdaTAC (post-trained),11,8,Beans,Maize,62,0.24059917,0
+MTLCC,AdaTAC (post-trained),11,9,Beans,Rape,7,0.027164422,0
+MTLCC,AdaTAC (post-trained),11,10,Beans,Soybeans,16,0.062090108,0
+MTLCC,AdaTAC (post-trained),11,11,Beans,Beans,24793,96.212503396,1
+MTLCC,AdaTAC (post-trained),11,12,Beans,Peas,265,1.028367418,0
+MTLCC,AdaTAC (post-trained),11,13,Beans,Sugar beet,0,0.0,0
+MTLCC,AdaTAC (post-trained),11,14,Beans,Potato,1,0.003880632,0
+MTLCC,AdaTAC (post-trained),11,15,Beans,Meadow,69,0.267763592,0
+MTLCC,AdaTAC (post-trained),11,16,Beans,Hop,1,0.003880632,0
+MTLCC,AdaTAC (post-trained),11,17,Beans,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),12,1,Peas,Winter wheat,30,0.304321363,0
+MTLCC,AdaTAC (post-trained),12,2,Peas,Winter spelt,6,0.060864273,0
+MTLCC,AdaTAC (post-trained),12,3,Peas,Winter barley,5,0.050720227,0
+MTLCC,AdaTAC (post-trained),12,4,Peas,Summer barley,27,0.273889227,0
+MTLCC,AdaTAC (post-trained),12,5,Peas,Winter triticale,0,0.0,0
+MTLCC,AdaTAC (post-trained),12,6,Peas,Winter rye,0,0.0,0
+MTLCC,AdaTAC (post-trained),12,7,Peas,Summer oat,10,0.101440454,0
+MTLCC,AdaTAC (post-trained),12,8,Peas,Maize,52,0.527490363,0
+MTLCC,AdaTAC (post-trained),12,9,Peas,Rape,7,0.071008318,0
+MTLCC,AdaTAC (post-trained),12,10,Peas,Soybeans,7,0.071008318,0
+MTLCC,AdaTAC (post-trained),12,11,Peas,Beans,6,0.060864273,0
+MTLCC,AdaTAC (post-trained),12,12,Peas,Peas,9642,97.808886184,1
+MTLCC,AdaTAC (post-trained),12,13,Peas,Sugar beet,0,0.0,0
+MTLCC,AdaTAC (post-trained),12,14,Peas,Potato,44,0.446338,0
+MTLCC,AdaTAC (post-trained),12,15,Peas,Meadow,14,0.142016636,0
+MTLCC,AdaTAC (post-trained),12,16,Peas,Hop,8,0.081152364,0
+MTLCC,AdaTAC (post-trained),12,17,Peas,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),13,1,Sugar beet,Winter wheat,116,0.211482015,0
+MTLCC,AdaTAC (post-trained),13,2,Sugar beet,Winter spelt,3,0.005469362,0
+MTLCC,AdaTAC (post-trained),13,3,Sugar beet,Winter barley,71,0.129441578,0
+MTLCC,AdaTAC (post-trained),13,4,Sugar beet,Summer barley,7,0.012761846,0
+MTLCC,AdaTAC (post-trained),13,5,Sugar beet,Winter triticale,0,0.0,0
+MTLCC,AdaTAC (post-trained),13,6,Sugar beet,Winter rye,0,0.0,0
+MTLCC,AdaTAC (post-trained),13,7,Sugar beet,Summer oat,0,0.0,0
+MTLCC,AdaTAC (post-trained),13,8,Sugar beet,Maize,428,0.78029571,0
+MTLCC,AdaTAC (post-trained),13,9,Sugar beet,Rape,28,0.051047383,0
+MTLCC,AdaTAC (post-trained),13,10,Sugar beet,Soybeans,17,0.030993054,0
+MTLCC,AdaTAC (post-trained),13,11,Sugar beet,Beans,4,0.007292483,0
+MTLCC,AdaTAC (post-trained),13,12,Sugar beet,Peas,0,0.0,0
+MTLCC,AdaTAC (post-trained),13,13,Sugar beet,Sugar beet,53906,98.277150827,1
+MTLCC,AdaTAC (post-trained),13,14,Sugar beet,Potato,40,0.072924833,0
+MTLCC,AdaTAC (post-trained),13,15,Sugar beet,Meadow,182,0.331807989,0
+MTLCC,AdaTAC (post-trained),13,16,Sugar beet,Hop,49,0.08933292,0
+MTLCC,AdaTAC (post-trained),13,17,Sugar beet,Asparagus,0,0.0,0
+MTLCC,AdaTAC (post-trained),14,1,Potato,Winter wheat,428,0.370858173,0
+MTLCC,AdaTAC (post-trained),14,2,Potato,Winter spelt,6,0.005198946,0
+MTLCC,AdaTAC (post-trained),14,3,Potato,Winter barley,69,0.059787883,0
+MTLCC,AdaTAC (post-trained),14,4,Potato,Summer barley,89,0.077117704,0
+MTLCC,AdaTAC (post-trained),14,5,Potato,Winter triticale,40,0.034659642,0
+MTLCC,AdaTAC (post-trained),14,6,Potato,Winter rye,90,0.077984195,0
+MTLCC,AdaTAC (post-trained),14,7,Potato,Summer oat,87,0.075384722,0
+MTLCC,AdaTAC (post-trained),14,8,Potato,Maize,997,0.863891585,0
+MTLCC,AdaTAC (post-trained),14,9,Potato,Rape,32,0.027727714,0
+MTLCC,AdaTAC (post-trained),14,10,Potato,Soybeans,58,0.050256481,0
+MTLCC,AdaTAC (post-trained),14,11,Potato,Beans,8,0.006931928,0
+MTLCC,AdaTAC (post-trained),14,12,Potato,Peas,27,0.023395259,0
+MTLCC,AdaTAC (post-trained),14,13,Potato,Sugar beet,38,0.03292666,0
+MTLCC,AdaTAC (post-trained),14,14,Potato,Potato,112847,97.780916401,1
+MTLCC,AdaTAC (post-trained),14,15,Potato,Meadow,533,0.461839734,0
+MTLCC,AdaTAC (post-trained),14,16,Potato,Hop,15,0.012997366,0
+MTLCC,AdaTAC (post-trained),14,17,Potato,Asparagus,44,0.038125607,0
+MTLCC,AdaTAC (post-trained),15,1,Meadow,Winter wheat,2185,1.002279785,0
+MTLCC,AdaTAC (post-trained),15,2,Meadow,Winter spelt,324,0.148621808,0
+MTLCC,AdaTAC (post-trained),15,3,Meadow,Winter barley,720,0.330270684,0
+MTLCC,AdaTAC (post-trained),15,4,Meadow,Summer barley,159,0.072934776,0
+MTLCC,AdaTAC (post-trained),15,5,Meadow,Winter triticale,2112,0.968794007,0
+MTLCC,AdaTAC (post-trained),15,6,Meadow,Winter rye,128,0.058714788,0
+MTLCC,AdaTAC (post-trained),15,7,Meadow,Summer oat,212,0.097246368,0
+MTLCC,AdaTAC (post-trained),15,8,Meadow,Maize,3844,1.763278487,0
+MTLCC,AdaTAC (post-trained),15,9,Meadow,Rape,203,0.093117985,0
+MTLCC,AdaTAC (post-trained),15,10,Meadow,Soybeans,244,0.111925065,0
+MTLCC,AdaTAC (post-trained),15,11,Meadow,Beans,273,0.125227634,0
+MTLCC,AdaTAC (post-trained),15,12,Meadow,Peas,83,0.038072871,0
+MTLCC,AdaTAC (post-trained),15,13,Meadow,Sugar beet,697,0.319720371,0
+MTLCC,AdaTAC (post-trained),15,14,Meadow,Potato,923,0.423388669,0
+MTLCC,AdaTAC (post-trained),15,15,Meadow,Meadow,205479,94.255124929,1
+MTLCC,AdaTAC (post-trained),15,16,Meadow,Hop,269,0.123392797,0
+MTLCC,AdaTAC (post-trained),15,17,Meadow,Asparagus,148,0.067888974,0
+MTLCC,AdaTAC (post-trained),16,1,Hop,Winter wheat,81,0.168901307,0
+MTLCC,AdaTAC (post-trained),16,2,Hop,Winter spelt,1,0.002085201,0
+MTLCC,AdaTAC (post-trained),16,3,Hop,Winter barley,67,0.139708489,0
+MTLCC,AdaTAC (post-trained),16,4,Hop,Summer barley,2,0.004170403,0
+MTLCC,AdaTAC (post-trained),16,5,Hop,Winter triticale,30,0.06255604,0
+MTLCC,AdaTAC (post-trained),16,6,Hop,Winter rye,3,0.006255604,0
+MTLCC,AdaTAC (post-trained),16,7,Hop,Summer oat,8,0.016681611,0
+MTLCC,AdaTAC (post-trained),16,8,Hop,Maize,145,0.302354192,0
+MTLCC,AdaTAC (post-trained),16,9,Hop,Rape,57,0.118856476,0
+MTLCC,AdaTAC (post-trained),16,10,Hop,Soybeans,0,0.0,0
+MTLCC,AdaTAC (post-trained),16,11,Hop,Beans,5,0.010426007,0
+MTLCC,AdaTAC (post-trained),16,12,Hop,Peas,0,0.0,0
+MTLCC,AdaTAC (post-trained),16,13,Hop,Sugar beet,0,0.0,0
+MTLCC,AdaTAC (post-trained),16,14,Hop,Potato,0,0.0,0
+MTLCC,AdaTAC (post-trained),16,15,Hop,Meadow,378,0.788206101,0
+MTLCC,AdaTAC (post-trained),16,16,Hop,Hop,47178,98.375628167,1
+MTLCC,AdaTAC (post-trained),16,17,Hop,Asparagus,2,0.004170403,0
+MTLCC,AdaTAC (post-trained),17,1,Asparagus,Winter wheat,20,0.109950522,0
+MTLCC,AdaTAC (post-trained),17,2,Asparagus,Winter spelt,2,0.010995052,0
+MTLCC,AdaTAC (post-trained),17,3,Asparagus,Winter barley,10,0.054975261,0
+MTLCC,AdaTAC (post-trained),17,4,Asparagus,Summer barley,5,0.027487631,0
+MTLCC,AdaTAC (post-trained),17,5,Asparagus,Winter triticale,7,0.038482683,0
+MTLCC,AdaTAC (post-trained),17,6,Asparagus,Winter rye,9,0.049477735,0
+MTLCC,AdaTAC (post-trained),17,7,Asparagus,Summer oat,2,0.010995052,0
+MTLCC,AdaTAC (post-trained),17,8,Asparagus,Maize,134,0.736668499,0
+MTLCC,AdaTAC (post-trained),17,9,Asparagus,Rape,0,0.0,0
+MTLCC,AdaTAC (post-trained),17,10,Asparagus,Soybeans,0,0.0,0
+MTLCC,AdaTAC (post-trained),17,11,Asparagus,Beans,0,0.0,0
+MTLCC,AdaTAC (post-trained),17,12,Asparagus,Peas,1,0.005497526,0
+MTLCC,AdaTAC (post-trained),17,13,Asparagus,Sugar beet,16,0.087960418,0
+MTLCC,AdaTAC (post-trained),17,14,Asparagus,Potato,170,0.934579439,0
+MTLCC,AdaTAC (post-trained),17,15,Asparagus,Meadow,50,0.274876306,0
+MTLCC,AdaTAC (post-trained),17,16,Asparagus,Hop,143,0.786146234,0
+MTLCC,AdaTAC (post-trained),17,17,Asparagus,Asparagus,17621,96.871907642,1

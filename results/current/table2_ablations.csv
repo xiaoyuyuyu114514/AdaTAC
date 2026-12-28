@@ -1,0 +1,19 @@
+dataset,model,setting,validation_miou_pct,test_miou_pct,mean_miou_pct
+PASTIS,AdaTAC,"Adaptive windows, mean and local trend",66.522,67.386,66.954
+PASTIS,variant1,"Fixed windows, mean only",65.877,67.566,66.722
+PASTIS,variant2,"Fixed windows, mean and trend",65.895,66.866,66.380
+PASTIS,variant3,Globally shared learned windows,66.003,68.018,67.011
+PASTIS,variant4,Local trend only,65.001,66.374,65.687
+PASTIS,variant5,Weighted mean only,66.316,66.903,66.609
+PASTIS,variant6,Without content scoring,64.712,65.952,65.332
+PASTIS,variant7,Linear compression,65.704,65.577,65.640
+PASTIS,variant8,Without prototype correction,65.828,67.768,66.798
+MTLCC,AdaTAC,"Adaptive windows, mean and local trend",89.682,89.700,89.691
+MTLCC,variant1,"Fixed windows, mean only",89.284,89.375,89.330
+MTLCC,variant2,"Fixed windows, mean and trend",89.669,89.375,89.522
+MTLCC,variant3,Globally shared learned windows,88.810,90.327,89.569
+MTLCC,variant4,Local trend only,88.624,88.891,88.757
+MTLCC,variant5,Weighted mean only,88.887,89.641,89.264
+MTLCC,variant6,Without content scoring,85.876,86.134,86.005
+MTLCC,variant7,Linear compression,88.555,88.464,88.509
+MTLCC,variant8,Without prototype correction,89.035,89.312,89.174

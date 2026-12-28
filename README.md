@@ -2,73 +2,87 @@
 
 **Adaptive Temporal Aggregation and Compression for Crop Mapping from Satellite Image Time Series**
 
-[Model weights](weights/README.md) · [Datasets](data/README.md) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Results](results/README.md)
+[Quick start](#quick-start) · [Data](data/README.md) · [Weights](weights/README.md) · [Training](docs/training.md) · [Post-training](docs/posttraining.md) · [Evaluation](docs/evaluation.md) · [Results](results/current/README.md)
 
-AdaTAC summarizes a season of Sentinel-2 observations before running a spatial encoder–decoder. Each patch has 24 ordered time windows. For each pixel the model estimates a weighted feature mean and a local change within each window. Temporal convolutions combine adjacent windows into a single feature map.
+AdaTAC compresses a season of Sentinel-2 observations into one feature map before running a spatial U-Net. In each of 24 ordered windows, the model estimates a pixel's feature level and local trend. This preserves the difference between rising and falling trajectories with similar means.
 
-![The adaptive time windows, temporal compression and regional correction in AdaTAC](assets/architecture.png)
+![Workflow showing two independent datasets, single-model inference, optional candidate reranking and evaluation](assets/workflow.png)
 
-## Main results
+[Workflow PDF](assets/workflow.pdf) · [Network architecture PDF](assets/architecture.pdf)
 
-Test mIoU and network computation for one complete map. PASTIS uses test fold 1. MTLCC uses the fixed 2016 evaluation set after training on split 0.
+## Results
 
-| Model | PASTIS mIoU (%) | 46 dates (GFLOPs) | MTLCC mIoU (%) | 36 dates (GFLOPs) |
-| --- | ---: | ---: | ---: | ---: |
-| AdaTAC | 67.386 | 16.06 | 89.70 | 0.54 |
-| VistaFormer | 66.605 | 59.90 | 87.43 | 1.41 |
-| U-TAE | 64.850 | 140.49 | 87.11 | 3.96 |
-| TSViT | 66.215 | 710.42 | 85.39 | 17.24 |
-| Exchanger + U-Net | **68.469** | 849.66 | **91.06** | 24.26 |
-| Exchanger + Mask2Former | 66.403 | 907.11 | 88.62 | 26.36 |
+Each dataset has its own trained models. PASTIS uses test fold 1. MTLCC uses split 0 and the fixed evaluation set. GFLOPs and latency refer to one map with 46 and 36 observations, respectively.
 
-AdaTAC uses 128 × 128 inputs on PASTIS and 24 × 24 on MTLCC here. Doubling the number of observations from 23 to 46 and from 18 to 36 increases its computation by 11.8% and 9.7%, respectively. [How cost scales with sequence length](docs/computation.md) · [All five PASTIS tile sizes, OA and measured times](results/single_models.csv)
+| Method | PASTIS mIoU (%) | GFLOPs | ms | MTLCC mIoU (%) | GFLOPs | ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| U-TAE | 64.850 | 140.49 | 32.49 | 87.113 | 3.96 | 4.12 |
+| TSViT | 66.215 | 710.42 | 96.17 | 85.389 | 17.24 | 2.03 |
+| VistaFormer | 66.605 | 59.90 | 21.75 | 87.432 | 1.41 | **1.93** |
+| Exchanger + U-Net | 68.469 | 849.66 | 146.32 | 91.055 | 24.26 | 4.58 |
+| Exchanger + Mask2Former | 66.403 | 907.11 | 156.50 | 88.621 | 26.36 | 11.51 |
+| AdaTAC | 67.386 | **16.06** | **9.18** | 89.700 | **0.54** | 2.00 |
+| AdaTAC (post-trained) | **71.032** | 215.97 | 53.77 | **91.260** | 7.05 | 11.32 |
 
-The validation-selected class-weighted ensembles reach **70.251%** on PASTIS and **91.176%** on MTLCC. The model count, selection rule and inference cost are in [Table 5](results/ensembles.csv). The paper reports the separate eight- and nine-member combinations used for the observation-gap and transfer experiments.
+**AdaTAC** has the lowest computation of the seven methods on both datasets. Each additional observation costs roughly one fortieth as many operations as in U-TAE. This ratio describes the [per-date increment](docs/computation.md).
+
+**AdaTAC (post-trained)** uses probability maps from AdaTAC and four structural variants. It ranks three candidate classes per pixel. On the main tests, mIoU increases by 3.65 and 1.56 percentage points at an extra 44.59 and 9.32 ms per map. [Fit the reranker](docs/posttraining.md) or use its [released parameters](weights/posttrained/README.md).
+
+[Dataset splits](results/current/table1_datasets.csv) · [Ablations](results/current/table2_ablations.csv) · [Accuracy, time and compute](results/current/table3_performance.csv) · [Extensions](results/current/table4_extensions.csv) · [Missing observations](results/current/table5_gaps.csv)
 
 ## Quick start
 
-Use Python 3.9 or newer with a [PyTorch build for your device](https://pytorch.org/get-started/locally/). Run commands from the repository root. CPU inference is supported.
+Run these commands from the repository root. Use Python 3.9+ and a compatible [PyTorch build](https://pytorch.org/get-started/locally/). The result checks only need NumPy.
 
 ```bash
 git clone https://github.com/xiaoyuyuyu114514/AdaTAC.git
 cd AdaTAC
 python -m pip install -r requirements.txt
+python scripts/check_current.py
 python -m unittest discover -s tests
 ```
 
-### Try a French site
+### Run a small example
 
-The following commands download one checkpoint and one independently readable part of the 2019 Angers data. The example scores only that part. Predicted class maps are written as NumPy arrays.
+This downloads one independently readable part of the PASTIS extension and the five PASTIS checkpoints. The scores here cover only that part.
 
 ```bash
-python -m adatac.fetch weights pastis-f1-adatac-128
+python -m adatac.fetch weights pastis:posttrained
 python -m adatac.fetch france --year 2019 --site Angers --part 1
-python -m adatac.evaluate france --data downloads/france --year 2019 --site Angers --partial --save-maps runs/angers --output runs/angers.json
+python -m adatac.evaluate france --data downloads/france --site Angers --year 2019 --partial --post-trained --save-maps runs/angers
 ```
 
-### Reproduce the two single-model scores
+### Reproduce the main tests
 
-Download the original datasets from their maintainers. To preview file sizes, add `--list` to the download commands. The readers accept the original ZIPs.
+The original datasets are large. Use `--list` with any download command to preview file sizes. Point `--data` to an existing archive to skip the corresponding download.
 
 ```bash
-python -m adatac.fetch weights main
+python -m adatac.fetch weights posttrained
 python -m adatac.fetch pastis
 python -m adatac.fetch mtlcc
 python -m adatac.evaluate pastis --data downloads/PASTIS.zip --output runs/pastis.json
+python -m adatac.evaluate pastis --data downloads/PASTIS.zip --post-trained --output runs/pastis-post.json
 python -m adatac.evaluate mtlcc --data downloads/data_IJGI18.zip --output runs/mtlcc.json
+python -m adatac.evaluate mtlcc --data downloads/data_IJGI18.zip --post-trained --output runs/mtlcc-post.json
 ```
 
-## Data and models
+CPU and CUDA inference are supported. For accelerated PASTIS inference on a compatible CUDA installation, follow the [backend notes](docs/posttraining.md). To train the single model or its variants, see [training](docs/training.md).
 
-| Resource | Contents | Download |
-| --- | --- | --- |
-| PASTIS | 2,433 French patches, Sentinel-2, 2018–2019 | [Original archive](https://zenodo.org/records/5012942) |
-| MTLCC | Bavarian land cover, 2016 and 2017 | [Original archive](https://zenodo.org/records/5712933) |
-| French extension | 3,686 image sequences with annual crop labels, ten areas, 2019–2024 | [France v1.0](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/france-v1.0) |
-| AdaTAC | 22 checkpoints used in the paper, 13 additional fold checkpoints and class weights | [Weights v1.0](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) |
+## Architecture
 
-[Scene links](data/scenes.csv) · [French crop codes](data/rpg_classes.csv) · [Data splits and observation masks](data/splits) · [Class names, input bands and normalization](configs) · [Third-party baseline sources](docs/baselines.md)
+The **adaptive window aggregator** combines a patch-level date prior with pixel-level content scores. The **temporal compressor** uses convolutions over neighboring windows and projects the result to 64 channels. The **regional prototype classifier** pools class-specific features within each patch and corrects the initial pixel scores.
 
-## Citation and terms
+![AdaTAC architecture for PASTIS, including date-aware aggregation, temporal compression and prototype correction](assets/architecture.png)
 
-Use [CITATION.cff](CITATION.cff) for the software. The original implementation is available under the [MIT license](LICENSE). Please cite the data providers independently. The illustration includes PASTIS data. The French extension contains modified Copernicus Sentinel data 2018–2024 and labels derived from the French RPG. See [data attribution and terms](DATA_NOTICES.md).
+## Data and code
+
+| Resource | Access |
+| --- | --- |
+| PASTIS | [Zenodo](https://zenodo.org/records/5012942) |
+| MTLCC and the MTLCC extension | [Zenodo](https://zenodo.org/records/5712933) |
+| PASTIS extension | [Sentinel-2 imagery and annual crop labels, 2019–2024](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/france-v1.0) from ten additional French study areas |
+| Base and ablation models | [Release](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) and [checkpoint registry](weights/README.md) |
+| Reranker weights | [PASTIS](weights/posttrained/pastis) and [MTLCC](weights/posttrained/mtlcc), included in this checkout |
+| Other methods | [Upstream implementations and comparison settings](docs/baselines.md) |
+
+Cite [the software](CITATION.cff) and the data providers. The original code is distributed under the [MIT license](LICENSE). The figures include PASTIS and MTLCC examples. The PASTIS extension contains modified Copernicus Sentinel data and annual labels derived from the French RPG. See [data attribution and terms](DATA_NOTICES.md).

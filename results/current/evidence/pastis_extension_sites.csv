@@ -1,0 +1,78 @@
+site,positions,model,miou_pct,oa_pct
+Angers,96,U-TAE,25.524416,61.023400
+Angers,96,TSViT,22.310597,69.302680
+Angers,96,VistaFormer,25.984850,70.472611
+Angers,96,Exchanger + U-Net,31.288114,70.044485
+Angers,96,Exchanger + Mask2Former,28.598115,65.305333
+Angers,96,AdaTAC,28.632658,71.073560
+Angers,96,AdaTAC (post-trained),36.174177,74.966379
+Arras,64,U-TAE,44.194496,77.013145
+Arras,64,TSViT,35.781753,68.798715
+Arras,64,VistaFormer,33.534558,63.256309
+Arras,64,Exchanger + U-Net,50.377846,80.042523
+Arras,64,Exchanger + Mask2Former,51.761391,82.596261
+Arras,64,AdaTAC,47.767901,80.834926
+Arras,64,AdaTAC (post-trained),52.110113,83.011287
+Beauce,64,U-TAE,43.858478,66.159193
+Beauce,64,TSViT,35.971873,56.116518
+Beauce,64,VistaFormer,38.545051,62.156161
+Beauce,64,Exchanger + U-Net,54.589986,68.729827
+Beauce,64,Exchanger + Mask2Former,53.510380,68.487379
+Beauce,64,AdaTAC,46.969616,67.009828
+Beauce,64,AdaTAC (post-trained),55.380870,71.740237
+Châlons,64,U-TAE,47.475510,78.624587
+Châlons,64,TSViT,37.907038,70.899726
+Châlons,64,VistaFormer,31.615645,64.463062
+Châlons,64,Exchanger + U-Net,56.793622,83.011662
+Châlons,64,Exchanger + Mask2Former,60.555298,88.044570
+Châlons,64,AdaTAC,48.580044,78.901958
+Châlons,64,AdaTAC (post-trained),56.708081,86.150717
+Fleurance,64,U-TAE,31.673020,64.028984
+Fleurance,64,TSViT,28.620147,67.509815
+Fleurance,64,VistaFormer,31.329247,70.320134
+Fleurance,64,Exchanger + U-Net,37.694486,68.642781
+Fleurance,64,Exchanger + Mask2Former,31.815879,61.533350
+Fleurance,64,AdaTAC,33.024157,67.599549
+Fleurance,64,AdaTAC (post-trained),39.934341,75.770980
+Loudéac,25,U-TAE,41.917763,79.728019
+Loudéac,25,TSViT,34.439270,69.713325
+Loudéac,25,VistaFormer,31.963022,69.377944
+Loudéac,25,Exchanger + U-Net,47.506888,82.494694
+Loudéac,25,Exchanger + Mask2Former,44.363632,80.022147
+Loudéac,25,AdaTAC,42.896739,77.619331
+Loudéac,25,AdaTAC (post-trained),54.702117,85.502031
+Marmande,61,U-TAE,35.961817,75.839721
+Marmande,61,TSViT,32.109158,78.394819
+Marmande,61,VistaFormer,43.953417,83.233790
+Marmande,61,Exchanger + U-Net,43.272272,80.471744
+Marmande,61,Exchanger + Mask2Former,43.485767,80.813627
+Marmande,61,AdaTAC,40.576020,83.114136
+Marmande,61,AdaTAC (post-trained),49.747743,86.548979
+Pauillac,41,U-TAE,38.951212,60.667611
+Pauillac,41,TSViT,38.912822,77.292185
+Pauillac,41,VistaFormer,43.719146,80.330483
+Pauillac,41,Exchanger + U-Net,45.449955,75.451122
+Pauillac,41,Exchanger + Mask2Former,45.761621,76.794034
+Pauillac,41,AdaTAC,46.209845,78.708532
+Pauillac,41,AdaTAC (post-trained),50.250363,82.691730
+Uzerche,64,U-TAE,35.776507,80.535629
+Uzerche,64,TSViT,28.063751,79.399157
+Uzerche,64,VistaFormer,28.489440,81.407202
+Uzerche,64,Exchanger + U-Net,40.628578,83.895212
+Uzerche,64,Exchanger + Mask2Former,32.579135,74.242390
+Uzerche,64,AdaTAC,34.316944,81.597486
+Uzerche,64,AdaTAC (post-trained),41.962758,85.400394
+Valence,63,U-TAE,39.928389,76.773354
+Valence,63,TSViT,32.874644,70.717326
+Valence,63,VistaFormer,36.933538,75.563916
+Valence,63,Exchanger + U-Net,42.434096,76.894928
+Valence,63,Exchanger + Mask2Former,42.347648,79.469826
+Valence,63,AdaTAC,42.902578,80.230266
+Valence,63,AdaTAC (post-trained),48.236174,84.356153
+All,606,U-TAE,41.018301,71.377799
+All,606,TSViT,34.593191,71.249205
+All,606,VistaFormer,35.268473,72.720114
+All,606,Exchanger + U-Net,48.089822,76.517025
+All,606,Exchanger + Mask2Former,46.657472,74.839300
+All,606,AdaTAC,45.301791,76.597003
+All,606,AdaTAC (post-trained),53.375575,81.241217

@@ -1,34 +1,22 @@
 # Model weights
 
-Use [the weights release](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) or click a file below. Each download contains only model tensors. [manifest.json](manifest.json) gives the constructor settings, selected epoch, parameter count, size and SHA-256 of every file.
+## Current predictors
 
-## Which checkpoint?
-
-- **PASTIS** uses test fold 1, validation fold 5 and training folds 2, 3, 4. Use `pastis-f1-adatac-128` for the full-map, ablation, missing-date and French transfer experiments.
-- **MTLCC** uses split 0 and 2016 images of 24 × 24 pixels. The same `mtlcc-f0-adatac-24` network is applied to 24 × 24 and 48 × 48 images, including 2017. No retraining on 2017.
-- The four smaller PASTIS models are separate training runs. The 32 × 32 model is used for the PASTIS crop examples and class comparison.
-- Additional folds are listed separately. PASTIS held-out folds change the test area. MTLCC folds change the validation cells within the development split and keep the evaluation tiles fixed.
+| Dataset | Single model | Five inputs to the post-trained predictor | Download |
+| --- | --- | --- | --- |
+| PASTIS, fold 1 | `pastis-f1-adatac-128` | AdaTAC and variants 2, 3, 4, 5 | [Base files](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) · [Reranker](posttrained/pastis) |
+| MTLCC, split 0 | `mtlcc-f0-adatac-24` | AdaTAC and variants 2, 3, 4, 5 | [Base files](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) · [Reranker](posttrained/mtlcc) |
 
 ```bash
 python -m adatac.fetch weights main
-python -m adatac.fetch weights pastis-f1-adatac-32
-python -m adatac.fetch weights pastis:transfer mtlcc:transfer
+python -m adatac.fetch weights posttrained
 ```
 
-Use `paper` for all 22 runs in the article and `all` for all 35 files. Every download is verified before use.
+`main` fetches the two single networks. `posttrained` fetches ten base checkpoints including both single networks. Use `pastis:posttrained` or `mtlcc:posttrained` to fetch only one group. The [candidate scoring parameters](posttrained/README.md) are included with this repository. Use `--post-trained` for evaluation.
 
-## Class-specific voting
+All main comparisons, crop examples and missing-observation tests use the corresponding full-image PASTIS or split-0 MTLCC weights. The two extension sets use the same weights without additional training. The smaller PASTIS runs below are independent size experiments.
 
-Each member has its own trained encoder and decoder. A model's weight for class `c` is proportional to `exp(validation_IoU_c / 2)` with IoU expressed in percent. We softmax each model's logits over classes first, then apply these weights across models. The resulting scores are used for argmax. PASTIS has one additional void channel with uniform weights.
-
-[ensembles.json](ensembles.json) stores the class order indirectly through [the dataset configurations](../configs), the full validation IoUs and all nine multi-model rows from Table 5. The two eight-member sets have different names. `8` is the validation winner at that size, and `8-alt` combines AdaTAC with V2–V8.
-
-| Dataset | Validation-selected set | Set used in gap and transfer tests |
-| --- | --- | --- |
-| PASTIS | `7` · AdaTAC + V1, V3–V7 | `8-alt` · AdaTAC + V2–V8 |
-| MTLCC | `6` · AdaTAC + V1, V2, V4, V7, V8 | `9` · AdaTAC + V1–V8 |
-
-Use `validation` for model selection using validation scores only. `transfer` reproduces the paper's choice based on complete-sequence test performance. Treat the latter scores on that selection set as exploratory.
+The [base manifest](manifest.json) lists constructor settings, selected epochs, parameter counts, sizes and SHA-256 checksums. The [release](https://github.com/xiaoyuyuyu114514/AdaTAC/releases/tag/weights-v1.0) includes the original 35 base checkpoints. Use `paper` for the historical 22-file set or `all` for all 35 files. Short IDs such as `v3` refer to variant3. The [original class weights](ensembles.json) are retained for the earlier class-weighted experiments.
 
 ## Primary checkpoints
 

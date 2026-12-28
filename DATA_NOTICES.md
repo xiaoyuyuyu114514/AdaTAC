@@ -16,3 +16,7 @@ The implementation includes sample IDs and statistics for both benchmarks. The a
 **Label source:** Agence de services et de paiement (ASP), distributed by Institut national de l'information géographique et forestière (IGN), [Registre parcellaire graphique](https://www.data.gouv.fr/datasets/rpg), annual parcel layers for 2019, 2020, 2021, 2022, 2023 and 2024. The public dataset catalogue records an update on 29 September 2026. The annual data are available under [Licence Ouverte / Open Licence 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). Processed labels are derived from anonymized parcel geometry and crop codes, rasterized and harmonized to the evaluation classes. They are research labels, not an official map from ASP or IGN.
 
 Preserve these credits and the applicable source terms when sharing any derived imagery or labels. The software license does not replace the terms governing the datasets. No original parcel files, landholder identifiers, credentials or private training records are included.
+
+## Figures
+
+Workflow and architecture examples use the above PASTIS, MTLCC and extension data. The location insets use [Natural Earth](https://www.naturalearthdata.com/). All examples are credited to their respective data providers.

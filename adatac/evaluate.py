@@ -1,4 +1,4 @@
-"""Reproduce single-model and class-weighted pixel scores."""
+"""Evaluate single models, candidate rerankers and legacy weighted combinations."""
 
 import argparse
 import json
@@ -76,6 +76,14 @@ def gap_cases(protocol, condition):
 
 def build_model(args, device):
     family = "mtlcc" if args.dataset == "mtlcc" else "pastis"
+    if getattr(args, "post_trained", False):
+        if args.fold != (1 if family == "pastis" else 0):
+            raise ValueError("The rerankers use PASTIS fold 1 and MTLCC split 0.")
+        from .posttraining import load_posttrained
+
+        model = load_posttrained(family, args.weights, device, heads=args.heads,
+                                 backend=args.backend)
+        return model, 128 if family == "pastis" else 24, "AdaTAC (post-trained)"
     if args.trained:
         settings = read_json(args.trained.with_suffix(".json"))
         if (settings["dataset"], settings["fold"]) != (family, args.fold):
@@ -113,8 +121,11 @@ def evaluate(model, samples, dataset_name, tile, device="cpu", batch_size=1,
     for x, days, valid, y, ids in loader:
         x, days, valid = [v.to(device) for v in (x, days, valid)]
         with torch.autocast(torch.device(device).type, dtype=torch.bfloat16, enabled=amp):
-            logits = model(x, days, valid) if mtlcc else tiled_forward(model, x, days, valid, tile)
-        pred = logits.argmax(1).cpu()
+            if mtlcc or getattr(model, "returns_labels", False):
+                logits = model(x, days, valid)
+            else:
+                logits = tiled_forward(model, x, days, valid, tile)
+        pred = (logits if getattr(model, "returns_labels", False) else logits.argmax(1)).cpu()
         if save_maps:
             for name, image in zip(ids, pred):
                 np.save(save_maps / f"{name}.npy", image.numpy().astype(np.uint8), allow_pickle=False)
@@ -125,6 +136,7 @@ def evaluate(model, samples, dataset_name, tile, device="cpu", batch_size=1,
 
 
 def run(args):
+    if args.batch_size is not None and args.batch_size<1:raise ValueError("--batch-size must be positive")
     if args.limit is not None and args.limit <= 0:
         raise ValueError("--limit must be positive")
     torch.set_num_threads(args.threads)
@@ -151,6 +163,15 @@ def run(args):
                      args.fold != (0 if mtlcc else 1) or
                      (mtlcc and (args.year != 2016 or args.side != 48))):
         raise ValueError("Gaps require PASTIS test fold 1 or MTLCC 2016 split 0, 48 x 48")
+    if not getattr(args, "post_trained", False) and (
+        getattr(args, "heads", None) is not None or getattr(args, "backend", "auto") != "auto"
+    ):
+        raise ValueError("--heads and --backend require --post-trained")
+    if getattr(args, "post_trained", False):
+        if args.split != "test":
+            raise ValueError("The reranker was fitted on validation data. Choose the test split.")
+        if mtlcc and (args.year != 2016 or args.paired):
+            raise ValueError("The published MTLCC reranker protocol uses the 2016 test set.")
     base = dataset(args.dataset, args.data, args.split, args.fold, args.year, args.side,
                    args.site, args.paired, args.partial)
     if args.paired and mtlcc:
@@ -170,6 +191,8 @@ def run(args):
         default_batch = 8 if args.gap else (6 if args.side == 24 else 1)
     else:
         default_batch = 2 if reference_pastis else 1
+    if getattr(model, "returns_labels", False):
+        default_batch, amp = 1, False
     runs = []
     for i, (selection, weight) in enumerate(cases, 1):
         samples = base if selection is None else GapDataset(base, protocol, selection)
@@ -204,6 +227,11 @@ def parser():
     p.add_argument("--weights", type=Path, default=Path("checkpoints"))
     names = p.add_mutually_exclusive_group()
     names.add_argument("--model", help="Released ID, e.g. pastis-f1-v2-128")
+    names.add_argument("--post-trained", action="store_true",
+                       help="AdaTAC plus variants 2, 3, 4 and 5 with a trained candidate reranker")
+    p.add_argument("--heads", type=Path, help="Folder of locally refitted scoring heads")
+    p.add_argument("--backend", choices=("auto", "torch", "cuda"), default="auto",
+                   help="Temporal aggregation for the PASTIS reranker. CuPy is optional.")
     names.add_argument("--ensemble", help="validation, transfer, 2 through 9, or 8-alt")
     names.add_argument("--trained", type=Path, help="A file written by adatac.train")
     p.add_argument("--year", type=int)

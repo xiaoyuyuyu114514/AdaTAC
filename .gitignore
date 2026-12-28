@@ -27,3 +27,16 @@ __pycache__/
 *.tfrec*
 Thumbs.db
 .DS_Store
+
+# Only the small, published post-training heads are versioned here.
+!weights/posttrained/pastis/reranker.safetensors
+!weights/posttrained/mtlcc/boundary.safetensors
+!weights/posttrained/mtlcc/fusion.safetensors
+!weights/posttrained/mtlcc/offsets.safetensors
+
+# Published aggregate counts only.
+!results/current/evidence/extension_counts.npz
+!results/current/evidence/mtlcc_counts.npz
+!results/current/evidence/mtlcc_gap_counts.npz
+!results/current/evidence/pastis_counts.npz
+!results/current/evidence/pastis_gap_counts.npz

@@ -1,0 +1,24 @@
+{
+  "dataset": "pastis",
+  "fold": 1,
+  "base_checkpoints": [
+    "pastis-f1-adatac-128",
+    "pastis-f1-v2-128",
+    "pastis-f1-v5-128",
+    "pastis-f1-v3-128",
+    "pastis-f1-v4-128"
+  ],
+  "seeds": [
+    1,
+    17,
+    93
+  ],
+  "classes": 20,
+  "candidates": 3,
+  "files": {
+    "reranker.safetensors": {
+      "bytes": 345436,
+      "sha256": "4b0bcfcc8d4f5c26369d4f9e307857609239be84d4dc31b42dce5790d66b4c29"
+    }
+  }
+}

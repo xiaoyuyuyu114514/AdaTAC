@@ -27,24 +27,24 @@ The public loop implements the training objective and schedule in PyTorch. The o
 
 ## Variants
 
-Use `--variant V1` through `--variant V8` to change a single study configuration. The ablations were trained independently. An ensemble combines their probabilities after inference.
+Use `--variant V1` through `--variant V8` to change a single study configuration. The ablations were trained independently. The [optional second stage](posttraining.md) reuses probability maps from AdaTAC and four variants.
 
 | Name | Difference from AdaTAC |
 | --- | --- |
-| V1 | Fixed windows, weighted mean only |
-| V2 | Fixed windows, weighted mean and local change |
-| V3 | Learn one shared set of windows for all patches |
-| V4 | Keep local change only |
-| V5 | Keep the mean only |
-| V6 | Remove pixel-level content scoring |
-| V7 | Replace the temporal convolution with a linear projection |
-| V8 | Remove the regional correction |
+| variant1 (`V1`) | Fixed windows, weighted mean only |
+| variant2 (`V2`) | Fixed windows, weighted mean and local trend |
+| variant3 (`V3`) | Learn one shared set of windows for all patches |
+| variant4 (`V4`) | Keep local trend only |
+| variant5 (`V5`) | Keep the mean only |
+| variant6 (`V6`) | Remove pixel-level content scoring |
+| variant7 (`V7`) | Replace the temporal convolution with a linear projection |
+| variant8 (`V8`) | Remove the regional correction |
 
 ```bash
 python -m adatac.train pastis --variant V3 --data downloads/PASTIS.zip --out runs/p1-v3
 python -m adatac.train pastis --side 32 --data downloads/PASTIS.zip --out runs/p1-tile32
 ```
 
-The smaller PASTIS runs process a grid of tiles for each full input image and compute the loss on the reassembled map. A trailing tile overlaps its neighbor when the input side is not divisible by the tile side. Only the uncovered pixels from that tile enter the map.
+All paper comparisons use the full PASTIS checkpoint. The smaller PASTIS runs process a grid of tiles for each full input image and compute the loss on the reassembled map. A trailing tile overlaps its neighbor when the input side is not divisible by the tile side. Only the uncovered pixels from that tile enter the map.
 
 Additional base checkpoints are available for PASTIS test folds 2, 3, 4 and 5, and MTLCC validation splits 2, 4, 6 and 8. See [the split protocol](../data/README.md).

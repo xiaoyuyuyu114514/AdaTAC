@@ -1,4 +1,4 @@
-"""AdaTAC and the eight ablations in Table 4.
+"""AdaTAC and the eight ablations in Table 2.
 
 Inputs are standardized images (B, T, C, H, W), acquisition days (B, T) and
 an optional Boolean mask of observed dates. The output is a map of logits.
@@ -13,11 +13,11 @@ from torch.nn import functional as F
 
 
 VARIANTS = {
-    "AdaTAC": "Adaptive windows, mean and local change",
+    "AdaTAC": "Adaptive windows, mean and local trend",
     "V1": "Fixed windows, mean only",
-    "V2": "Fixed windows, mean and local change",
+    "V2": "Fixed windows, mean and local trend",
     "V3": "Globally learned windows",
-    "V4": "Local change only",
+    "V4": "Local trend only",
     "V5": "Mean only",
     "V6": "No content scores",
     "V7": "Linear projection in place of temporal convolution",

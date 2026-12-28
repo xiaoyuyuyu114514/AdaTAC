@@ -12,4 +12,4 @@ The comparison uses the following upstream projects. Their code, weights and dat
 
 The two Exchanger heads share the pretraining protocol for each target dataset. Their temporal encoders were initialized from 50 epochs on the optical parcel time series of [PASTIS-R PixelSet](https://zenodo.org/records/5745151). Pretraining used PASTIS folds 2, 3 and 4 for the PASTIS comparison and folds 1, 2 and 3 for the MTLCC comparison. The segmentation epoch times in Table 3 describe the downstream training stage.
 
-The training recipes follow the individual projects. The comparison includes differences in pretraining, augmentation, temporal sampling, spatial crops and optimization. [Single-model scores](../results/single_models.csv) · [Computation](computation.md)
+The training recipes follow the individual projects. The comparison includes differences in pretraining, augmentation, temporal sampling, spatial crops and optimization. [Main comparison](../results/current/table3_performance.csv) · [Computation](computation.md)
